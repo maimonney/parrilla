@@ -60,7 +60,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function initParticles() {
         particles = [];
-        for (let i = 0; i < 35; i++) {
+        for (let i = 0; i < 8; i++) {
             particles.push(new VeranoParticle());
         }
     }
