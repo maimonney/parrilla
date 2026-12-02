@@ -268,16 +268,6 @@ img.icono-menu {
     flex-direction: row-reverse;
 }
 
-.carru_cont_producto2 {
-    aspect-ratio: 1 / 1;
-    width: 100%;
-    max-width: 400px;
-    border: 3px solid #ff6600 !important;
-    border-radius: 12px !important;
-    overflow: hidden !important;
-    box-shadow: 0 0 20px rgba(255, 102, 0, 0.4) !important;
-    margin-top: 28px;
-}
 
 @media (max-width: 1160px) { 
     .texto p {
@@ -554,11 +544,10 @@ img.icono-menu {
 
 .link_precio {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
     margin-top: 30px;
 }
-
 
 
 .precio-modelo {
@@ -604,12 +593,6 @@ img.icono-menu {
     flex-direction: row-reverse;
 }
 
-.link_precio {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 30px;
-}
 
 .precio-modelo {
     font-size: 40px;
@@ -711,46 +694,122 @@ table tr:last-child td {
 
 
 
-
-/* Carrusel */
-.cont_carruInfo,
-.cont_ModeloTabla {
-    display: flex;
-    flex-direction: column;
-}
-
-.con_carru,
-.cont_carru2 {
+/* CONTENEDOR GENERAL */
+.con_carru {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
+/* IMAGEN ENTRE LAS FLECHAS */
+.galeria-producto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+}
+
+/* CARRUSEL */
 .carru_cont_producto {
     aspect-ratio: 1 / 1;
     width: 100%;
     max-width: 400px;
-    border: 3px solid #e0d19c;
-}
-
-.carousel-inner {
-    width: 100%;
-    height: 100%;
-}
-
-.carousel {
     position: relative;
-    width: 100%;
-    overflow: hidden;
+    flex-shrink: 1;
 }
+
 
 .carousel-item img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-
 }
 
+/* CONTENEDOR DE LAS FLECHAS */
+.galeria-producto .carousel-control-prev,
+.galeria-producto .carousel-control-next {
+    position: static;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 55px;
+    height: 65px;
+    flex-shrink: 0;
+
+    background-color: transparent !important;
+    box-shadow: none !important;
+    opacity: 1 !important;
+}
+
+/* FLECHAS GRANDES CON SOMBRA */
+.galeria-producto .carousel-control-prev-icon,
+.galeria-producto .carousel-control-next-icon {
+    width: 35px;
+    height: 35px;
+
+    filter: brightness(0) saturate(100%)
+        invert(70%) sepia(99%) saturate(1000%)
+        hue-rotate(359deg) brightness(103%)
+        drop-shadow(0 0 5px rgba(255, 183, 3, 0.8))
+        drop-shadow(0 0 10px rgba(255, 183, 3, 0.4));
+}
+
+/* Carrusel */
+#carouselExampleIndicators1,
+#carouselExampleIndicators2,
+#carouselExampleIndicators3 {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Imágenes */
+#carouselExampleIndicators1 .carousel-inner,
+#carouselExampleIndicators2 .carousel-inner,
+#carouselExampleIndicators3 .carousel-inner {
+    order: 1;
+}
+
+/* Indicadores debajo de la imagen */
+#carouselExampleIndicators1 .carousel-indicators,
+#carouselExampleIndicators2 .carousel-indicators,
+#carouselExampleIndicators3 .carousel-indicators {
+    position: static;
+    order: 2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    margin: 15px 0 0;
+    padding: 0;
+}
+
+/* Puntitos */
+#carouselExampleIndicators1 .carousel-indicators button,
+#carouselExampleIndicators2 .carousel-indicators button,
+#carouselExampleIndicators3 .carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    flex: 0 0 12px;
+
+    padding: 0;
+    margin: 0;
+
+    border: 2px solid rgb(255, 183, 3);
+    border-radius: 50%;
+    background: transparent;
+    opacity: 1;
+}
+
+/* Puntito activo */
+#carouselExampleIndicators1 .carousel-indicators button.active,
+#carouselExampleIndicators2 .carousel-indicators button.active,
+#carouselExampleIndicators3 .carousel-indicators button.active {
+    background-color: rgb(255, 183, 3);
+}
 
 
 /* Estilo para la lista del kit */
@@ -775,9 +834,6 @@ table tr:last-child td {
     color: #e0d19c;
     /* Mantiene el mismo color */
 }
-
-
-
 
 
 /* Títulos */
@@ -886,9 +942,6 @@ h1 {
 }
 
 
-
-
-
 /* Características y listas */
 .cont_caracteristicas li,
 #accesorios_li li {
@@ -965,8 +1018,8 @@ body {
 }
 
 /* 2. Carruseles Redondeados */
-.carru_cont_producto, 
-.carru_cont_producto2 {
+.carru_cont_producto img, 
+.carru_cont_producto2 img{
     border: 3px solid rgb(255, 183, 3) !important; /* Nuevo amarillo solar */
     border-radius: 20px !important;
     overflow: hidden !important;
@@ -1183,23 +1236,13 @@ tr:hover td {
         gap: 0;
     }
 
-    .carru_cont_producto {
+    .carru_cont_producto,
+    .carru_cont_producto2 {
         aspect-ratio: 1 / 1;
         height: 100%;
         max-width: 250px;
-        border: 3px solid #e0d19c;
     }
 
-    .carru_cont_img {
-        width: 320px;
-        height: 320px;
-    }
-
-/*
-    .precio-modelo {
-        font-size: 1.5rem;
-    }
-*/
     .cont_tabla h2 {
         font-size: 2rem;
     }
