@@ -1,0 +1,70 @@
+/* Estilos generales */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 140px;
+    color: #300620; /* Color de la tipografía */
+    border-radius: 8px;
+}
+
+/* Encabezados */
+h1 {
+    font-family: 'VarsityTeam', sans-serif;
+    font-size: 42px;
+    color: #300620;
+    text-transform: uppercase;
+    margin: 20px;
+    border-bottom: 2px solid #300620;
+    display: inline-block;
+    padding-bottom: 5px;
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+
+
+.container h2 {
+    font-family: 'VarsityTeam', sans-serif;
+    font-size: 30px;
+    color: #601844;
+}
+
+/* Párrafos */
+.container p {
+    font-size: 1rem;
+    line-height: 1.6;
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+
+/* Estilos para dispositivos móviles */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}
+
+/* Estilos adicionales para una mejor apariencia */
+.container p:last-child {
+    margin-bottom: 0;
+}
+
+a {
+    color: #601844;
+    text-decoration: underline;
+}

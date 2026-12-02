@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Todo Parrillas</title>
+    <link rel="shortcut icon" href="img/web.png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="css/main.css">
@@ -21,7 +22,7 @@
             <div class="container-fluid cont_res">
                 <div class="d-flex justify-content-between align-items-center cont_desplegable">
                     <a href="index.html" class="logo_res navbar-brand">
-                        <img src="img/logo.png" draggable="false" alt="LOGO">
+                        <img src="img/Logo2.png" draggable="false" alt="LOGO">
                     </a>
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                         data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
@@ -46,7 +47,7 @@
                                         </div>
                                     </a>
                                 </li>
-                                
+
                                 <li>
                                     <a href="vistaQBO.html">
                                         <p class="li_productos">QBO</p>
@@ -76,49 +77,130 @@
                                 </li>
                             </ul>
                         </li>
-                        <li class="logo_img"><a href="index.html"><img src="img/logo.png" alt="LOGO"></a></li>
-                        <li><a href="https://todoparrillas.mercadoshops.com.ar/" target="_blank">Tienda</a></li>
-                        <li><a href="https://api.whatsapp.com/send/?phone=5491160249087&text&type=phone_number&app_absent=0"
-                                target="_blank">Contacto</a>
+                        <li class="logo_img"><a href="index.html"><img src="img/Logo2.png" alt="LOGO"></a></li>
+                        <li>
+                            <a href="#" id="openFsModal">Tienda</a>
                         </li>
+                        <li><a href="https://api.whatsapp.com/send?phone=5491160249087&text=Hola,%20quisiera%20hacer%20una%20consulta."
+                                target="_blank" rel="noopener noreferrer">Contacto</a></li>
+                                <li class="nav-item"></li>
+
                     </ul>
                 </div>
             </div>
         </nav>
+        
+        <!-- BOTÓN modo verano FLOTANTE ARRIBA A LA DERECHA -->
+<a href="#" id="toggleveranoBtn" class="btn-verano-flotante">
+    ☀️ <span id="veranoText">modo verano</span>
+</a>
     </header>
 
     <main>
+
+        <!-- MODAL FUERA DE SERVICIO -->
+        <div class="fs-overlay" id="fsOverlay">
+            <div class="fs-box">
+
+                <button type="button" class="fs-close" id="fsClose">✕</button>
+
+                <h2 class="fs-title">Tienda online fuera de servicio</h2>
+
+                <p class="fs-text">
+                    <strong>Volvemos cuando el asado esté a punto 🥩🔥</strong>
+                </p>
+
+                <p class="fs-text">Podés comprar online por acá 👇</p>
+
+                <div class="fs-buttons">
+
+                    <!-- WhatsApp -->
+                    <a href="https://api.whatsapp.com/send?phone=5491160249087&text=Hola,%20vengo%20desde%20la%20tienda%20y%20quiero%20hacer%20una%20compra%20por%20WhatsApp."
+                        class="fs-btn fs-whatsapp" target="_blank">
+                        <img src="img/icono1.png" alt="WhatsApp">
+                        Comprar por WhatsApp
+                    </a>
+                </div>
+                <div class="fs-directions">
+                    <div class="fs-directions-content" id="fsDirectionsContent">
+                        <strong>De forma presencial en nuestros locales</strong><br>
+                        (estamos abiertos 😄)<br><br>
+
+                        📍 <strong>Av. Álvarez Thomas 1200</strong><br>
+                        Exposición y ventas<br>
+                        <span class="fs-hours">
+                            Lunes a viernes: 10 a 13 y 14 a 18<br>
+                            Sábados: 10 a 14
+                        </span><br><br>
+
+                        📍 <strong>Av. Marcelo T. de Alvear 2645 (Caseros)</strong><br>
+                        Fábrica y ventas<br>
+                        <span class="fs-hours">
+                            Lunes a viernes: 7:30 a 16<br>
+                            Sábados: 7:30 a 12
+                        </span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
 
         <section class="videos">
             <!-- Carru video -->
             <div id="carouselExampleIndicators" class="video_fondo">
 
+                <div class="carousel-inner">
+                    <div class="carousel-item2 active">
+                        <video src="img/videos/flama1.mp4" autoplay muted loop playsinline></video>
+                        <div class="overlay"></div> <!-- Overlay para la placa negra -->
+                    </div>
+                </div>
+
                 <div class="content1">
                     <img src="img/Tituloflama.png" alt="Todo Parrilla" class="logo-parrilla2">
                 </div>
-
-                <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <video src="img/v1.mp4" autoplay muted loop playsinline></video>
-                    </div>
-                </div>
             </div>
-
+            <!-- Flecha animada -->
+            <div class="arrow">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
         </section>
 
 
 
 
- 
+
+        <section class="container centralcontainer2" id="centralcontainer2">
+            <div class="centralcontent2">
+                <h2>Flama</h1>
+                    <p class="cursiva">¿Por qué esperar hasta el fin de semana para hacer un asado?
+                    </p>
+
+                    <p>Flama Asador está diseñada para lucirte con un asado completa en minutos cualquier día de la
+                        semana. Es una parrilla practica y se disfruta por su resultado: un asado en su punto,
+                        siempre. Imaginala en tu jardín, patio, terraza o balcón.
+                    </p>
+        </section>
+
+
+
+
+
+
+
         <section class="cards">
             <!-- Flama -->
             <a href="#f1" class="card" id="flama-gas">
                 <div class="card__img">
-                    <img id="flama1" src="img/Produccion/flama/abierto1f.jpg" alt="Flama a gas" />
+                    <img id="flama1" src="img/Produccion/flama/abierto0f.jpg" alt="Flama a gas" />
                 </div>
                 <div class="card__info">
                     <span class="card__category">Familia Flama</span>
-                    <h3 class="card__title">Flama a gas</h3>
+                    <h3 class="card__title">Flama a gas 0</h3>
                 </div>
             </a>
 
@@ -128,21 +210,21 @@
                 </div>
                 <div class="card__info">
                     <span class="card__category">Familia Flama</span>
-                    <h3 class="card__title">Flama a gas 2</h3>
+                    <h3 class="card__title">Flama a gas 1</h3>
                 </div>
             </a>
-            
+
             <a href="#f3" class="card" id="flamot-gas-3">
                 <div class="card__img">
-                    <img id="flama3" src="img/Produccion/flama/abierto3f.jpg" alt="Flama a gas" />
+                    <img id="flama3" src="img/Produccion/flama/abierto1f.jpg" alt="Flama a gas" />
                 </div>
                 <div class="card__info">
                     <span class="card__category">Familia Flama</span>
-                    <h3 class="card__title">Flama a gas 3</h3>
+                    <h3 class="card__title">Flama a gas 2</h3>
                 </div>
             </a>
         </section>
-        
+
 
 
         <!-- Flama 1 -->
@@ -152,132 +234,61 @@
                 <!-- Carrusel a la izquierda -->
                 <div class="cont_carruInfo">
                     <div class="con_carru">
-                        <h1>Flama n˚1</h1>
-                    <div id="carouselExampleIndicators1" class="carousel slide carru_cont_producto">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                            <button type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                            <button type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide-to="2" aria-label="Slide 3"></button>
-                            <button type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide-to="3" aria-label="Slide 4"></button>
-                        </div>
-        
-                        <div class="carousel-inner carru_cont_img">
-                            <div class="carousel-item active">
-                                <img src="img/galerias/flama1.jpg" class="d-block w-100" alt="Imagen 1">
-                            </div>                        
-                            <div class="carousel-item">
-                                <img src="img/galerias/flama2.jpg" class="d-block w-100" alt="Imagen 2">
+                        <h1>Flama n˚0</h1>
+                        <div id="carouselExampleIndicators1" class="carousel slide carru_cont_producto">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide-to="0"
+                                    class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide-to="1"
+                                    aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide-to="2"
+                                    aria-label="Slide 3"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide-to="3"
+                                    aria-label="Slide 4"></button>
                             </div>
-                            <div class="carousel-item">
-                                <img src="img/galerias/flama3.jpg" class="d-block w-100" alt="Imagen 3">
-                            </div>
-                            <div class="carousel-item">
-                                <img src="img/galerias/flama4.jpg" class="d-block w-100" alt="Imagen 4">
-                            </div>
-                        </div>
-        
-                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                    </div>
-                    <div class="link_precio">
-                        <div class="info-modelo">
-                            <p data-item-id="MLA1114670973">
-                                <span class="precio-modelo"></span>
-                            </p>
-                        </div>
-                        <a class="btn-tienda" href="https://todoparrillas.mercadoshops.com.ar/MLA-1114670973-parrilla-portatil-a-carbon-qbot-con-fogon-y-mesada-_JM#position%3D2%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dbc3cb3c9-b5e5-4eaa-b7f1-ed97088819ec" target="_blank">Ir a la tienda</a>
-                    </div>   
-                </div>
-        
-                <!-- Tabla al lado derecho del carrusel -->
-                <div class="cont_tabla">
-                    <h2>Información técnica</h2>
-                    <div class="table-responsive">
-                        <table>
-                            <tr>
-                                <th></th>
-                                <th></th>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Alto</td>
-                                <td>110cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Ancho</td>
-                                <td>140cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Profundidad</td>
-                                <td>50cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Herraje</td>
-                                <td>75 x 35cm</td>
-                            </tr>
-                        </table>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- Flama 2 -->
-        <section class="divisiones">
-            <!-- Contenedor de carrusel y tabla al lado derecho -->
-            <div class="contenedor-principal cont_p_reverse" id="f2">
-                <!-- Carrusel a la izquierda -->
-                <div class="cont_carruInfo">
-                    <div class="con_carru">
-                        <h1>Flama n˚2</h1>
-                    <div id="carouselExampleIndicators2" class="carousel slide carru_cont_producto">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                            <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                            <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="2" aria-label="Slide 3"></button>
-                            <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                            <div class="carousel-inner carru_cont_img">
+                                <div class="carousel-item active">
+                                    <img src="img/galerias/flama1.jpg" class="d-block w-100" alt="Imagen 1">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/galerias/flama2.jpg" class="d-block w-100" alt="Imagen 2">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/galerias/flama3.jpg" class="d-block w-100" alt="Imagen 3">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/galerias/flama4.jpg" class="d-block w-100" alt="Imagen 4">
+                                </div>
+                            </div>
+
+                            <button class="carousel-control-prev" type="button"
+                                data-bs-target="#carouselExampleIndicators1" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button"
+                                data-bs-target="#carouselExampleIndicators1" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
                         </div>
-         
-                        <div class="carousel-inner carru_cont_img">
-                            <div class="carousel-item active">
-                                <img src="img/galerias/flama5.jpg" class="d-block w-100" alt="Imagen 1">
-                            </div>                        
-                            <div class="carousel-item">
-                                <img src="img/galerias/flama6.jpg" class="d-block w-100" alt="Imagen 2">
-                            </div>
-                            <div class="carousel-item">
-                                <img src="img/galerias/flama7.jpg" class="d-block w-100" alt="Imagen 3">
-                            </div>
-                            <div class="carousel-item">
-                                <img src="img/galerias/flama8.jpg" class="d-block w-100" alt="Imagen 4">
-                            </div>
-                        </div>
-        
-                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
                     </div>
                     <div class="link_precio">
                         <div class="info-modelo">
-                            <p data-item-id="MLA1114670973">
-                                <span class="precio-modelo"></span>
+                            <p>
+                                <span class="precio-modelo">$1.500.000</span>
                             </p>
                         </div>
-                        <a class="btn-tienda" href="https://todoparrillas.mercadoshops.com.ar/MLA-1114670973-parrilla-portatil-a-carbon-qbot-con-fogon-y-mesada-_JM#position%3D2%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dbc3cb3c9-b5e5-4eaa-b7f1-ed97088819ec" target="_blank">Ir a la tienda</a>
-                    </div>   
+                        <a class="btn-tienda"
+                            href="https://wa.me/5491160249087?text=Hola,%20estoy%20interesado%20en%20la%20parrilla%20Flama%20N0.%20Quisiera%20recibir%20información"
+                            target="_blank">
+                            Encargar por WhatsApp
+                        </a>
+                    </div>
+
                 </div>
-        
+
                 <!-- Tabla al lado derecho del carrusel -->
                 <div class="cont_tabla">
                     <h2>Información técnica</h2>
@@ -303,63 +314,88 @@
                                 <td class="titulo_td">Herraje</td>
                                 <td>50 x 35cm</td>
                             </tr>
+                            <tr>
+                                <td class="titulo_td">Quemadores</td>
+                                <td>3 inox</td>
+                            </tr>
+                            <tr>
+                                <td class="titulo_td">Encendido</td>
+                                <td>piezoeléctrico en cada llave</td>
+                            </tr>
                         </table>
                     </div>
+                    <p>
+                        Tapa superior cuerpo y patas pintadas
+                    </p>
+                    <strong>
+                        SIN PUERTAS INFERIORES
+                    </strong>
                 </div>
             </div>
         </section>
 
-        <!-- Flama 3-->
+        <!-- Flama 2 -->
         <section class="divisiones">
             <!-- Contenedor de carrusel y tabla al lado derecho -->
-            <div class="contenedor-principal" id="f3">
+            <div class="contenedor-principal cont_p_reverse" id="f2">
                 <!-- Carrusel a la izquierda -->
                 <div class="cont_carruInfo">
                     <div class="con_carru">
-                        <h1>Flama n˚3</h1>
-                    <div id="carouselExampleIndicators3" class="carousel slide carru_cont_producto">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#carouselExampleIndicators3" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                            <button type="button" data-bs-target="#carouselExampleIndicators3" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                            <button type="button" data-bs-target="#carouselExampleIndicators3" data-bs-slide-to="2" aria-label="Slide 3"></button>
-                            <button type="button" data-bs-target="#carouselExampleIndicators3" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                        <h1>Flama n˚1</h1>
+                        <div id="carouselExampleIndicators2" class="carousel slide carru_cont_producto">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="0"
+                                    class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="1"
+                                    aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="2"
+                                    aria-label="Slide 3"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="3"
+                                    aria-label="Slide 4"></button>
+                            </div>
+
+                            <div class="carousel-inner carru_cont_img">
+                                <div class="carousel-item active">
+                                    <img src="img/galerias/flama5.jpg" class="d-block w-100" alt="Imagen 1">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/galerias/flama6.jpg" class="d-block w-100" alt="Imagen 2">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/galerias/flama7.jpg" class="d-block w-100" alt="Imagen 3">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/galerias/flama8.jpg" class="d-block w-100" alt="Imagen 4">
+                                </div>
+                            </div>
+
+                            <button class="carousel-control-prev" type="button"
+                                data-bs-target="#carouselExampleIndicators2" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button"
+                                data-bs-target="#carouselExampleIndicators2" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
                         </div>
-        
-                        <div class="carousel-inner carru_cont_img">
-                            <div class="carousel-item active">
-                                <img src="img/galerias/flama5.jpg" class="d-block w-100" alt="Imagen 1">
-                            </div>                        
-                            <div class="carousel-item">
-                                <img src="img/galerias/flama6.jpg" class="d-block w-100" alt="Imagen 2">
-                            </div>
-                            <div class="carousel-item">
-                                <img src="img/galerias/flama7.jpg" class="d-block w-100" alt="Imagen 3">
-                            </div>
-                            <div class="carousel-item">
-                                <img src="img/galerias/flama8.jpg" class="d-block w-100" alt="Imagen 4">
-                            </div>
-                        </div>
-        
-                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators3" data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators3" data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
                     </div>
                     <div class="link_precio">
                         <div class="info-modelo">
-                            <p data-item-id="MLA1114670973">
-                                <span class="precio-modelo"></span>
+                            <p>
+                                <span class="precio-modelo">$2.500.000</span>
                             </p>
                         </div>
-                        <a class="btn-tienda" href="https://todoparrillas.mercadoshops.com.ar/MLA-1114670973-parrilla-portatil-a-carbon-qbot-con-fogon-y-mesada-_JM#position%3D2%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dbc3cb3c9-b5e5-4eaa-b7f1-ed97088819ec" target="_blank">Ir a la tienda</a>
-                    </div>   
+                        <a class="btn-tienda"
+                            href="https://wa.me/5491160249087?text=Hola,%20estoy%20interesado%20en%20la%20parrilla%20Flama%20N1.%20Quisiera%20recibir%20información"
+                            target="_blank">
+                            Encargar por WhatsApp
+                        </a>
+                    </div>
+
                 </div>
-        
+
                 <!-- Tabla al lado derecho del carrusel -->
                 <div class="cont_tabla">
                     <h2>Información técnica</h2>
@@ -383,101 +419,235 @@
                             </tr>
                             <tr>
                                 <td class="titulo_td">Herraje</td>
-                                <td>70 x 35cm</td>
+                                <td>50 x 35cm</td>
+                            </tr>
+                            <tr>
+                                <td class="titulo_td">Quemadores</td>
+                                <td>3 inox</td>
+                            </tr>
+                            <tr>
+                                <td class="titulo_td">Encendido</td>
+                                <td>piezoeléctrico en cada llave</td>
                             </tr>
                         </table>
                     </div>
+                    <p>
+                        Tapa superior y puertas inferiores en acero inoxidable
+                    </p>
+                    <p>
+                        Gabinete y estructura en chapa pintada
+                    </p>
                 </div>
             </div>
         </section>
 
-        
-        <div class="floating-container">
-            <div class="floating-button">+</div>
-            <div class="element-container">
-                <a href="https://www.google.com/maps/place/Av.+%C3%81lvarez+Thomas+1200,+C1427CCY+Cdad.+Aut%C3%B3noma+de+Buenos+Aires/@-34.5785539,-58.458428,17z/data=!3m1!4b1!4m6!3m5!1s0x95bcb5de148ca6c5:0x7a0bda2d48612db2!8m2!3d-34.5785539!4d-58.458428!16s%2Fg%2F11bw4cj4n0?entry=ttu"
-                    class="float-element tooltip-left">
-                    <img src="img/icono3.png" alt="Contacto" />
-                </a>
-                <a href="https://todoparrillas.mercadoshops.com.ar/" class="float-element tooltip-left">
-                    <img src="img/icono2.png" alt="Tienda" />
-                </a>
-                <a href="https://api.whatsapp.com/send/?phone=5491160249087&text&type=phone_number&app_absent=0"
-                    class="float-element tooltip-left">
-                    <img src="img/icono1.png" alt="Warap" />
-                </a>
+        <!-- Flama 3-->
+        <section class="divisiones">
+            <!-- Contenedor de carrusel y tabla al lado derecho -->
+            <div class="contenedor-principal" id="f3">
+                <!-- Carrusel a la izquierda -->
+                <div class="cont_carruInfo">
+                    <div class="con_carru">
+                        <h1>Flama n˚2</h1>
+                        <div id="carouselExampleIndicators3" class="carousel slide carru_cont_producto">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carouselExampleIndicators3" data-bs-slide-to="0"
+                                    class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators3" data-bs-slide-to="1"
+                                    aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators3" data-bs-slide-to="2"
+                                    aria-label="Slide 3"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators3" data-bs-slide-to="3"
+                                    aria-label="Slide 4"></button>
+                            </div>
+
+                            <div class="carousel-inner carru_cont_img">
+                                <div class="carousel-item active">
+                                    <img src="img/galerias/flama9.jpg" class="d-block w-100" alt="Imagen 1">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/galerias/flama10.jpg" class="d-block w-100" alt="Imagen 2">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/galerias/flama11.jpg" class="d-block w-100" alt="Imagen 3">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/galerias/flama12.jpg" class="d-block w-100" alt="Imagen 4">
+                                </div>
+                            </div>
+
+                            <button class="carousel-control-prev" type="button"
+                                data-bs-target="#carouselExampleIndicators3" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button"
+                                data-bs-target="#carouselExampleIndicators3" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="link_precio">
+                        <div class="info-modelo">
+                            <p>
+                                <span class="precio-modelo">$3.000.000</span>
+                            </p>
+                        </div>
+                        <a class="btn-tienda"
+                            href="https://wa.me/5491160249087?text=Hola,%20estoy%20interesado%20en%20la%20parrilla%20Flama%20N2.%20Quisiera%20recibir%20información"
+                            target="_blank">
+                            Encargar por WhatsApp
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Tabla al lado derecho del carrusel -->
+                <div class="cont_tabla">
+                    <h2>Información técnica</h2>
+                    <div class="table-responsive">
+                        <table>
+                            <tr>
+                                <th></th>
+                                <th></th>
+                            </tr>
+                            <tr>
+                                <td class="titulo_td">Alto</td>
+                                <td>110cm</td>
+                            </tr>
+                            <tr>
+                                <td class="titulo_td">Ancho</td>
+                                <td>145cm</td>
+                            </tr>
+                            <tr>
+                                <td class="titulo_td">Profundidad</td>
+                                <td>50cm</td>
+                            </tr>
+                            <tr>
+                                <td class="titulo_td">Herraje</td>
+                                <td>70 x 35cm</td>
+                            </tr>
+                            <tr>
+                                <td class="titulo_td">Quemadores</td>
+                                <td>5 inox</td>
+                            </tr>
+                            <tr>
+                                <td class="titulo_td">Encendido</td>
+                                <td>Encendido piezoeléctrico a pulsador</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <p>
+                        Tapa superior y puertas inferiores en acero inoxidable
+                    </p>
+                    <p>
+                        Gabinete y estructura en chapa pintada
+                    </p>
+                </div>
             </div>
-        </div>
+        </section>
+
+
+        <div class="floating-container">
+    <div class="floating-button" aria-label="Menú flotante">
+        <!-- Botón principal (la calabaza con los tres puntos vectoriales) -->
+    </div>
+    <div class="element-container">
+        <!-- 1. Contacto / Maps -->
+        <a href="https://maps.app.goo.gl/fYWkV2iST6nD9RFA8" class="float-element tooltip-left"
+            aria-label="Contacto" target="_blank">
+            <img src="img/icono3.png" alt="Contacto" />
+        </a>
+        
+        <!-- 2. WhatsApp -->
+        <a href="https://wa.me/5491160249087?text=Hola!%20%0ATe%20escribo%20desde%20la%20web.%0AQuería%20hacer%20una%20consulta%20"
+            class="float-element tooltip-left" aria-label="WhatsApp" target="_blank">
+            <img src="img/icono1.png" alt="WhatsApp" />
+        </a>
+        
+        <!-- 3. Instagram -->
+        <a href="https://www.instagram.com/todo_parrillas/?hl=es" class="float-element tooltip-left"
+            aria-label="Instagram" target="_blank">
+            <img src="img/icono4.png" alt="Instagram" />
+        </a>
+    </div>
+</div>
+
+
 
 
         <button id="scroll_btn">
-            <p>↑</p>
+            <img src="img/arrow.png" alt="Menú flotante" class="icono-menu2" />
         </button>
 
+
     </main>
-
-
 
     <footer>
         <section id="contacto" class="footer-arriba">
             <div class="container_footer">
                 <div class="row cont_footer">
                     <div class="col-12 col-md-6 col-lg-2 ms-lg-4 footer-section">
-                        <h2>Ayuda</h2>
+                        <h2>Exposición y ventas</h2>
                         <ul class="list-unstyled">
-                            <li><a href="https://api.whatsapp.com/send/?phone=5491160249087&text&type=phone_number&app_absent=0"
-                                    target="_blank">Contacto</a></li>
-                            <li><a href="teminosycondiciones.html" target="_blank">Términos y Condiciones</a></li>
-                            <li><a href="politicasyprivacidad.html" target="_blank">Políticas de Privacidad</a></li>
+                            <li>Av. Álvarez Thomas 1200</li>
+                            <li>(+54) 1154143943</li>
+                            <li>info@todoparrillas.com.ar</li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-2 footer-section">
+                        <h2>Fábrica y ventas</h2>
+                        <ul class="list-unstyled">
+                            <li>Av. Marcelo T. de Alvear 2645</li>
+                            <li>(+54) 1160249087</li>
+                            <li>info@todoparrillas.com.ar</li>
                         </ul>
                     </div>
                     <div class="col-12 col-md-6 col-lg-2 footer-section">
                         <h2>Todo parrilla</h2>
                         <ul class="list-unstyled">
-                            <li><a href="https://todoparrillas.mercadoshops.com.ar/" target="_blank">Tienda</a></li>
-                            <li><a href="#conteinerinfo">Sobre Nosotros</a></li>
-                            <li><a href="#corporativo">Corporativo</a></li>
-                        </ul>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-2 footer-section">
-                        <h2>Casa central</h2>
-                        <ul class="list-unstyled">
-                            <li>Av. Álvarez Thomas 1200</li>
-                            <li>(+54 11) 4750-2955</li>
-                            <li>info@todoparrillas.com.ar</li>
+                            <li><a href="/#sobre-nosotros-ancla">Sobre Nosotros</a></li>
+                            <li><a href="/#galery">Productos</a></li>
+                            <li><a href="/#tiendas">Tiendas</a></li>
                         </ul>
                     </div>
                     <div class="col-12 col-md-6 col-lg-1 footer-section">
                         <h2>Social</h2>
                         <ul class="list-unstyled">
-                            <li><a href="#">Facebook</a></li>
-                            <li><a href="#">Instagram</a></li>
-                            <li><a href="#">YouTube</a></li>
+                            <li><a href="https://www.instagram.com/todo_parrillas/?hl=es" target="_blank"
+                                    rel="noopener noreferrer">Instagram</a></li>
+                            <li><a href="https://www.youtube.com/@todo_parrillas" target="_blank"
+                                    rel="noopener noreferrer">YouTube</a></li>
+                            <li>
+                                <a href="https://wa.me/5491160249087?text=Hola!%20%0ATe%20escribo%20desde%20la%20web.%0AQuería%20hacer%20una%20consulta%20"
+                                    target="_blank">
+                                    Tienda web
+                                </a>
+                            </li>
                         </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-
         <section class="footer-abajo">
             <div class="footer-logo">
-                <p>&copy; 2024 Todo Parrillas</p>
-                <img src="img/logo.png" alt="LOGO">
-                <p>AD/MM</p>
+                <strong>&copy; 2024 Todo Parrillas</strong>
+                <img src="img/Logo2.png" alt="LOGO">
+                <a class="ma"><img src="img/MA.png" alt="MA"></a>
             </div>
         </section>
 
     </footer>
 
     <!-- Script -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
-    <script src="js-json/scripts.js"></script>
-    <script src="js-json/obtenerDatos.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
         crossorigin="anonymous"></script>
+        <!-- Script verano -->
+ <script src="js-json/verano.js" defer></script>
 
 </body>
 

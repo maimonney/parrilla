@@ -2,50 +2,398 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    user-select: none; /* Para evitar la selección de texto */
-    -webkit-user-select: none; /* Para Safari */
-    -moz-user-select: none; /* Para Firefox */
-    -ms-user-select: none; /* Para Internet Explorer */
+    user-select: none;
+    /* Para evitar la selección de texto */
+    -webkit-user-select: none;
+    /* Para Safari */
+    -moz-user-select: none;
+    /* Para Firefox */
+    -ms-user-select: none;
+    /* Para Internet Explorer */
 }
 
 body {
-    background-color: var(--color-PrimarioOscuro);
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-PrimarioOscuro) !important;
+    color: #FFF5D7 !important;
 }
 
+
+
+
+
+/* contenedor video herrajes */
+
+.container-video {
+    margin: 4vh auto;
+    position: relative;
+    width: 100%;
+    height: 285px; /* Mantiene la altura fija del contenedor */
+}
+
+.videomenu {
+    display: flex;
+    justify-content: center; /* Centra el video horizontalmente */
+    align-items: center;
+    width: 100%; /* Hace que el contenedor ocupe todo el ancho */
+    height: 100%; /* Ocupa toda la altura del contenedor */
+}
+
+.wrapper-video {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    width: 100%; /* Hace que el video ocupe todo el ancho */
+    height: 100%; /* Mantiene la altura fija */
+}
+
+.wrapper-video video {
+    width: 100%;
+    height: 100%; /* Ocupa toda la altura disponible */
+    object-fit: cover; /* Asegura que el video cubra todo el contenedor */
+}
+
+/* prueba */
+
+img.icono-menu2 {
+    width: 25px;
+    height: 25px;
+    display: block;
+    margin: auto;
+}
+
+img.icono-menu {
+    width: 25px;
+    height: 25px;
+    display: block;
+    margin: auto;
+}
+
+
+
+
+/* texto principal */
+
+.centralcontainer2 {
+    height: auto;
+    margin-bottom: 150px;
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.centralcontent2 {
+    max-width: 1200px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+    color: #FFF5D7;;
+}
+
+.centralcontainer2.visible .centralcontent2 {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.centralcontent2 h2 {
+    font-size: 2rem;
+    font-family: 'VarsityTeam', sans-serif;
+    margin-bottom: 10px;
+}
+
+.centralcontent2 .cursiva {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+
+.centralcontent2 p {
+    margin-bottom: 30px;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.centralcontent2 strong {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Media query para pantallas de hasta 990px */
+@media (max-width: 990px) {
+    .centralcontainer2 {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 80px;
+        margin-bottom: 30px;
+    }
+
+    .centralcontent2 h2 {
+        font-size: 1.9rem;
+    }
+
+    .centralcontent2 p {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    .centralcontent2 {
+        padding: 20px;
+    }
+}
+
+
+
+
+
+
+
+
+/* Galeria flecha */
+
+.arrow {
+    position: absolute;
+    top: 90%; /* Ajusta este valor para mover la flecha más abajo sobre el video */
+    left: 50%;
+    transform: translate(-50%, -50%); /* Sin rotación inicial */
+    cursor: pointer;
+    display: none; /* Oculta por defecto */
+    z-index: 10; /* Asegúrate de que esté por encima del video */
+}
+
+.arrow span {
+    display: block;
+    width: 0; /* Cambiado para que no tengan ancho */
+    height: 0; /* Cambiado para que no tengan altura */
+    border-left: 12px solid transparent; /* Cambio para bordes transparentes */
+    border-right: 12px solid transparent; /* Cambio para bordes transparentes */
+    border-top: 15px solid white; /* Este es el borde que crea la flecha hacia abajo */
+    margin: -10px 0; /* Ajuste de margen */
+    animation: animate 2s infinite;
+}
+
+.arrow span:nth-child(2) {
+    animation-delay: -0.2s;
+}
+
+.arrow span:nth-child(3) {
+    animation-delay: -0.4s;
+}
+
+@keyframes animate {
+    0% {
+        opacity: 0;
+        transform: translateY(-10px); /* Movimiento hacia arriba */
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(10px); /* Movimiento hacia abajo */
+    }
+}
+
+/* Media Query para pantallas de 550px o menos */
+@media (max-width: 550px) {
+    .arrow {
+        display: block; /* Muestra la flecha en pantallas pequeñas */
+    }
+}
+
+
+
+
+
+
+
+
+
+
+/* Estilos básicos para la sección */
+.bloque-contenido {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    margin-bottom: 90px;
+}
+
+/* Contenedor principal */
+.bloque-principal {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 1100px;
+    gap: 40px;
+}
+
+/* Estilos para el contenido */
+.bloque-carruInfo {
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+    width: 100%;
+}
+
+.texto {
+    padding: 20px;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.texto h1 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.texto p {
+    font-size: 1rem;
+    color: #304876;
+    margin-bottom: 30px;
+    max-width: 1200px;
+}
+
+.texto .cursiva {
+    font-style: italic;
+}
+
+/* Estilo para invertir Bloque 2 */
+.bloque-invertido .bloque-carruInfo {
+    flex-direction: row-reverse;
+}
+
+.carru_cont_producto2 {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    max-width: 400px;
+    border: 3px solid #ff6600 !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: 0 0 20px rgba(255, 102, 0, 0.4) !important;
+    margin-top: 28px;
+}
+
+@media (max-width: 1160px) { 
+    .texto p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+        max-width: 900px;
+    }
+}
+
+
+
+
+/* Media query para pantallas pequeñas */
+@media (max-width: 992px) {
+    .bloque-principal {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Asegura que se aplique flex-direction: column a todos los .bloque-carruInfo */
+    .bloque-carruInfo {
+        flex-direction: column !important;
+        align-items: center;
+    }
+
+    .carru_cont_producto2 {
+        aspect-ratio: 1 / 1; /* Mantiene la proporción cuadrada */
+        width: 100%;
+        max-width: 450px; /* Aumentar para hacer el cuadro más cuadrado */
+        height: 400px; /* Definir altura para que sea más cuadrado */
+        border: 3px solid #ff6600 !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: 0 0 20px rgba(255, 102, 0, 0.4) !important;
+    }
+    
+    .texto {
+        padding: 20px;
+        max-width: 650px; /* Restringir el ancho del texto para que sea más pequeño */
+        text-align: center; /* Alineación del texto */
+    }
+}
+
+@media screen and (max-width: 580px) {
+    .bloque-principal {
+        flex-direction: column; /* Asegúrate de que sea en columna */
+        align-items: center; /* Centrar elementos */
+    }
+
+    .carru_cont_producto2 {
+        width: 100%; /* Ajustar el ancho al 100% */
+        max-width: 300px; /* Hacerlo más pequeño */
+        height: 300px; /* Ajustar la altura para mantener la proporción cuadrada */
+    }
+
+    .texto {
+        max-width: 350px; /* Restringir el ancho del texto */
+        font-size: 1rem; /* Hacer el texto más pequeño */
+        padding: 10px; /* Ajustar el padding */
+    }
+
+    .texto h1 {
+        font-size: 1.5rem; /* Reducir tamaño de los encabezados */
+    }
+
+    .texto p {
+        font-size: 1rem; /* Hacer el texto del párrafo más pequeño */
+        margin-bottom: 30px; /* Reducir el margen inferior */
+    }
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   ☀️ CARTAS 
+   ========================================================================== */
 .cards {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 70px; /* Espacio entre las tarjetas */
+    gap: 10px 110px;
     max-width: 1200px;
     margin: 50px auto 0;
-    user-select: none; /* Para evitar la selección de texto */
-    -webkit-user-select: none; /* Para Safari */
-    -moz-user-select: none; /* Para Firefox */
-    -ms-user-select: none; /* Para Internet Explorer */
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+.card {
+    width: calc(100% / 5 - 10px); /* Ancho adaptable con espacio entre tarjetas */
+    background-color: rgba(48, 72, 118, 0.9) !important; /* Fondo azul nocturno veraniego */
+    border: 2px solid rgb(255, 183, 3) !important; /* Borde brillante de sol */
+    box-shadow: 0 0 15px rgba(48, 72, 118, 0.6) !important;
+    transition: all 0.4s ease !important;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    position: relative;
+    margin-bottom: 30px;
 }
 
 .cards a {
-    text-decoration: none; 
-}
-.card {
-    width: 20%; /* Ajuste del tamaño para que las 5 tarjetas quepan bien */
-    background-color: var(--color-Secundario);
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0px 13px 10px -7px rgba(0, 0, 0, 0.1);
-    text-align: center;
-    transition: all 0.4s ease;
-    position: relative; /* Asegúrate de que el contenedor tenga posición relativa */
-    margin-bottom: 30px; /* Añade espacio inferior para asegurar uniformidad */
-    border: 2px solid transparent; /* Solución al borde blanco */
+    text-decoration: none;
 }
 
 .card__img {
-    position: relative; /* Para que el texto pueda posicionarse sobre la imagen */
-    overflow: hidden; /* Asegura que el texto no se salga del contenedor */
+    position: relative;
+    overflow: hidden;
     width: 100%;
     height: 200px;
     background-size: cover;
@@ -57,13 +405,14 @@ body {
 }
 
 .card__info {
-    position: absolute; /* Posiciona el contenido de la tarjeta sobre la imagen */
-    bottom: 0; /* Alinea el contenido en la parte inferior */
-    left: 0; /* Alinea el contenido a la izquierda */
-    width: 100%; /* Ocupa todo el ancho del contenedor */
-    padding: 16px 24px; /* Añade un poco de relleno */
-    background-color: rgba(224, 209, 156, 0.7); /* Fondo semitransparente para el texto */
-    color: white; /* Cambia el color del texto para mejorar la legibilidad */
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 16px 24px;
+    background-color: rgba(25, 42, 72, 0.95) !important; /* Azul un poco más profundo para la base */
+    border-top: 1px solid rgb(255, 183, 3) !important;
+    color: #ffe1a4 !important; /* Color de texto claro en tono crema */
     border-bottom-left-radius: 12px;
     border-bottom-right-radius: 12px;
     transition: background-color 0.4s ease;
@@ -74,6 +423,8 @@ body {
     font-family: 'VarsityTeam';
     font-size: 24px;
     font-weight: bold;
+    color: #ffe1a4 !important; /* Tono crema para resaltar elegante */
+    text-shadow: 0 0 6px rgba(255, 234, 0, 0.4) !important;
 }
 
 .card__category {
@@ -82,39 +433,101 @@ body {
     font-size: 16px;
     letter-spacing: 2px;
     font-weight: 500;
+    color: rgb(255, 183, 3) !important; /* Amarillo/dorado solar */
 }
 
 /* Efecto hover */
-.card:hover .card__img--hover {
-    height: 100%;
-    opacity: 0.3;
-}
-
 .card:hover {
-    box-shadow: 0px 30px 18px -8px rgba(0, 0, 0, 0.1);
-    transform: scale(1.10, 1.10);
+    transform: translateY(-8px) scale(1.03) !important;
+    box-shadow: 0 0 25px rgba(255, 234, 0, 0.7), 0 10px 20px rgba(0, 0, 0, 0.5) !important;
+    border-color: #ffffff !important;
 }
 
-.card__img--hover {
-    transition: 0.2s all ease-out;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    width: 100%;
-    position: absolute;
-    height: 235px;
-    border-top-left-radius: 12px;
-    border-top-right-radius: 12px;
-    top: 0;
+.card:hover .card__img {
+    transform: scale(1.1); /* Suaviza el efecto de zoom */
+    filter: brightness(0.9); /* Oscurece ligeramente la imagen en hover */
 }
 
-.card__info-hover {
-    position: absolute;
-    padding: 16px;
-    width: 100%;
-    opacity: 0;
-    top: 0;
+
+/* ==========================================================================
+   🔒 TARJETAS SIN PRECIO / AGOTADAS 
+   ========================================================================== */
+
+.card.sin-precio {
+    position: relative !important;
 }
+
+
+.card.sin-precio .card__img {
+    position: relative !important;
+    z-index: 1 !important;
+}
+
+.card.sin-precio .card__img img {
+    filter: brightness(0.6) blur(3px) !important;
+    transition: all 0.3s ease !important;
+}
+
+
+.card.sin-precio .card__img::after {
+    content: "AGOTADO" !important;
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) rotate(-8deg) !important;
+    
+    background: rgba(48, 72, 118, 0.9) !important; /* Azul nocturno sólido para que resalte */
+    backdrop-filter: blur(8px) !important;
+    -webkit-backdrop-filter: blur(8px) !important;
+    
+    border: 2px solid rgb(255, 183, 3) !important;
+    color: #F5EBDC !important;
+    
+    font-family: 'VarsityTeam', sans-serif !important;
+    font-size: 20px !important;
+    font-weight: bold !important;
+    letter-spacing: 2px !important;
+    
+    padding: 8px 18px !important;
+    border-radius: 10px !important;
+    z-index: 9999 !important; /* Siempre arriba */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6), 0 0 12px rgba(255, 183, 3, 0.4) !important;
+    pointer-events: none !important;
+    white-space: nowrap !important;
+}
+
+/* Zona de texto inferior ("Familia Qbo" / Título) libre de blur y súper visible */
+.card.sin-precio .card__info {
+    position: relative !important;
+    z-index: 5 !important;
+    background-color: rgba(25, 42, 72, 0.98) !important; /* Fondo firme para que no se mezcle */
+}
+
+/* Aseguramos que la categoría y el título se vean con tus colores pedidos (#F5EBDC y el amarillo solar) */
+.card.sin-precio .card__category {
+    color: rgb(255, 183, 3) !important;
+}
+
+.card.sin-precio .card__title {
+    color: #F5EBDC !important;
+    text-shadow: 0 0 6px rgba(48, 72, 118, 0.8) !important;
+}
+
+/* Efecto hover limpio */
+.card.sin-precio:hover {
+    transform: translateY(-4px) scale(1.02) !important;
+}
+
+.card.sin-precio:hover .card__img img {
+    filter: brightness(0.65) blur(2.5px) !important;
+    transform: none !important;
+}
+
+
+
+
+
+
 
 
 /* Distribución principal */
@@ -132,9 +545,10 @@ body {
     align-items: center;
     width: 70%;
     gap: 40px;
+    margin-bottom: 100px;
 }
 
-.cont_p_reverse{
+.cont_p_reverse {
     flex-direction: row-reverse;
 }
 
@@ -146,17 +560,69 @@ body {
 }
 
 
+
 .precio-modelo {
     font-size: 40px;
     text-align: center;
-    color: #e0d19c;
+    color: #ffaa00 !important;
+    text-shadow: 0 0 10px rgba(255, 102, 0, 0.8) !important;
     margin: 0;
     font-family: 'VarsityTeam', sans-serif;
     letter-spacing: 2px;
 }
 
-.precio-modelo p{
-margin: 0;
+.precio-modelo p {
+    margin: 0;
+}
+
+
+
+
+
+/* =====================================================
+   DISTRIBUCIÓN PRINCIPAL Y TABLAS - ESTILO VERANO ☀️
+   ===================================================== */
+
+.divisiones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.contenedor-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+    gap: 40px;
+    margin-bottom: 100px;
+}
+
+.cont_p_reverse {
+    flex-direction: row-reverse;
+}
+
+.link_precio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.precio-modelo {
+    font-size: 40px;
+    text-align: center;
+    color: rgb(255, 183, 3) !important; /* Amarillo/dorado solar brillante */
+    text-shadow: 0 0 10px rgba(255, 234, 0, 0.6) !important;
+    margin: 0;
+    font-family: 'VarsityTeam', sans-serif;
+    letter-spacing: 2px;
+}
+
+.precio-modelo p {
+    margin: 0;
 }
 
 /* Tabla */
@@ -168,11 +634,22 @@ margin: 0;
 
 .cont_tabla h2 {
     font-size: 3em;
-    color: #e0d19c;
     margin-bottom: 25px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    text-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+    text-shadow: 0 3px 8px rgba(48, 72, 118, 0.6);
+}
+
+.cont_tabla p,
+.cont_tabla strong {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    font-style: italic;
+    margin-top: 1rem;
+    color: #304876 !important; 
+    letter-spacing: 2px;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
 }
 
 .table-responsive {
@@ -185,46 +662,55 @@ table {
     padding: 0;
     width: 100%;
     border-collapse: collapse;
-    background-color: #2b0220;
-    border: 1px solid #4d0d3b;
+    background-color: rgba(48, 72, 118, 0.95); /* Fondo azul nocturno veraniego */
+    border: 2px solid rgb(255, 183, 3); /* Marco dorado de sol */
+    box-shadow: 0 0 20px rgba(48, 72, 118, 0.7);
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-th, td {
+/* Celdas generales */
+th,
+td {
     letter-spacing: 1px;
     user-select: none;
-    padding: 18px;
-    font-size: 1.3em;
-    color: #e0d19c;
-    border-bottom: 1px solid #4d0d3b;
-    transition: background-color 0.3s ease, color 0.3s ease;
+    padding: 16px 18px;
+    font-size: 1.2em;
+    color: #ffe1a4; /* Texto claro en tono crema */
+    border-bottom: 1px solid rgba(255, 234, 0, 0.2);
+    background-color: rgba(35, 55, 90, 0.8); /* Azul interno más profundo */
 }
 
+/* Cabecera de la tabla */
 th {
-    background-color: #4d0d3b;
+    background-color: rgba(25, 42, 72, 0.98);
     font-weight: bold;
     text-transform: uppercase;
     letter-spacing: 1.5px;
-    border-bottom: 2px solid #e0d19c;
+    color: rgb(255, 183, 3); /* Títulos de cabecera en dorado */
+    border-bottom: 2px solid rgb(255, 183, 3);
 }
 
+/* Columna izquierda (Alto, Ancho, etc.) */
 td.titulo_td {
     font-weight: bold;
-    background-color: #381630;
+    background-color: rgba(20, 35, 60, 0.95);
+    color: #ffe1a4;
+    border-right: 1px solid rgba(255, 234, 0, 0.2);
 }
 
+/* Efecto hover al pasar el cursor por la fila */
 tr:hover td {
-    background-color: #4d0d3b;
-    color: #ffffff;
-    transition: background-color 0.3s ease, color 0.3s ease;
+    background-color: rgba(255, 158, 0, 0.25) !important; /* Toque cálido solar al pasar el mouse */
+    color: #ffffff !important;
 }
 
 table tr:last-child td {
     border-bottom: none;
 }
+
+
+
 
 /* Carrusel */
 .cont_carruInfo,
@@ -233,7 +719,8 @@ table tr:last-child td {
     flex-direction: column;
 }
 
-.con_carru {
+.con_carru,
+.cont_carru2 {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -261,6 +748,7 @@ table tr:last-child td {
     width: 100%;
     height: 100%;
     object-fit: cover;
+
 }
 
 
@@ -269,7 +757,8 @@ table tr:last-child td {
 .lista_kit {
     text-align: left;
     color: #e0d19c;
-    list-style-type: none; /* Elimina las viñetas predeterminadas */
+    list-style-type: none;
+    /* Elimina las viñetas predeterminadas */
     padding: 0;
     font-size: 1.4em;
     margin-top: 25px;
@@ -281,8 +770,10 @@ table tr:last-child td {
 
 /* Personalizar el símbolo de la lista */
 .lista_kit li::before {
-    content: "- "; /* Añade un guion antes de cada elemento */
-    color: #e0d19c; /* Mantiene el mismo color */
+    content: "- ";
+    /* Añade un guion antes de cada elemento */
+    color: #e0d19c;
+    /* Mantiene el mismo color */
 }
 
 
@@ -294,7 +785,8 @@ table tr:last-child td {
     align-items: flex-start;
 }
 
-h1, h2 {
+h1,
+h2 {
     font-family: 'VarsityTeam';
     src: url('../font/VarsityTeam-Bold.otf') format('opentype');
     color: var(--color-SecundarioOscuro);
@@ -302,7 +794,7 @@ h1, h2 {
 }
 
 h1 {
-    font-size: 3.3em;
+    font-size: 3em;
     margin-bottom: 20px;
 }
 
@@ -333,18 +825,69 @@ h1 {
     margin: 0 0 5px;
 }
 
-.btn-tienda {
-    background-color: var(--color-SecundarioOscuro);
-    color: #000000;
-    padding: 10px 15px;
+
+
+
+
+
+/* Estilos para btn-tienda2 (WhatsApp) */
+.btn-tienda2 {
+    display: inline-flex;
+    align-items: center;
+    padding: 15px 20px;
+    font-size: 1em;
+    color: #FFF;
+    background-color: #25D366;
     text-decoration: none;
-    font-weight: bold;
-    transition: background-color 0.3s ease;
+    border-radius: 8px;
+    box-shadow: 0 0 12px rgba(37, 211, 102, 0.4);
+    transition: all 0.3s ease;
+}
+
+/* Imagen del logo de WhatsApp */
+.btn-tienda2 .logo-icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+}
+
+.btn-tienda2:hover {
+    background-color: #20b858;
+    box-shadow: 0 0 20px rgba(37, 211, 102, 0.8), 0 0 10px #ff6600; /* Toque naranja de verano en el hover */
+    transform: scale(1.03);
+}
+
+.btn-tienda2:focus {
+    outline: none;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Estilos para btn-tienda (Encargar por WhatsApp / Naranja verano) */
+.btn-tienda {
+    background-color: #ff6600 !important;
+    color: #000000 !important;
+    font-weight: bold !important;
+    border-radius: 8px !important;
+    box-shadow: 0 0 12px rgba(255, 102, 0, 0.6) !important;
+    transition: all 0.3s ease !important;
+    padding: 6px 12px;
+    text-decoration: none;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    display: inline-block;
+    text-align: center;
+    font-size: 0.95rem; 
 }
 
 .btn-tienda:hover {
-    background-color: var(--color-SecundarioOscuro);
+    background-color: #ff8533 !important;
+    box-shadow: 0 0 20px #ff6600 !important;
+    transform: scale(1.05) !important;
 }
+
+
+
+
 
 /* Características y listas */
 .cont_caracteristicas li,
@@ -378,32 +921,197 @@ h1 {
     align-items: center;
     text-align: center;
     flex-direction: column;
-    background-image: linear-gradient(rgba(2,0,36,0) 0%, rgba(0,0,0,1) 100%), url('../img/f1.jpg');
+    background-image: linear-gradient(rgba(2, 0, 36, 0) 0%, rgba(0, 0, 0, 1) 100%), url('../img/f1.jpg');
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
     height: 400px;
-    user-select: none; /* Evita la selección de texto */
-    -webkit-user-select: none; /* Para Safari */
-    -moz-user-select: none; /* Para Firefox */
-    -ms-user-select: none; /* Para Internet Explorer */
+    user-select: none;
+    /* Evita la selección de texto */
+    -webkit-user-select: none;
+    /* Para Safari */
+    -moz-user-select: none;
+    /* Para Firefox */
+    -ms-user-select: none;
+    /* Para Internet Explorer */
+}
+
+.contQbo1 h2 {
+    color: #F5EBDC !important;
 }
 
 .contQbo1 p {
     font-size: 1.2rem;
-    color: white;
+    color: #F5EBDC !important;
     font-style: italic;
 }
 
-/* Ajustes de tamaño y disposición para pantallas más pequeñas */
-@media screen and (max-width: 1200px) {
-    .card {
-        width: 20%; 
-        
+
+
+
+/* ==========================================================================
+   ☀️ SECCIÓN MODO VERANO / NOCTURNO (Con nuevo tono solar)
+   ========================================================================== */
+
+/* 1. Fondo de productos y contenedor principal */
+body {
+    background-color: #304876 !important; /* Fondo azul nocturno veraniego */
+    color: #ffe1a4 !important; /* Tipografía clara en tono crema */
+}
+
+.contenedor-principal {
+    border-radius: 24px !important;
+    backdrop-filter: blur(5px) !important;
+}
+
+/* 2. Carruseles Redondeados */
+.carru_cont_producto, 
+.carru_cont_producto2 {
+    border: 3px solid rgb(255, 183, 3) !important; /* Nuevo amarillo solar */
+    border-radius: 20px !important;
+    overflow: hidden !important;
+    box-shadow: 0 0 25px rgba(255, 183, 3, 0.4) !important;
+    background-color: rgba(30, 48, 80, 0.95) !important;
+}
+
+.carousel-inner,
+.carousel-item img {
+    border-radius: 16px !important;
+}
+
+/* 3. Estilo verano para las Tablas */
+table {
+    background-color: rgba(48, 72, 118, 0.95) !important;
+    border: 2px solid rgb(255, 183, 3) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.6) !important;
+}
+
+th {
+    background-color: rgba(25, 42, 72, 0.98) !important;
+    color: rgb(255, 183, 3) !important; /* Títulos de cabecera con el nuevo tono */
+    border-bottom: 2px solid rgb(255, 183, 3) !important;
+}
+
+td.titulo_td {
+    background-color: rgba(20, 35, 60, 0.95) !important;
+    color: #ffe1a4 !important;
+}
+
+td {
+    color: #ffe1a4 !important;
+    background-color: rgba(35, 55, 90, 0.8) !important;
+    border-bottom: 1px solid rgba(255, 183, 3, 0.2) !important;
+}
+
+tr:hover td {
+    background-color: rgba(255, 183, 3, 0.2) !important; /* Toque cálido con el nuevo color al pasar el mouse */
+    color: #ffffff !important;
+}
+
+/* 4. Botones de Tienda */
+.btn-tienda {
+    background-color: rgb(255, 183, 3) !important; /* Botón con el nuevo tono solar */
+    color: #304876 !important; /* Texto oscuro para alto contraste y elegancia */
+    font-weight: bold !important;
+    border-radius: 8px !important;
+    box-shadow: 0 0 15px rgba(255, 183, 3, 0.5) !important;
+    transition: all 0.3s ease !important;
+    border: 1px solid rgba(255, 255, 255, 0.4) !important;
+}
+
+.btn-tienda:hover {
+    background-color: #ffffff !important; /* Pasa a blanco brillante al hacer hover */
+    color: #304876 !important;
+    box-shadow: 0 0 25px rgb(255, 183, 3), 0 0 10px rgba(255, 255, 255, 0.8) !important;
+    transform: scale(1.05) !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   Ajustes de tamaño y disposición para pantallas más pequeñas
+   ========================================== */
+
+
+@media (max-width: 1450px) {
+    .link_precio {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1px; /* espacio mínimo */
+        margin-top: 10px;
+    }
+
+    .precio-modelo {
+        font-size: 3rem;
+        margin-bottom: 0;
+    }
+
+    .btn-tienda {
+        width: 100%;
+        max-width: 260px;
+        margin-top: 1px;
+        margin-bottom: 0; /* clave */
+        padding: 14px 14px;
+    border-radius: 8px;
     }
 }
 
-@media screen and (max-width: 1000px){
+@media (max-width: 768px) {
+    .link_precio {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .precio-modelo {
+        font-size: 3rem;
+    }
+
+    .btn-tienda {
+        width: 100%;
+        max-width: 260px;
+    }
+}
+
+@media (max-width: 480px) {
+    .precio-modelo {
+        font-size: 26px;
+    }
+
+    .btn-tienda {
+        font-size: 0.85rem;
+        padding: 8px 12px;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .card {
+        width: 20%;
+
+    }
+}
+
+@media screen and (max-width: 1000px) {
     .contenedor-principal {
         display: flex;
         flex-direction: column;
@@ -412,42 +1120,66 @@ h1 {
 }
 
 @media screen and (max-width: 768px) {
+    .cards {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 70px;
+        max-width: 1200px;
+        margin: 50px auto 0;
+        user-select: none;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+    }
+    
     .card {
         width: 30%;
-        
+        background-color: #e0d19c;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0px 13px 10px -7px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: all 0.4s ease;
+        position: relative;
+        margin-bottom: 30px;
+        border: 2px solid transparent;
     }
 
     .contenedor-principal {
-        flex-direction: column; 
+        flex-direction: column;
     }
 
     .carru_cont_producto {
-        max-width: 100%; 
+        max-width: 100%;
     }
 
     .divisiones {
-        flex-direction: column; 
+        flex-direction: column;
     }
 
-    .con_carru, .cont_tabla {
-        max-width: 100%; 
-        width: 100%; 
+    .cont_tabla {
+        max-width: 100%;
+        width: 100%;
     }
 }
 
 @media screen and (max-width: 580px) {
     .card {
         height: 150px;
-        width: 40%; 
+        width: 40%;
         margin: 7px;
     }
 
     .card__info {
-        padding: 5px; /* Ajusta el relleno en pantallas pequeñas */
-        font-size: 14px; /* Ajusta el tamaño de fuente para pantallas pequeñas */
+        padding: 5px;
+        /* Ajusta el relleno en pantallas pequeñas */
+        font-size: 14px;
+        /* Ajusta el tamaño de fuente para pantallas pequeñas */
     }
 
-    .cards{
+    .cards {
         gap: 0;
     }
 
@@ -463,12 +1195,22 @@ h1 {
         height: 320px;
     }
 
-
+/*
     .precio-modelo {
         font-size: 1.5rem;
     }
-
-    .cont_tabla h2{
+*/
+    .cont_tabla h2 {
         font-size: 2rem;
     }
+
+    .cont_tabla tr {
+        font-size: 10px;
+    }
+}
+
+@media screen and (max-width: 410px) {
+.cont_tabla tr {
+    font-size: 8px;
+}
 }

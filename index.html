@@ -5,11 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Todo Parrillas</title>
+    <link rel="shortcut icon" href="img/web.png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/estilo.css">
 </head>
+
+
+
+
 
 <body>
 
@@ -21,7 +26,7 @@
             <div class="container-fluid cont_res">
                 <div class="d-flex justify-content-between align-items-center cont_desplegable">
                     <a href="index.html" class="logo_res navbar-brand">
-                        <img src="img/logo.png" draggable="false" alt="LOGO">
+                        <img src="img/Logo2.png" draggable="false" alt="LOGO">
                     </a>
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                         data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
@@ -46,7 +51,7 @@
                                         </div>
                                     </a>
                                 </li>
-                                
+
                                 <li>
                                     <a href="vistaQBO.html">
                                         <p class="li_productos">QBO</p>
@@ -76,66 +81,134 @@
                                 </li>
                             </ul>
                         </li>
-                        <li class="logo_img"><a href="index.html"><img src="img/logo.png" alt="LOGO"></a></li>
-                        <li><a href="https://todoparrillas.mercadoshops.com.ar/" target="_blank">Tienda</a></li>
-                        <li><a href="https://api.whatsapp.com/send/?phone=5491160249087&text&type=phone_number&app_absent=0"
-                                target="_blank">Contacto</a>
+                        <li class="logo_img"><a href="index.html"><img src="img/Logo2.png" alt="LOGO"></a></li>
+                        <li>
+                            <a href="#" id="openFsModal">Tienda</a>
                         </li>
+                        <li><a href="https://api.whatsapp.com/send?phone=5491160249087&text=Hola,%20quisiera%20hacer%20una%20consulta."
+                                target="_blank" rel="noopener noreferrer">Contacto</a></li>
+                                <li class="nav-item"></li>
+
                     </ul>
                 </div>
             </div>
         </nav>
+        
+        <!-- BOTÓN modo verano FLOTANTE ARRIBA A LA DERECHA -->
+<a href="#" id="toggleveranoBtn" class="btn-verano-flotante">
+    ☀️ <span id="veranoText">modo verano</span>
+</a>
     </header>
 
     <main>
 
+
+        <!-- MODAL FUERA DE SERVICIO -->
+        <div class="fs-overlay" id="fsOverlay">
+            <div class="fs-box">
+
+                <button type="button" class="fs-close" id="fsClose">✕</button>
+
+                <h2 class="fs-title">Tienda online fuera de servicio</h2>
+
+                <p class="fs-text">
+                    <strong>Volvemos cuando el asado esté a punto 🥩🔥</strong>
+                </p>
+
+                <p class="fs-text">Podés comprar online por acá 👇</p>
+
+                <div class="fs-buttons">
+
+                    <!-- WhatsApp -->
+                    <a href="https://api.whatsapp.com/send?phone=5491160249087&text=Hola,%20vengo%20desde%20la%20tienda%20y%20quiero%20hacer%20una%20compra%20por%20WhatsApp."
+                        class="fs-btn fs-whatsapp" target="_blank">
+                        <img src="img/icono1.png" alt="WhatsApp">
+                        Comprar por WhatsApp
+                    </a>
+                </div>
+                <div class="fs-directions">
+                    <div class="fs-directions-content" id="fsDirectionsContent">
+                        <strong>De forma presencial en nuestros locales</strong><br>
+                        (estamos abiertos 😄)<br><br>
+
+                        📍 <strong>Av. Álvarez Thomas 1200</strong><br>
+                        Exposición y ventas<br>
+                        <span class="fs-hours">
+                            Lunes a viernes: 10 a 13 y 14 a 18<br>
+                            Sábados: 10 a 14
+                        </span><br><br>
+
+                        📍 <strong>Av. Marcelo T. de Alvear 2645 (Caseros)</strong><br>
+                        Fábrica y ventas<br>
+                        <span class="fs-hours">
+                            Lunes a viernes: 7:30 a 16<br>
+                            Sábados: 7:30 a 12
+                        </span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+
+
         <section class="videos">
-            <!-- Carru video -->
+            <!-- Carrusel de video -->
             <div id="carouselExampleIndicators" class="carousel slide videos_carru">
-                <div class="carousel-indicators">
-                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
-                        class="active" aria-current="true" aria-label="Slide 1"></button>
-                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
-                        aria-label="Slide 2"></button>
+                <div class="carousel-inner">
+                    <div class="carousel-item2 active">
+                        <!-- Video con atributos correctos -->
+                        <video src="img/videos/principal.mp4" autoplay muted loop playsinline></video>
+                        <div class="overlay"></div> <!-- Overlay para la placa negra -->
+                    </div>
                 </div>
 
                 <div class="content1">
-                    <img src="img/TodoParrillas.png" alt="Todo Parrilla" draggable="false" class="logo-parrilla">
-                </div>
-
-                <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <video src="img/v1.mp4" autoplay muted loop playsinline></video>
-                    </div>
-                    <div class="carousel-item">
-                        <video src="img/v1.mp4" autoplay muted loop playsinline></video>
-                    </div>
-                </div>
+    <div class="logo-parrilla-container">
+        <img src="img/TodoParrillas2.png" alt="Todo Parrilla" draggable="false" class="logo-parrilla">
+    </div>
+</div>
             </div>
 
+            <!-- Flecha animada -->
+            <div class="arrow">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
         </section>
+
+
+
+
 
         <section class="container conteinerinfo" id="conteinerinfo">
+            <!-- Enlace invisible para anclar el desplazamiento -->
+            <a id="sobre-nosotros-ancla" style="position: absolute; top: -350px;"></a>
             <div class="row">
                 <div class="col-lg-5 mb-3">
-                    <h2>Quienes Somos</h2>
-                    <p>Todo Parrillas es una empresa líder en la creación y venta de parrillas de alta calidad a nivel
-                        mundial. Con años de experiencia en el sector, nos hemos dedicado a diseñar y fabricar parrillas
-                        que no solo cumplen con los más altos estándares de funcionalidad y durabilidad, sino que
-                        también aportan un toque de elegancia a cualquier espacio al aire libre.</p>
+                    <h2>Quienes Somos </h2>
+                    <p>Todo Parrillas es una pyme argentina con más de 40 años en el mercado. Creamos y comercializamos
+                        productos propios y exclusivos. Desde la idea hasta la fabricación, entrega y armado, estamos en
+                        todo el proceso sin intermediarios ni tercerizados para garantizar un servicio premium.</p>
                 </div>
                 <div class="col-lg-5 mb-3">
-                    <h2>Nuestra Misión</h2>
-                    <p>Nuestra misión es ofrecer a nuestros clientes una experiencia inigualable en la preparación de
-                        alimentos al aire libre. Nos enorgullecemos de brindar productos innovadores que facilitan y
-                        enriquecen el arte de la parrilla, convirtiendo cada comida en una celebración.</p>
+                    <h2>Compromiso con el Cliente</h2>
+                    <p>Sabemos que rara vez somos la primera opción, probablemente tampoco vamos a ser tu primera marca
+                        de parrilla, pero estamos seguros que después de que conozcas nuestros productos y servicios no
+                        vas a seguir buscando alternativas. Nos vamos a convertir en tu primera opción y en tu única
+                        marca de parrillas.</p>
                 </div>
             </div>
         </section>
 
-        <section class="maingallery"> 
+        <section class="maingallery">
+            <!-- Enlace invisible para anclar el desplazamiento -->
+            <a id="galery" style="position: absolute; top: -200px;"></a>
             <div class="gallleryprducts">
-                <img src="img/galeria1.jpg" alt="Imagen representativa de Barba">
+                <img src="img/galeria1.jpg" alt="Imagen representativa de Barba" class="show">
                 <img src="img/galeria2.jpg" alt="Imagen representativa de QBO">
                 <img src="img/galeria3.jpg" alt="Imagen representativa de Gas">
                 <img src="img/galeria4.jpg" alt="Imagen representativa de Herrajes y proyectos">
@@ -150,75 +223,88 @@
                 <a href="vistaHerraje.html" class="galeria-name herrajes_galeria" data-img="3">Herrajes y proyectos</a>
             </div>
         </section>
-        
 
-        <section class="container conteinerinfo">
-            <div class="row">
-                <div class="col-lg-5 mb-3">
-                    <h2>Calidad y Artesanía</h2>
-                    <p>Cada parrilla que sale de nuestras instalaciones es el resultado de un riguroso proceso de diseño
-                        y fabricación. Utilizamos los mejores materiales disponibles y aplicamos técnicas avanzadas de
-                        producción para garantizar que cada producto sea resistente, funcional y estéticamente
-                        atractivo. Nuestro compromiso con la calidad se refleja en la satisfacción de nuestros clientes
-                        alrededor del mundo.</p>
-                </div>
-                <div class="col-lg-5 mb-3">
-                    <h2>Innovación Constante</h2>
-                    <p>La innovación está en el corazón de Todo Parrillas. Nos mantenemos a la vanguardia de las
-                        tendencias y tecnologías para ofrecer productos que no solo cumplen con las necesidades actuales
-                        de nuestros clientes, sino que también anticipan y superan sus expectativas. Desde parrillas
-                        tradicionales hasta las más modernas con tecnología avanzada, ofrecemos una amplia gama de
-                        opciones para todos los amantes de la parrilla.</p>
-                </div>
+
+
+
+        <section class="container centralcontainer" id="centralcontainer">
+            <div class="centralcontent">
+                <h2>INNOVACION Y TRANSFORMACION CONSTANTE</h2>
+                <p>Comenzamos siendo una fabrica de parillas premoldeadas, con el correr de los años incorporamos
+                    herrería y parrillas portátiles, para finalmente hoy ser fabricantes y verdaderos artesanos de
+                    parrillas portátiles y herrería de obra para parrilla.
+                    Somos expertos en no quedarnos quietos, por curiosidad y necesidad estamos siempre en movimiento
+                    adaptándonos a los nuevos hábitos de consumo y espacios; por convicción siempre te vamos a llevar el
+                    mejor producto, con la mejor calidad y el mejor detalle.
+                </p>
+                <strong>PATIOS, QUINCHOS, TERRAZAS Y BALCONES; PARRILLAS A GAS O CARBÓN ¡QUE NINGÚN ESPACIO SE QUEDE SIN
+                    SU
+                    PARRILLA!
+                </strong>
             </div>
         </section>
+
 
         <section class="tienda">
             <h2>Tiendas</h2>
             <p>Conocé nuestras sucursales</p>
         </section>
 
-        <section class="container conteinerinfo">
-            <div class="row">
-                <div class="col-lg-5">
+
+
+
+        <section class="tienda-informacion">
+            <a id="tiendas" style="position: absolute; top: -100px;"></a>
+            <div class="fila-informacion">
+                <div class="columna-informacion">
                     <h2>Exposición y ventas</h2>
-                    <div class="mb-4 mt-4">
-                        <h3>Dirección</h3>
-                        <ul>
-                            <li>Av. Marcelo T. de Alvear 2645</li>
-                            <li>Ciudad Autónoma de Buenos Aires</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h3>Contacto</h3>
-                        <ul>
-                            <li>(+54 11) 4750-2955</li>
-                            <li>info@todoparrillas.com.ar</li>
-                        </ul>
+                    <p>Lunes a Viernes de 10:00 a 13:00 y de 14:00 a 18:00 /
+                        Sábados de 10:00 a 14:00 /
+                        Feriados consultar</p>
+                    <div class="margen-abajo margen-arriba">
+                        <div class="infocaja">
+                            <h3>Dirección</h3>
+                            <ul>
+                                <li>Álvarez Thomas 1200</li>
+                                <li>Ciudad Autónoma de Buenos Aires</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3>Contacto</h3>
+                            <ul>
+                                <li>(+54) 1154143943</li>
+                                <li>info@todoparrillas.com.ar</li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
-                <div class="col-lg-5">
+                <div class="columna-informacion">
                     <h2>Fábrica y ventas</h2>
-
-                    <div class="mb-4 mt-4">
-                        <h3>Dirección</h3>
-                        <ul>
-                            <li>Álvarez Thomas 1200</li>
-                            <li>Provincia de Buenos Aires</li>
-                        </ul>
-                    </div>
-
-                    <div>
-                        <h3>Contacto</h3>
-                        <ul>
-                            <li>(+54 11) 4552-8558</li>
-                            <li>info@todoparrillas.com.ar</li>
-                        </ul>
+                    <p>Lunes a Viernes de 7:30 a 16:00 /
+                        Sábados de 7:00 a 12:00 /
+                        Feriados consultar</p>
+                    <div class="margen-abajo margen-arriba">
+                        <div class="infocaja">
+                            <h3>Dirección</h3>
+                            <ul>
+                                <li>Av. Marcelo T. de Alvear 2645 / Caseros</li>
+                                <li>Provincia de Buenos Aires</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3>Contacto</h3>
+                            <ul>
+                                <li>(+54) 1160249087</li>
+                                <li>info@todoparrillas.com.ar</li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
             </div>
-
         </section>
+
+
+
 
         <section class="contenedor-mapa">
             <div id="map-container" class="mapa">
@@ -228,50 +314,50 @@
             </div>
         </section>
 
-
-        <section class="container conteinerinfo" id="corporativo">
-            <div class="row">
-                <div class="col-lg-5 mb-3">
-                    <h2>Presencia Global</h2>
-                    <p>Nuestra pasión por la parrilla no conoce fronteras. Hemos establecido una sólida red de
-                        distribución que nos permite llevar nuestros productos a clientes en todo el mundo. No importa
-                        en qué parte del planeta te encuentres, puedes contar con Todo Parrillas para elevar tu
-                        experiencia culinaria al aire libre.</p>
-                </div>
-                <div class="col-lg-5 mb-3">
-                    <h2>Compromiso con el Cliente</h2>
-                    <p>Para nosotros, el cliente siempre es lo primero. Nos esforzamos por ofrecer un servicio
-                        excepcional desde el momento en que conoces nuestros productos hasta mucho después de la compra.
-                        Nuestro equipo de atención al cliente está siempre disponible para resolver tus dudas y
-                        garantizar que tu experiencia con Todo Parrillas sea completamente satisfactoria.</p>
-                </div>
+        <section class="container centralcontainer" id="centralcontainer">
+            <div class="centralcontent">
+                <h2>TENÉ TU TODO PARRILLAS EN CUALQUIER PARTE DEL MUNDO
+                </h2>
+                <p>Tenemos la experiencia y las herramientas necesarias para poder ofrecer una amplia variedad de
+                    servicios de venta y entrega exterior del país.
+                </p>
+                <p>B2C a travez de “exporta simple” con envios aéreos de hasta 300kg te dejamos la parrilla en el
+                    aeropuerto mas cercano a tu ciudad o en la puerta de tu casa directo desde Buenos Aires.</p>
+                <p>B2B envíos marítimos LCL o FCL, cotizaciones FOB Bs As o CIF al puerto de destino.
+                </p>
             </div>
         </section>
 
 
         <div class="floating-container">
-            <div class="floating-button">
-                <p>+</p>
-            </div>
-            <div class="element-container">
-                <a href="https://www.google.com/maps/place/Av.+%C3%81lvarez+Thomas+1200,+C1427CCY+Cdad.+Aut%C3%B3noma+de+Buenos+Aires/@-34.5785539,-58.458428,17z/data=!3m1!4b1!4m6!3m5!1s0x95bcb5de148ca6c5:0x7a0bda2d48612db2!8m2!3d-34.5785539!4d-58.458428!16s%2Fg%2F11bw4cj4n0?entry=ttu"
-                    class="float-element tooltip-left">
-                    <img src="img/icono3.png" alt="Contacto" />
-                </a>
-                <a href="https://todoparrillas.mercadoshops.com.ar/" class="float-element tooltip-left">
-                    <img src="img/icono2.png" alt="Tienda" />
-                </a>
-                <a href="https://api.whatsapp.com/send/?phone=5491160249087&text&type=phone_number&app_absent=0"
-                    class="float-element tooltip-left">
-                    <img src="img/icono1.png" alt="Warap" />
-                </a>
-            </div>
-        </div>
+    <div class="floating-button" aria-label="Menú flotante">
+        <!-- Botón principal (la calabaza con los tres puntos vectoriales) -->
+    </div>
+    <div class="element-container">
+        <!-- 1. Contacto / Maps -->
+        <a href="https://maps.app.goo.gl/fYWkV2iST6nD9RFA8" class="float-element tooltip-left"
+            aria-label="Contacto" target="_blank">
+            <img src="img/icono3.png" alt="Contacto" />
+        </a>
+        
+        <!-- 2. WhatsApp -->
+        <a href="https://wa.me/5491160249087?text=Hola!%20%0ATe%20escribo%20desde%20la%20web.%0AQuería%20hacer%20una%20consulta%20"
+            class="float-element tooltip-left" aria-label="WhatsApp" target="_blank">
+            <img src="img/icono1.png" alt="WhatsApp" />
+        </a>
+        
+        <!-- 3. Instagram -->
+        <a href="https://www.instagram.com/todo_parrillas/?hl=es" class="float-element tooltip-left"
+            aria-label="Instagram" target="_blank">
+            <img src="img/icono4.png" alt="Instagram" />
+        </a>
+    </div>
+</div>
 
 
-        <button id="scroll_btn">
-            <p>↑</p>
-        </button>
+
+
+        <button id="scroll_btn" title="Volver arriba"></button>
 
 
     </main>
@@ -281,56 +367,67 @@
             <div class="container_footer">
                 <div class="row cont_footer">
                     <div class="col-12 col-md-6 col-lg-2 ms-lg-4 footer-section">
-                        <h2>Ayuda</h2>
+                        <h2>Exposición y ventas</h2>
                         <ul class="list-unstyled">
-                            <li><a href="https://api.whatsapp.com/send/?phone=5491160249087&text&type=phone_number&app_absent=0"
-                                    target="_blank">Contacto</a></li>
-                            <li><a href="teminosycondiciones.html" target="_blank">Términos y Condiciones</a></li>
-                            <li><a href="politicasyprivacidad.html" target="_blank">Políticas de Privacidad</a></li>
+                            <li>Av. Álvarez Thomas 1200</li>
+                            <li>(+54) 1154143943</li>
+                            <li>info@todoparrillas.com.ar</li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-2 footer-section">
+                        <h2>Fábrica y ventas</h2>
+                        <ul class="list-unstyled">
+                            <li>Av. Marcelo T. de Alvear 2645</li>
+                            <li>(+54) 1160249087</li>
+                            <li>info@todoparrillas.com.ar</li>
                         </ul>
                     </div>
                     <div class="col-12 col-md-6 col-lg-2 footer-section">
                         <h2>Todo parrilla</h2>
                         <ul class="list-unstyled">
-                            <li><a href="https://todoparrillas.mercadoshops.com.ar/" target="_blank">Tienda</a></li>
-                            <li><a href="#conteinerinfo">Sobre Nosotros</a></li>
-                            <li><a href="#corporativo">Corporativo</a></li>
-                        </ul>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-2 footer-section">
-                        <h2>Casa central</h2>
-                        <ul class="list-unstyled">
-                            <li>Av. Álvarez Thomas 1200</li>
-                            <li>(+54 11) 4750-2955</li>
-                            <li>info@todoparrillas.com.ar</li>
+                            <li><a href="#sobre-nosotros-ancla">Sobre Nosotros</a></li>
+                            <li><a href="#galery">Productos</a></li>
+                            <li><a href="#tiendas">Tiendas</a></li>
                         </ul>
                     </div>
                     <div class="col-12 col-md-6 col-lg-1 footer-section">
                         <h2>Social</h2>
                         <ul class="list-unstyled">
-                            <li><a href="#">Facebook</a></li>
-                            <li><a href="#">Instagram</a></li>
-                            <li><a href="#">YouTube</a></li>
+                            <li><a href="https://www.instagram.com/todo_parrillas/?hl=es" target="_blank"
+                                    rel="noopener noreferrer">Instagram</a></li>
+                            <li><a href="https://www.youtube.com/@todo_parrillas" target="_blank"
+                                    rel="noopener noreferrer">YouTube</a></li>
+                            <li>
+                                <a href="https://wa.me/5491160249087?text=Hola!%20%0ATe%20escribo%20desde%20la%20web.%0AQuería%20hacer%20una%20consulta%20"
+                                    target="_blank">
+                                    Tienda web
+                                </a>
+                            </li>
                         </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-
         <section class="footer-abajo">
             <div class="footer-logo">
-                <p>&copy; 2024 Todo Parrillas</p>
-                <img src="img/logo.png" alt="LOGO">
-                <p>AD/MM</p>
+                <strong>&copy; 2024 Todo Parrillas</strong>
+                <img src="img/Logo2.png" alt="LOGO">
+                <a class="ma"><img src="img/MA.png" alt="MA"></a>
             </div>
         </section>
 
     </footer>
+
+    <!-- Script -->
     <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
         crossorigin="anonymous"></script>
+<!-- Script verano -->
+ <script src="js-json/verano.js" defer></script>
+
+
 </body>
 
 </html>
