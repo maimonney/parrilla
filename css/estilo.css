@@ -16,46 +16,44 @@
 }
 
 
-
-
-
 /* ===== MODAL FUERA DE SERVICIO - ESTILO VERANO ☀️ ===== */
 
 
 .fs-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(20, 35, 60, 0.75);
-  backdrop-filter: blur(5px);
-  display: none; /* flex para mostrarlo */
-  align-items: center;
-  justify-content: center;
-  z-index: 999999;
-  padding: 20px;
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 35, 60, 0.75);
+    backdrop-filter: blur(5px);
+    display: none;
+    /* flex para mostrarlo */
+    align-items: center;
+    justify-content: center;
+    z-index: 999999;
+    padding: 20px;
 }
 
 .fs-box {
-  position: relative;
-  width: 100%;
-  max-width: 420px;
-  
-  background: radial-gradient(circle at 50% 0%, rgba(55, 85, 135, 0.98) 0%, rgba(30, 48, 80, 0.99) 85%) !important;
-  backdrop-filter: blur(12px) !important;
-  -webkit-backdrop-filter: blur(12px) !important;
-  
-  border: 2px solid rgb(255, 183, 3) !important; 
-  
-  padding: 35px 25px;
-  border-radius: 22px;
-  text-align: center;
-  color: #ffe1a4 !important;
-  
-  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7), 
-              0 0 30px rgba(255, 183, 3, 0.25),
-              inset 0 0 20px rgba(255, 183, 3, 0.15) !important;
-              
-  animation: fsFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-  overflow: hidden !important; 
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+
+    background: radial-gradient(circle at 50% 0%, rgba(55, 85, 135, 0.98) 0%, rgba(30, 48, 80, 0.99) 85%) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+
+    border: 2px solid rgb(255, 183, 3) !important;
+
+    padding: 35px 25px;
+    border-radius: 22px;
+    text-align: center;
+    color: #ffe1a4 !important;
+
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7),
+        0 0 30px rgba(255, 183, 3, 0.25),
+        inset 0 0 20px rgba(255, 183, 3, 0.15) !important;
+
+    animation: fsFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    overflow: hidden !important;
 }
 
 /* ==========================================================================
@@ -63,158 +61,221 @@
    ========================================================================== */
 
 .fs-box::before {
-  content: "" !important;
-  position: absolute !important;
-  bottom: -20px;
-  left: 20%;
-  width: 12px;
-  height: 12px;
-  background-color: rgba(255, 183, 3, 0.25);
-  border: 1px solid rgba(255, 183, 3, 0.6);
-  border-radius: 50%;
-  box-shadow: inset 0 0 4px rgba(255, 255, 255, 0.4);
-  animation: subirBurbuja 4s infinite ease-in-out;
-  pointer-events: none;
-  z-index: 1;
+    content: "" !important;
+    position: absolute !important;
+    bottom: -20px;
+    left: 20%;
+    width: 12px;
+    height: 12px;
+    background-color: rgba(255, 183, 3, 0.25);
+    border: 1px solid rgba(255, 183, 3, 0.6);
+    border-radius: 50%;
+    box-shadow: inset 0 0 4px rgba(255, 255, 255, 0.4);
+    animation: subirBurbuja 4s infinite ease-in-out;
+    pointer-events: none;
+    z-index: 1;
 }
 
 .fs-box::after {
-  content: "" !important;
-  position: absolute !important;
-  bottom: -20px;
-  right: 25%;
-  width: 8px;
-  height: 8px;
-  background-color: rgba(255, 255, 255, 0.2);
-  border: 1px solid rgba(245, 235, 220, 0.5);
-  border-radius: 50%;
-  box-shadow: inset 0 0 3px rgba(255, 255, 255, 0.5);
-  animation: subirBurbuja 3s infinite ease-in-out 1.5s;
-  pointer-events: none;
-  z-index: 1;
+    content: "" !important;
+    position: absolute !important;
+    bottom: -20px;
+    right: 25%;
+    width: 8px;
+    height: 8px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(245, 235, 220, 0.5);
+    border-radius: 50%;
+    box-shadow: inset 0 0 3px rgba(255, 255, 255, 0.5);
+    animation: subirBurbuja 3s infinite ease-in-out 1.5s;
+    pointer-events: none;
+    z-index: 1;
 }
 
 @keyframes subirBurbuja {
-  0% {
-    transform: translateY(0) translateX(0) scale(0.8);
-    opacity: 0;
-  }
-  20% {
-    opacity: 0.8;
-  }
-  80% {
-    opacity: 0.8;
-  }
-  100% {
-    transform: translateY(-380px) translateX(15px) scale(1.2);
-    opacity: 0;
-  }
+    0% {
+        transform: translateY(0) translateX(0) scale(0.8);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.8;
+    }
+
+    80% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-380px) translateX(15px) scale(1.2);
+        opacity: 0;
+    }
 }
 
 @keyframes fsFadeIn {
-  from {
-    opacity: 0;
-    transform: scale(0.95);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
 }
 
+/*! IMPORTANTE - se tomo el estilo fs para el POP-UP */
+
 .fs-close {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  background: none;
-  border: none;
-  font-size: 1.4rem;
-  cursor: pointer;
-  color: #ffe1a4 !important;
-  transition: color 0.3s ease;
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    color: #ffe1a4 !important;
+    transition: color 0.3s ease;
 }
 
 .fs-close:hover {
-  color: rgb(255, 183, 3) !important;
+    color: rgb(255, 183, 3) !important;
 }
 
 .fs-title {
-  font-size: 1.6rem;
-  margin: 0 0 10px;
-  color: #ffe1a4 !important;
-  text-shadow: 0 0 8px rgba(255, 183, 3, 0.4);
+    font-size: 1.6rem;
+    margin: 0 0 10px;
+    color: #ffe1a4 !important;
+    text-shadow: 0 0 8px rgba(255, 183, 3, 0.4);
 }
 
 .fs-text {
-  font-size: 1rem;
-  line-height: 1.5;
-  margin: 12px 0;
-  color: #ffe1a4 !important;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 12px 0;
+    color: #ffe1a4 !important;
 }
 
 .fs-buttons {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  margin: 22px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 22px 0;
 }
 
 .fs-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  width: 100%;
-  padding: 14px;
-  border-radius: 12px;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 1rem;
-  transition: transform 0.2s ease, box-shadow 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
 }
 
 .fs-btn:hover {
-  transform: scale(1.02);
+    transform: scale(1.02);
 }
 
 .fs-btn img {
-  width: 22px;
-  height: auto;
+    width: 22px;
+    height: auto;
 }
 
 .fs-whatsapp {
-  background: #25D366;
-  color: #ffffff;
-  box-shadow: 0 0 15px rgba(37, 211, 102, 0.4); 
+    background: #25D366;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(37, 211, 102, 0.4);
 }
 
 .fs-ml {
-  background: rgb(255, 183, 3);
-  color: #304876;
-  box-shadow: 0 0 15px rgba(255, 183, 3, 0.4);
+    background: rgb(255, 183, 3);
+    color: #304876;
+    box-shadow: 0 0 15px rgba(255, 183, 3, 0.4);
 }
 
 .fs-directions {
-  margin-top: 18px;
-  font-size: 0.95rem;
-  color: #ffe1a4 !important;
+    margin-top: 18px;
+    font-size: 0.95rem;
+    color: #ffe1a4 !important;
 }
 
 .fs-hours {
-  display: block;
-  font-size: 0.85rem;
-  color: #d1d9e6 !important;
-  margin-top: 4px;
+    display: block;
+    font-size: 0.85rem;
+    color: #d1d9e6 !important;
+    margin-top: 4px;
 }
 
+/* POP-UP */
+/*! IMPORTANTE - se tomo el estilo fs para el POP-UP */
+.pop_up_overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(8, 18, 38, 0.82);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999999;
+    padding: 20px;
+}
 
+.pop_up_box {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
 
+    /* Fondo azul profundo */
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30' viewBox='0 0 60 30'%3E%3Cpath d='M0 15 Q 15 5, 30 15 T 60 15' fill='none' stroke='%23C2A682' stroke-width='1.2' stroke-opacity='0.12'/%3E%3C/svg%3E"),
+        linear-gradient(to bottom, #FAF0E6 0%, #F5EBDC 100%);
 
+    background-size: 60px 30px, 100% 100%;
+    background-attachment: fixed;
 
+    border: 1px solid rgba(255, 193, 7, 0.65) !important;
 
+    padding: 35px 25px;
+    border-radius: 22px;
+    text-align: center;
 
+    color: #ffdf80 !important;
 
+    /* Sombras y brillo */
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.55),
+        0 0 25px rgba(255, 193, 7, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12);
 
+    animation: fsFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+
+    overflow: hidden !important;
+}
+
+.logo_pop_up img {
+    margin: 25px 0;
+    width: 100%;
+    object-fit: cover;
+}
+
+.pop_up_overlay {
+    display: none;
+}
+
+.pop_up_text {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 12px 0;
+    color: #243F67 !important;
+}
+
+/* ----- */
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -260,11 +321,13 @@ li {
 /* Header */
 header {
     background-color: #ffe1a4 !important;
-    background-image: 
+    background-image:
         linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, transparent 50%, rgba(48, 72, 118, 0.08) 100%),
         linear-gradient(45deg, rgba(48, 72, 118, 0.05) 0%, transparent 60%, rgba(255, 255, 255, 0.3) 100%) !important;
-    border-bottom: 3px solid #304876; /* Línea inferior */
-    box-shadow: 0 4px 20px rgba(255, 142, 0, 0.25); /* Sombra cálida suave */
+    border-bottom: 3px solid #304876;
+    /* Línea inferior */
+    box-shadow: 0 4px 20px rgba(255, 142, 0, 0.25);
+    /* Sombra cálida suave */
     position: fixed !important;
     top: 0;
     left: 0;
@@ -273,14 +336,12 @@ header {
     overflow: visible !important;
 }
 
-
-
-
-
 .logo_img img {
-    max-width: 400px !important; /* Ajuste de tamaño equilibrado */
+    max-width: 400px !important;
+    /* Ajuste de tamaño equilibrado */
     height: auto;
-    filter: drop-shadow(0 0 10px rgba(255, 183, 3, 0.4)); /* Brillo solar sutil */
+    filter: drop-shadow(0 0 10px rgba(255, 183, 3, 0.4));
+    /* Brillo solar sutil */
     transition: transform 0.3s ease;
 }
 
@@ -320,7 +381,8 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-    color: #FFB703; /* Acento amarillo al pasar el mouse por los links */
+    color: #FFB703;
+    /* Acento amarillo al pasar el mouse por los links */
 }
 
 
@@ -330,22 +392,32 @@ nav ul li a:hover {
 
 .arrow {
     position: absolute;
-    top: 90%; /* Ajusta este valor para mover la flecha más abajo sobre el video */
+    top: 90%;
+    /* Ajusta este valor para mover la flecha más abajo sobre el video */
     left: 50%;
-    transform: translate(-50%, -50%); /* Sin rotación inicial */
+    transform: translate(-50%, -50%);
+    /* Sin rotación inicial */
     cursor: pointer;
-    display: none; /* Oculta por defecto */
-    z-index: 10; /* Asegúrate de que esté por encima del video */
+    display: none;
+    /* Oculta por defecto */
+    z-index: 10;
+    /* Asegúrate de que esté por encima del video */
 }
 
 .arrow span {
     display: block;
-    width: 0; /* Cambiado para que no tengan ancho */
-    height: 0; /* Cambiado para que no tengan altura */
-    border-left: 12px solid transparent; /* Cambio para bordes transparentes */
-    border-right: 12px solid transparent; /* Cambio para bordes transparentes */
-    border-top: 15px solid white; /* Este es el borde que crea la flecha hacia abajo */
-    margin: -10px 0; /* Ajuste de margen */
+    width: 0;
+    /* Cambiado para que no tengan ancho */
+    height: 0;
+    /* Cambiado para que no tengan altura */
+    border-left: 12px solid transparent;
+    /* Cambio para bordes transparentes */
+    border-right: 12px solid transparent;
+    /* Cambio para bordes transparentes */
+    border-top: 15px solid white;
+    /* Este es el borde que crea la flecha hacia abajo */
+    margin: -10px 0;
+    /* Ajuste de margen */
     animation: animate 2s infinite;
 }
 
@@ -360,21 +432,26 @@ nav ul li a:hover {
 @keyframes animate {
     0% {
         opacity: 0;
-        transform: translateY(-10px); /* Movimiento hacia arriba */
+        transform: translateY(-10px);
+        /* Movimiento hacia arriba */
     }
+
     50% {
         opacity: 1;
     }
+
     100% {
         opacity: 0;
-        transform: translateY(10px); /* Movimiento hacia abajo */
+        transform: translateY(10px);
+        /* Movimiento hacia abajo */
     }
 }
 
 /* Media Query para pantallas de 550px o menos */
 @media (max-width: 550px) {
     .arrow {
-        display: block; /* Muestra la flecha en pantallas pequeñas */
+        display: block;
+        /* Muestra la flecha en pantallas pequeñas */
     }
 }
 
@@ -410,7 +487,8 @@ nav ul li a:hover {
     height: 100%;
     object-fit: cover;
     opacity: 0;
-    filter: brightness(0.6) contrast(1.1); /* Tono misterioso */
+    filter: brightness(0.6) contrast(1.1);
+    /* Tono misterioso */
     transition: opacity 0.6s ease-in-out, transform 0.6s ease;
 }
 
@@ -429,7 +507,8 @@ nav ul li a:hover {
     align-items: center;
     width: 90%;
     font-family: 'VarsityTeam', sans-serif;
-    z-index: 10; /* 🔥 Asegura que los nombres queden por encima de las imágenes de fondo */
+    z-index: 10;
+    /* 🔥 Asegura que los nombres queden por encima de las imágenes de fondo */
 }
 
 .galeria-name {
@@ -440,7 +519,7 @@ nav ul li a:hover {
     cursor: pointer;
     text-align: center;
     text-decoration: none;
-    
+
     /* 🔥 Transición suave para el color y el brillo */
     transition: color 0.3s ease, transform 0.3s ease, text-shadow 0.3s ease;
 }
@@ -453,15 +532,19 @@ nav ul li a:hover {
 
 /* 🔥 Efecto hover: se tornan color arena cálido y hacen un sutil zoom */
 .galeria-name:hover {
-    color: #ffe1a4 !important; /* Tono arena / crema brillante */
-    text-shadow: 0 0 15px rgba(255, 225, 164, 0.8); /* Resplandor cálido */
-    transform: scale(1.05); /* Pequeño realce al pasar el cursor */
+    color: #ffe1a4 !important;
+    /* Tono arena / crema brillante */
+    text-shadow: 0 0 15px rgba(255, 225, 164, 0.8);
+    /* Resplandor cálido */
+    transform: scale(1.05);
+    /* Pequeño realce al pasar el cursor */
 }
 
 /* Media query para ocultar la galería a partir de 992px */
 @media (max-width: 992px) {
     .maingallery {
-        display: none; /* Oculta la galería */
+        display: none;
+        /* Oculta la galería */
     }
 }
 
@@ -487,9 +570,9 @@ nav ul li a:hover {
     border: 2px solid #ffe1a4 !important;
     border-radius: 18px !important;
     /* Sombra elegante en tonos azules y destellos dorados */
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7), 
-                0 0 25px rgba(48, 72, 118, 0.6), 
-                inset 0 0 15px rgba(255, 234, 0, 0.15) !important;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7),
+        0 0 25px rgba(48, 72, 118, 0.6),
+        inset 0 0 15px rgba(255, 234, 0, 0.15) !important;
     backdrop-filter: blur(12px) !important;
 
     position: fixed !important;
@@ -502,14 +585,15 @@ nav ul li a:hover {
     height: auto !important;
     max-height: 85vh !important;
     overflow-y: auto !important;
-    
+
     padding: 25px 15px !important;
     margin: 0 !important;
 
     display: flex !important;
     flex-direction: row !important;
     justify-content: center !important;
-    align-items: stretch !important; /* Clave para que todas las tarjetas tengan la misma altura */
+    align-items: stretch !important;
+    /* Clave para que todas las tarjetas tengan la misma altura */
     gap: 15px !important;
 
     /* Oculto por defecto */
@@ -542,14 +626,16 @@ nav ul li a:hover {
 /* Títulos de las categorías */
 .li_productos {
     opacity: 1 !important;
-    color: #ffe1a4 !important; /* Tipografía en tono crema acordada */
+    color: #ffe1a4 !important;
+    /* Tipografía en tono crema acordada */
     font-family: 'VarsityTeam', sans-serif !important;
     font-size: 1.1rem !important;
     text-align: center !important;
     text-transform: uppercase !important;
     letter-spacing: 1px !important;
     margin-bottom: 8px !important;
-    min-height: 2.4rem !important; /* Reserva espacio fijo de 2 líneas */
+    min-height: 2.4rem !important;
+    /* Reserva espacio fijo de 2 líneas */
     align-items: center !important;
     justify-content: center !important;
     text-shadow: 0 0 8px rgba(255, 234, 0, 0.4) !important;
@@ -563,7 +649,8 @@ nav ul li a:hover {
     justify-content: center !important;
     width: 100% !important;
     height: 190px !important;
-    background-color: rgba(48, 72, 118, 0.5) !important; /* Base azulada translúcida */
+    background-color: rgba(48, 72, 118, 0.5) !important;
+    /* Base azulada translúcida */
     border: 1px solid rgba(255, 234, 0, 0.3) !important;
     border-radius: 14px !important;
     position: relative !important;
@@ -730,6 +817,7 @@ nav ul li a:hover {
     text-align: center;
     z-index: 1;
 }
+
 /* Subtítulo "Edición verano" bajo la imagen del inicio */
 .logo-parrilla-container {
     display: flex;
@@ -743,14 +831,16 @@ nav ul li a:hover {
 
 
 /* Botón Modo Verano Flotante */
-a.btn-verano-flotante, 
+a.btn-verano-flotante,
 #toggleveranoBtn {
     position: fixed !important;
     top: 20px !important;
     right: 30px !important;
     z-index: 999999 !important;
-    color: #1A1A1A !important; /* Texto oscuro para legibilidad sobre el amarillo */
-    background-color: #FFB703 !important; /* Amarillo sol cálido */
+    color: #1A1A1A !important;
+    /* Texto oscuro para legibilidad sobre el amarillo */
+    background-color: #FFB703 !important;
+    /* Amarillo sol cálido */
     font-family: 'VarsityTeam', sans-serif !important;
     font-size: 0.95rem !important;
     font-weight: bold !important;
@@ -765,9 +855,10 @@ a.btn-verano-flotante,
 }
 
 /* Hover deslumbrante */
-a.btn-verano-flotante:hover, 
+a.btn-verano-flotante:hover,
 #toggleveranoBtn:hover {
-    background-color: #FF8E00 !important; /* Pasa a un naranja solar */
+    background-color: #FF8E00 !important;
+    /* Pasa a un naranja solar */
     color: #FFFFFF !important;
     border-color: #FFD000 !important;
     box-shadow: 0 0 22px rgba(255, 183, 3, 0.85) !important;
@@ -775,9 +866,10 @@ a.btn-verano-flotante:hover,
 }
 
 /* Estado Inactivo (cuando se apaga el modo verano o se vuelve a modo clásico/invierno) */
-a.btn-verano-flotante.inactivo, 
+a.btn-verano-flotante.inactivo,
 #toggleveranoBtn.inactivo {
-    background-color: #2B2B2B !important; /* Carbón/Oscuro profesional */
+    background-color: #2B2B2B !important;
+    /* Carbón/Oscuro profesional */
     border: 2px solid #444444 !important;
     color: #E0E0E0 !important;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
@@ -785,7 +877,7 @@ a.btn-verano-flotante.inactivo,
 }
 
 /* Hover en estado inactivo */
-a.btn-verano-flotante.inactivo:hover, 
+a.btn-verano-flotante.inactivo:hover,
 #toggleveranoBtn.inactivo:hover {
     background-color: #3A3A3A !important;
     color: #FFB703 !important;
@@ -814,16 +906,11 @@ a.btn-verano-flotante.inactivo:hover,
 }
 
 .logo-parrilla2 {
-    width: 60%;
-    /* Ancho relativo al contenedor */
+    width: 90%;
     max-width: 1100px;
-    /* Ancho máximo para pantallas grandes */
-    min-width: 350px;
-    /* Ancho mínimo para que no se haga muy pequeña */
+    min-width: 0;
     height: auto;
-    /* Mantiene la proporción */
 }
-
 
 
 /* CONTENEDORES */
@@ -968,20 +1055,14 @@ a.btn-verano-flotante.inactivo:hover,
 }
 
 
-
-
-
-
-
-
-
-
 /* ===== TIENDA INFORMACIÓN - ESTILO VERANO NOCTURNO 🌙🌊 ===== */
 
 .tienda-informacion {
-    max-width: 1500px; /* Sincronizado con el ancho máximo de la galería */
+    max-width: 1500px;
+    /* Sincronizado con el ancho máximo de la galería */
     height: auto;
-    margin: 120px auto; /* Márgenes automáticos para centrarlo perfecto en cualquier pantalla */
+    margin: 120px auto;
+    /* Márgenes automáticos para centrarlo perfecto en cualquier pantalla */
     padding: 0 20px;
     opacity: 0;
     transform: translateY(20px);
@@ -995,21 +1076,25 @@ a.btn-verano-flotante.inactivo:hover,
 .fila-informacion {
     display: flex;
     justify-content: space-between;
-    align-items: stretch; /* 🔥 Hace que las columnas tengan la misma altura si llevan fondo */
-    gap: 30px; /* Espaciado moderno entre columnas */
+    align-items: stretch;
+    /* 🔥 Hace que las columnas tengan la misma altura si llevan fondo */
+    gap: 30px;
+    /* Espaciado moderno entre columnas */
     width: 100%;
 }
 
 .columna-informacion {
     width: 50%;
-    background: rgba(48, 72, 118, 0.15); /* 🔥 Sutil toque de tu azul nocturno translúcido */
-    border: 2px solid rgba(255, 183, 3, 0.3); /* Borde sutil con tu tono solar */
+    background: rgba(48, 72, 118, 0.15);
+    /* 🔥 Sutil toque de tu azul nocturno translúcido */
+    border: 2px solid rgba(255, 183, 3, 0.3);
+    /* Borde sutil con tu tono solar */
     border-radius: 20px;
     padding: 35px 25px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
     backdrop-filter: blur(5px);
     transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-      background: radial-gradient(circle at 50% 0%, rgba(55, 85, 135, 0.98) 0%, rgba(30, 48, 80, 0.99) 85%) !important;
+    background: radial-gradient(circle at 50% 0%, rgba(55, 85, 135, 0.98) 0%, rgba(30, 48, 80, 0.99) 85%) !important;
 }
 
 /* Efecto hover elegante al pasar por una columna informativa */
@@ -1038,7 +1123,8 @@ a.btn-verano-flotante.inactivo:hover,
 .tienda-informacion h2 {
     font-size: 2.2rem;
     font-family: 'VarsityTeam', sans-serif;
-    color: #F5EBDC !important; /* Tono crema oficial de la web */
+    color: #F5EBDC !important;
+    /* Tono crema oficial de la web */
     text-shadow: 0 0 12px rgba(255, 183, 3, 0.4);
     margin-bottom: 15px;
     display: inline-flex;
@@ -1093,44 +1179,7 @@ a.btn-verano-flotante.inactivo:hover,
     }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* Galeria de productos */
-
-
-
-
-
 
 .separator {
     font-size: 50px;
@@ -1191,15 +1240,16 @@ a.btn-verano-flotante.inactivo:hover,
     overflow: hidden;
     /* Marco brillante de verano con el azul nocturno y dorado */
     border: 3px solid #ffe1a4;
-    box-shadow: 0 0 25px rgba(48, 72, 118, 0.6), 
-                inset 0 0 15px rgba(48, 72, 118, 0.8);
-    background-color: #304876; /* Fondo azul veraniego nocturno */
+    box-shadow: 0 0 25px rgba(48, 72, 118, 0.6),
+        inset 0 0 15px rgba(48, 72, 118, 0.8);
+    background-color: #304876;
+    /* Fondo azul veraniego nocturno */
     transition: all 0.4s ease;
 }
 
 .contenedor-mapa:hover {
-    box-shadow: 0 0 35px rgba(255, 234, 0, 0.8), 
-                0 0 15px rgba(70, 114, 196, 0.9);
+    box-shadow: 0 0 35px rgba(255, 234, 0, 0.8),
+        0 0 15px rgba(70, 114, 196, 0.9);
 }
 
 .mapa {
@@ -1238,9 +1288,12 @@ a.btn-verano-flotante.inactivo:hover,
     height: 56px;
     bottom: 25px;
     left: 25px;
-    background-color: #ff9e00 !important; /* Color base solar */
-    border: 3px solid #ffea00 !important; /* Borde brillante */
-    border-radius: 50% !important; /* Forma perfectamente circular */
+    background-color: #ff9e00 !important;
+    /* Color base solar */
+    border: 3px solid #ffea00 !important;
+    /* Borde brillante */
+    border-radius: 50% !important;
+    /* Forma perfectamente circular */
     cursor: pointer;
     display: flex;
     justify-content: center;
@@ -1257,9 +1310,11 @@ a.btn-verano-flotante.inactivo:hover,
 #scroll_btn::after {
     content: '' !important;
     position: absolute;
-    inset: -6px; /* Hace que los rayos sobresalgan del círculo */
+    inset: -6px;
+    /* Hace que los rayos sobresalgan del círculo */
     border-radius: 50%;
-    border: 3px dashed #ffea00; /* Simula los rayos del sol */
+    border: 3px dashed #ffea00;
+    /* Simula los rayos del sol */
     z-index: -1;
     opacity: 0.7;
     transition: transform 0.4s ease, opacity 0.4s ease;
@@ -1271,7 +1326,8 @@ a.btn-verano-flotante.inactivo:hover,
     display: block;
     width: 9px;
     height: 9px;
-    border-left: 3px solid #ffffff; /* Flecha blanca para que contraste bien */
+    border-left: 3px solid #ffffff;
+    /* Flecha blanca para que contraste bien */
     border-top: 3px solid #ffffff;
     transform: rotate(45deg);
     margin-top: 2px;
@@ -1299,7 +1355,8 @@ a.btn-verano-flotante.inactivo:hover,
 }
 
 #scroll_btn:hover::before {
-    border-color: #120a1f !important; /* La flecha cambia de color al hacer hover para destacar */
+    border-color: #120a1f !important;
+    /* La flecha cambia de color al hacer hover para destacar */
 }
 
 
@@ -1354,7 +1411,8 @@ a.btn-verano-flotante.inactivo:hover,
     }
 }
 
-.fs-whatsapp, .float-element:nth-child(3) {
+.fs-whatsapp,
+.float-element:nth-child(3) {
     box-shadow: 0 0 15px rgba(0, 255, 13, 0.8);
 }
 
@@ -1377,7 +1435,8 @@ a.btn-verano-flotante.inactivo:hover,
 }
 
 .floating-button img.icono-menu {
-    width: 25px; /* Tamaño del ícono */
+    width: 25px;
+    /* Tamaño del ícono */
     height: 25px;
     display: block;
     margin: auto;
@@ -1385,7 +1444,8 @@ a.btn-verano-flotante.inactivo:hover,
 
 /* Cambios de tamaño en el hover */
 .floating-container:hover {
-    height: 270px; /* con 4 es height: 340px; */
+    height: 270px;
+    /* con 4 es height: 340px; */
 }
 
 /* Ajustes en la animación de los elementos flotantes */
@@ -1410,12 +1470,6 @@ a.btn-verano-flotante.inactivo:hover,
 .floating-container:hover .element-container .float-element:nth-child(4) {
     animation: come-in 0.4s forwards 0.8s;
 }
-
-
-
-
-
-
 
 
 /* Estilo para el botón flotante */
@@ -1448,7 +1502,8 @@ a.btn-verano-flotante.inactivo:hover,
 
 
 img.icono-menu2 {
-    width: 25px; /* Tamaño del ícono */
+    width: 25px;
+    /* Tamaño del ícono */
     height: 25px;
     display: block;
     margin: auto;
@@ -1531,7 +1586,7 @@ img.icono-menu2 {
 
     /* ---------- NAVBAR ---------- */
 
-    
+
     .navbar-toggler {
         margin-left: auto;
     }
@@ -1754,17 +1809,17 @@ img.icono-menu2 {
 }
 
 
-
-
-
 /* ==========================================
    MENÚ FLOTANTE - SOL 
    ========================================== */
 
 .floating-button {
-    background-color: #ff9e00 !important; /* Color base solar */
-    border: 3px solid #ffea00 !important; /* Borde brillante */
-    border-radius: 50% !important; /* Forma perfectamente circular */
+    background-color: #ff9e00 !important;
+    /* Color base solar */
+    border: 3px solid #ffea00 !important;
+    /* Borde brillante */
+    border-radius: 50% !important;
+    /* Forma perfectamente circular */
     box-shadow: 0 0 20px rgba(255, 158, 0, 0.8), inset 0 0 10px rgba(255, 234, 0, 0.6) !important;
     backdrop-filter: blur(4px);
     transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
@@ -1773,9 +1828,11 @@ img.icono-menu2 {
 .floating-button::after {
     content: '' !important;
     position: absolute;
-    inset: -6px; /* Hace que los rayos sobresalgan del círculo */
+    inset: -6px;
+    /* Hace que los rayos sobresalgan del círculo */
     border-radius: 50%;
-    border: 3px dashed #ffea00; /* Simula los rayos del sol */
+    border: 3px dashed #ffea00;
+    /* Simula los rayos del sol */
     z-index: -1;
     opacity: 0.7;
     transition: transform 0.4s ease, opacity 0.4s ease;
@@ -1786,9 +1843,11 @@ img.icono-menu2 {
     display: block;
     width: 6px;
     height: 6px;
-    background-color: #ffea00; /* Color inicial de los detalles */
+    background-color: #ffea00;
+    /* Color inicial de los detalles */
     border-radius: 50%;
-    box-shadow: 10px 0 0 #ffea00, -10px 0 0 #ffea00; /* Puntos al costado adaptados al sol */
+    box-shadow: 10px 0 0 #ffea00, -10px 0 0 #ffea00;
+    /* Puntos al costado adaptados al sol */
     transition: all 0.3s ease;
     z-index: 2;
 }
@@ -1796,8 +1855,10 @@ img.icono-menu2 {
 .floating-button:hover {
     background-color: #ffea00 !important;
     box-shadow: 0 0 30px #ffea00, 0 0 15px rgba(255, 255, 255, 0.8) !important;
-    transform: scale(1.1) !important; /* Mantiene tu configuración sin salto */
-    border-radius: 50% !important; /* Mantiene la forma circular limpia */
+    transform: scale(1.1) !important;
+    /* Mantiene tu configuración sin salto */
+    border-radius: 50% !important;
+    /* Mantiene la forma circular limpia */
 }
 
 .floating-button:hover::after {
@@ -1815,9 +1876,12 @@ img.icono-menu2 {
 
 /* Animación de salto al pasar el cursor (Hover) */
 @keyframes jumpHover {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0) scale(1.1);
     }
+
     50% {
         transform: translateY(-8px) scale(1.15);
     }
@@ -1828,9 +1892,12 @@ img.icono-menu2 {
    ========================================== */
 
 .floating-container .float-element {
-    background-color: #ff9e00 !important; /* Dorado/Naranja solar */
-    border: 3px solid #ffea00 !important; /* Amarillo radiante */
-    border-radius: 50% !important; /* Forma circular para el núcleo del sol */
+    background-color: #ff9e00 !important;
+    /* Dorado/Naranja solar */
+    border: 3px solid #ffea00 !important;
+    /* Amarillo radiante */
+    border-radius: 50% !important;
+    /* Forma circular para el núcleo del sol */
     box-shadow: 0 0 20px rgba(255, 158, 0, 0.8), inset 0 0 10px rgba(255, 234, 0, 0.6) !important;
     backdrop-filter: blur(4px);
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
@@ -1846,9 +1913,11 @@ img.icono-menu2 {
 .floating-container .float-element::after {
     content: '' !important;
     position: absolute;
-    inset: -8px; /* Controla qué tanto sobresalen los rayos */
+    inset: -8px;
+    /* Controla qué tanto sobresalen los rayos */
     border-radius: 50%;
-    border: 3px dashed #ffea00; /* Genera los destellos/rayos */
+    border: 3px dashed #ffea00;
+    /* Genera los destellos/rayos */
     z-index: -1;
     opacity: 0.8;
     transition: transform 0.4s ease, opacity 0.4s ease;
@@ -1893,10 +1962,10 @@ img.icono-menu2 {
 footer {
     background-color: #ffe1a4 !important;
     /* Efecto satinado: degradados cruzados sutiles que imitan el brillo de la tela al reflejar la luz */
-    background-image: 
+    background-image:
         linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, transparent 50%, rgba(48, 72, 118, 0.08) 100%),
         linear-gradient(45deg, rgba(48, 72, 118, 0.05) 0%, transparent 60%, rgba(255, 255, 255, 0.3) 100%) !important;
-    
+
     border-top: 3px solid #304876 !important;
     box-shadow: 0 0 25px rgba(48, 72, 118, 0.25), inset 0 0 30px rgba(48, 72, 118, 0.05) !important;
     color: #304876 !important;
@@ -1942,7 +2011,8 @@ footer {
 }
 
 .footer-section a:hover {
-    color: #ff9e00 !important; /* Un toque cálido de luz solar al pasar el mouse */
+    color: #ff9e00 !important;
+    /* Un toque cálido de luz solar al pasar el mouse */
     opacity: 0.9;
 }
 
@@ -2045,13 +2115,10 @@ footer {
 }
 
 
-
-
-
-
 /* Footer abajo */
 .footer-abajo {
-    background-color: transparent !important; /* Hereda el satinado del footer principal */
+    background-color: transparent !important;
+    /* Hereda el satinado del footer principal */
     color: #304876 !important;
     padding: 30px 20px;
 }
@@ -2083,12 +2150,6 @@ footer {
 .footer-logo a.ma img {
     max-width: 150px;
 }
-
-
-
-
-
-
 
 /* Pantallas de tamaño medio (920px o menos) */
 @media (max-width: 920px) {
@@ -2134,26 +2195,16 @@ footer {
 
 }
 
-
 #verano-canvas {
     position: fixed;
     top: 0;
     left: 0;
     width: 100vw;
     height: 100vh;
-    pointer-events: none; /* Para que no bloquee los clics en la página */
+    pointer-events: none;
+    /* Para que no bloquee los clics en la página */
     z-index: 99999;
 }
-
-
-
-
-
-
-
-
-
-
 
 
 /* ==========================================
@@ -2180,7 +2231,8 @@ footer {
         gap: 0 !important;
 
         border-radius: 50% !important;
-        background-color: #ff9e00 !important; /* Sol brillante */
+        background-color: #ff9e00 !important;
+        /* Sol brillante */
         border: 2px solid #ffea00 !important;
 
         color: #ffe1a4 !important;
@@ -2316,7 +2368,7 @@ footer {
         position: static !important;
         float: none !important;
         background: transparent !important;
-        border: none !important; 
+        border: none !important;
         box-shadow: none !important;
         display: none !important;
         width: 100% !important;

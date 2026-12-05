@@ -12,10 +12,6 @@
     <link rel="stylesheet" href="css/estilo.css">
 </head>
 
-
-
-
-
 <body>
 
 
@@ -87,20 +83,58 @@
                         </li>
                         <li><a href="https://api.whatsapp.com/send?phone=5491160249087&text=Hola,%20quisiera%20hacer%20una%20consulta."
                                 target="_blank" rel="noopener noreferrer">Contacto</a></li>
-                                <li class="nav-item"></li>
+                        <li class="nav-item"></li>
 
                     </ul>
                 </div>
             </div>
         </nav>
-        
+
         <!-- BOTÓN modo verano FLOTANTE ARRIBA A LA DERECHA -->
-<a href="#" id="toggleveranoBtn" class="btn-verano-flotante">
-    ☀️ <span id="veranoText">modo verano</span>
-</a>
+        <a href="#" id="toggleveranoBtn" class="btn-verano-flotante">
+            ☀️ <span id="veranoText">modo verano</span>
+        </a>
     </header>
 
     <main>
+        <!-- Pop-up -->
+        <div class="pop_up_overlay" id="popup">
+            <div class="pop_up_box">
+
+                <button type="button" class="fs-close" id="closePopup">✕</button>
+
+                <a href="index.html" class="logo_pop_up">
+                    <img src="img/Logo2.png" draggable="false" alt="LOGO">
+                </a>
+
+                <p class="pop_up_text">
+                    <strong>¡Siempre hay algo nuevo para disfrutar del asado! 🥩🔥</strong>
+                </p>
+
+                <p class="pop_up_text">
+                    Conocé todas nuestras novedades y nuevos productos.
+                </p>
+
+                <div class="fs-buttons">
+
+                    <a href="https://api.whatsapp.com/send?phone=5491160249087" class="fs-btn fs-whatsapp"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="img/icono1.png" alt="WhatsApp">
+                        Contactanos por WhatsApp
+                    </a>
+
+                    <a href="https://www.instagram.com/todo_parrillas/?hl=es" class="fs-btn fs-ml" target="_blank"
+                        rel="noopener noreferrer">
+
+                        <img src="img/icono4.png" alt="Instagram">
+                        Seguinos en Instagram
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
 
 
         <!-- MODAL FUERA DE SERVICIO -->
@@ -150,10 +184,6 @@
             </div>
         </div>
 
-
-
-
-
         <section class="videos">
             <!-- Carrusel de video -->
             <div id="carouselExampleIndicators" class="carousel slide videos_carru">
@@ -166,10 +196,10 @@
                 </div>
 
                 <div class="content1">
-    <div class="logo-parrilla-container">
-        <img src="img/TodoParrillas2.png" alt="Todo Parrilla" draggable="false" class="logo-parrilla">
-    </div>
-</div>
+                    <div class="logo-parrilla-container">
+                        <img src="img/TodoParrillas2.png" alt="Todo Parrilla" draggable="false" class="logo-parrilla">
+                    </div>
+                </div>
             </div>
 
             <!-- Flecha animada -->
@@ -180,30 +210,32 @@
             </div>
         </section>
 
-
-
-
-
+        <!-- Quienes somos -->
         <section class="container conteinerinfo" id="conteinerinfo">
             <!-- Enlace invisible para anclar el desplazamiento -->
             <a id="sobre-nosotros-ancla" style="position: absolute; top: -350px;"></a>
             <div class="row">
                 <div class="col-lg-5 mb-3">
                     <h2>Quienes Somos </h2>
-                    <p>Todo Parrillas es una pyme argentina con más de 40 años en el mercado. Creamos y comercializamos
-                        productos propios y exclusivos. Desde la idea hasta la fabricación, entrega y armado, estamos en
+                    <p>Todo Parrillas es una pyme argentina con más de 40 años en el mercado. Creamos y
+                        comercializamos
+                        productos propios y exclusivos. Desde la idea hasta la fabricación, entrega y armado,
+                        estamos en
                         todo el proceso sin intermediarios ni tercerizados para garantizar un servicio premium.</p>
                 </div>
                 <div class="col-lg-5 mb-3">
                     <h2>Compromiso con el Cliente</h2>
-                    <p>Sabemos que rara vez somos la primera opción, probablemente tampoco vamos a ser tu primera marca
-                        de parrilla, pero estamos seguros que después de que conozcas nuestros productos y servicios no
+                    <p>Sabemos que rara vez somos la primera opción, probablemente tampoco vamos a ser tu primera
+                        marca
+                        de parrilla, pero estamos seguros que después de que conozcas nuestros productos y servicios
+                        no
                         vas a seguir buscando alternativas. Nos vamos a convertir en tu primera opción y en tu única
                         marca de parrillas.</p>
                 </div>
             </div>
         </section>
 
+        <!-- Seleccion de productos -->
         <section class="maingallery">
             <!-- Enlace invisible para anclar el desplazamiento -->
             <a id="galery" style="position: absolute; top: -200px;"></a>
@@ -220,13 +252,12 @@
                 <div class="separator">|</div>
                 <a href="vistaFlama.html" class="galeria-name gas_galeria" data-img="2">Gas</a>
                 <div class="separator">|</div>
-                <a href="vistaHerraje.html" class="galeria-name herrajes_galeria" data-img="3">Herrajes y proyectos</a>
+                <a href="vistaHerraje.html" class="galeria-name herrajes_galeria" data-img="3">Herrajes y
+                    proyectos</a>
             </div>
         </section>
 
-
-
-
+        <!-- Información -->
         <section class="container centralcontainer" id="centralcontainer">
             <div class="centralcontent">
                 <h2>INNOVACION Y TRANSFORMACION CONSTANTE</h2>
@@ -234,10 +265,12 @@
                     herrería y parrillas portátiles, para finalmente hoy ser fabricantes y verdaderos artesanos de
                     parrillas portátiles y herrería de obra para parrilla.
                     Somos expertos en no quedarnos quietos, por curiosidad y necesidad estamos siempre en movimiento
-                    adaptándonos a los nuevos hábitos de consumo y espacios; por convicción siempre te vamos a llevar el
+                    adaptándonos a los nuevos hábitos de consumo y espacios; por convicción siempre te vamos a
+                    llevar el
                     mejor producto, con la mejor calidad y el mejor detalle.
                 </p>
-                <strong>PATIOS, QUINCHOS, TERRAZAS Y BALCONES; PARRILLAS A GAS O CARBÓN ¡QUE NINGÚN ESPACIO SE QUEDE SIN
+                <strong>PATIOS, QUINCHOS, TERRAZAS Y BALCONES; PARRILLAS A GAS O CARBÓN ¡QUE NINGÚN ESPACIO SE QUEDE
+                    SIN
                     SU
                     PARRILLA!
                 </strong>
@@ -250,9 +283,7 @@
             <p>Conocé nuestras sucursales</p>
         </section>
 
-
-
-
+        <!-- Info local -->
         <section class="tienda-informacion">
             <a id="tiendas" style="position: absolute; top: -100px;"></a>
             <div class="fila-informacion">
@@ -303,9 +334,7 @@
             </div>
         </section>
 
-
-
-
+        <!-- mapa -->
         <section class="contenedor-mapa">
             <div id="map-container" class="mapa">
                 <iframe
@@ -328,38 +357,31 @@
             </div>
         </section>
 
-
         <div class="floating-container">
-    <div class="floating-button" aria-label="Menú flotante">
-        <!-- Botón principal (la calabaza con los tres puntos vectoriales) -->
-    </div>
-    <div class="element-container">
-        <!-- 1. Contacto / Maps -->
-        <a href="https://maps.app.goo.gl/fYWkV2iST6nD9RFA8" class="float-element tooltip-left"
-            aria-label="Contacto" target="_blank">
-            <img src="img/icono3.png" alt="Contacto" />
-        </a>
-        
-        <!-- 2. WhatsApp -->
-        <a href="https://wa.me/5491160249087?text=Hola!%20%0ATe%20escribo%20desde%20la%20web.%0AQuería%20hacer%20una%20consulta%20"
-            class="float-element tooltip-left" aria-label="WhatsApp" target="_blank">
-            <img src="img/icono1.png" alt="WhatsApp" />
-        </a>
-        
-        <!-- 3. Instagram -->
-        <a href="https://www.instagram.com/todo_parrillas/?hl=es" class="float-element tooltip-left"
-            aria-label="Instagram" target="_blank">
-            <img src="img/icono4.png" alt="Instagram" />
-        </a>
-    </div>
-</div>
+            <div class="floating-button" aria-label="Menú flotante">
+                <!-- Botón principal (la calabaza con los tres puntos vectoriales) -->
+            </div>
+            <div class="element-container">
+                <!-- 1. Contacto / Maps -->
+                <a href="https://maps.app.goo.gl/fYWkV2iST6nD9RFA8" class="float-element tooltip-left"
+                    aria-label="Contacto" target="_blank">
+                    <img src="img/icono3.png" alt="Contacto" />
+                </a>
 
+                <!-- 2. WhatsApp -->
+                <a href="https://wa.me/5491160249087?text=Hola!%20%0ATe%20escribo%20desde%20la%20web.%0AQuería%20hacer%20una%20consulta%20"
+                    class="float-element tooltip-left" aria-label="WhatsApp" target="_blank">
+                    <img src="img/icono1.png" alt="WhatsApp" />
+                </a>
 
-
-
+                <!-- 3. Instagram -->
+                <a href="https://www.instagram.com/todo_parrillas/?hl=es" class="float-element tooltip-left"
+                    aria-label="Instagram" target="_blank">
+                    <img src="img/icono4.png" alt="Instagram" />
+                </a>
+            </div>
+        </div>
         <button id="scroll_btn" title="Volver arriba"></button>
-
-
     </main>
 
     <footer>
@@ -424,8 +446,8 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
         crossorigin="anonymous"></script>
-<!-- Script verano -->
- <script src="js-json/verano.js" defer></script>
+    <!-- Script verano -->
+    <script src="js-json/verano.js" defer></script>
 
 
 </body>

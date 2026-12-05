@@ -17,25 +17,25 @@ body {
     color: #FFF5D7 !important;
 }
 
-
-
-
-
 /* contenedor video herrajes */
 
 .container-video {
     margin: 4vh auto;
     position: relative;
     width: 100%;
-    height: 285px; /* Mantiene la altura fija del contenedor */
+    height: 285px;
+    /* Mantiene la altura fija del contenedor */
 }
 
 .videomenu {
     display: flex;
-    justify-content: center; /* Centra el video horizontalmente */
+    justify-content: center;
+    /* Centra el video horizontalmente */
     align-items: center;
-    width: 100%; /* Hace que el contenedor ocupe todo el ancho */
-    height: 100%; /* Ocupa toda la altura del contenedor */
+    width: 100%;
+    /* Hace que el contenedor ocupe todo el ancho */
+    height: 100%;
+    /* Ocupa toda la altura del contenedor */
 }
 
 .wrapper-video {
@@ -43,14 +43,18 @@ body {
     align-items: center;
     justify-content: center;
     overflow: hidden;
-    width: 100%; /* Hace que el video ocupe todo el ancho */
-    height: 100%; /* Mantiene la altura fija */
+    width: 100%;
+    /* Hace que el video ocupe todo el ancho */
+    height: 100%;
+    /* Mantiene la altura fija */
 }
 
 .wrapper-video video {
     width: 100%;
-    height: 100%; /* Ocupa toda la altura disponible */
-    object-fit: cover; /* Asegura que el video cubra todo el contenedor */
+    height: 100%;
+    /* Ocupa toda la altura disponible */
+    object-fit: cover;
+    /* Asegura que el video cubra todo el contenedor */
 }
 
 /* prueba */
@@ -89,7 +93,8 @@ img.icono-menu {
     opacity: 0;
     transform: translateY(20px);
     transition: opacity 1s ease-out, transform 1s ease-out;
-    color: #FFF5D7;;
+    color: #FFF5D7;
+    ;
 }
 
 .centralcontainer2.visible .centralcontent2 {
@@ -145,33 +150,36 @@ img.icono-menu {
     }
 }
 
-
-
-
-
-
-
-
 /* Galeria flecha */
 
 .arrow {
     position: absolute;
-    top: 90%; /* Ajusta este valor para mover la flecha más abajo sobre el video */
+    top: 90%;
+    /* Ajusta este valor para mover la flecha más abajo sobre el video */
     left: 50%;
-    transform: translate(-50%, -50%); /* Sin rotación inicial */
+    transform: translate(-50%, -50%);
+    /* Sin rotación inicial */
     cursor: pointer;
-    display: none; /* Oculta por defecto */
-    z-index: 10; /* Asegúrate de que esté por encima del video */
+    display: none;
+    /* Oculta por defecto */
+    z-index: 10;
+    /* Asegúrate de que esté por encima del video */
 }
 
 .arrow span {
     display: block;
-    width: 0; /* Cambiado para que no tengan ancho */
-    height: 0; /* Cambiado para que no tengan altura */
-    border-left: 12px solid transparent; /* Cambio para bordes transparentes */
-    border-right: 12px solid transparent; /* Cambio para bordes transparentes */
-    border-top: 15px solid white; /* Este es el borde que crea la flecha hacia abajo */
-    margin: -10px 0; /* Ajuste de margen */
+    width: 0;
+    /* Cambiado para que no tengan ancho */
+    height: 0;
+    /* Cambiado para que no tengan altura */
+    border-left: 12px solid transparent;
+    /* Cambio para bordes transparentes */
+    border-right: 12px solid transparent;
+    /* Cambio para bordes transparentes */
+    border-top: 15px solid white;
+    /* Este es el borde que crea la flecha hacia abajo */
+    margin: -10px 0;
+    /* Ajuste de margen */
     animation: animate 2s infinite;
 }
 
@@ -186,32 +194,28 @@ img.icono-menu {
 @keyframes animate {
     0% {
         opacity: 0;
-        transform: translateY(-10px); /* Movimiento hacia arriba */
+        transform: translateY(-10px);
+        /* Movimiento hacia arriba */
     }
+
     50% {
         opacity: 1;
     }
+
     100% {
         opacity: 0;
-        transform: translateY(10px); /* Movimiento hacia abajo */
+        transform: translateY(10px);
+        /* Movimiento hacia abajo */
     }
 }
 
 /* Media Query para pantallas de 550px o menos */
 @media (max-width: 550px) {
     .arrow {
-        display: block; /* Muestra la flecha en pantallas pequeñas */
+        display: block;
+        /* Muestra la flecha en pantallas pequeñas */
     }
 }
-
-
-
-
-
-
-
-
-
 
 /* Estilos básicos para la sección */
 .bloque-contenido {
@@ -269,7 +273,7 @@ img.icono-menu {
 }
 
 
-@media (max-width: 1160px) { 
+@media (max-width: 1160px) {
     .texto p {
         font-size: 1rem;
         margin-bottom: 20px;
@@ -294,57 +298,68 @@ img.icono-menu {
     }
 
     .carru_cont_producto2 {
-        aspect-ratio: 1 / 1; /* Mantiene la proporción cuadrada */
+        aspect-ratio: 1 / 1;
+        /* Mantiene la proporción cuadrada */
         width: 100%;
-        max-width: 450px; /* Aumentar para hacer el cuadro más cuadrado */
-        height: 400px; /* Definir altura para que sea más cuadrado */
-        border: 3px solid #ff6600 !important;
-    border-radius: 12px !important;
-    overflow: hidden !important;
-    box-shadow: 0 0 20px rgba(255, 102, 0, 0.4) !important;
+        max-width: 450px;
+        /* Aumentar para hacer el cuadro más cuadrado */
+        height: 400px;
+        border-radius: 12px !important;
+        overflow: hidden !important;
     }
-    
+
     .texto {
         padding: 20px;
-        max-width: 650px; /* Restringir el ancho del texto para que sea más pequeño */
-        text-align: center; /* Alineación del texto */
+        max-width: 650px;
+        /* Restringir el ancho del texto para que sea más pequeño */
+        text-align: center;
+        /* Alineación del texto */
     }
 }
 
 @media screen and (max-width: 580px) {
     .bloque-principal {
-        flex-direction: column; /* Asegúrate de que sea en columna */
-        align-items: center; /* Centrar elementos */
+        flex-direction: column;
+        /* Asegúrate de que sea en columna */
+        align-items: center;
+        /* Centrar elementos */
     }
 
     .carru_cont_producto2 {
-        width: 100%; /* Ajustar el ancho al 100% */
-        max-width: 300px; /* Hacerlo más pequeño */
-        height: 300px; /* Ajustar la altura para mantener la proporción cuadrada */
+        width: 100%;
+        /* Ajustar el ancho al 100% */
+        max-width: 300px;
+        /* Hacerlo más pequeño */
+        height: 300px;
+        /* Ajustar la altura para mantener la proporción cuadrada */
     }
+    
 
     .texto {
-        max-width: 350px; /* Restringir el ancho del texto */
-        font-size: 1rem; /* Hacer el texto más pequeño */
-        padding: 10px; /* Ajustar el padding */
+        max-width: 350px;
+        /* Restringir el ancho del texto */
+        font-size: 1rem;
+        /* Hacer el texto más pequeño */
+        padding: 10px;
+        /* Ajustar el padding */
     }
 
     .texto h1 {
-        font-size: 1.5rem; /* Reducir tamaño de los encabezados */
+        font-size: 1.5rem;
+        /* Reducir tamaño de los encabezados */
     }
 
     .texto p {
-        font-size: 1rem; /* Hacer el texto del párrafo más pequeño */
-        margin-bottom: 30px; /* Reducir el margen inferior */
+        font-size: 1rem;
+        /* Hacer el texto del párrafo más pequeño */
+        margin-bottom: 30px;
+        /* Reducir el margen inferior */
     }
 }
 
-
-
-
-
-
-
+.galeria-producto {
+    gap: 0 !important;
+}
 
 
 /* ==========================================================================
@@ -365,9 +380,12 @@ img.icono-menu {
 }
 
 .card {
-    width: calc(100% / 5 - 10px); /* Ancho adaptable con espacio entre tarjetas */
-    background-color: rgba(48, 72, 118, 0.9) !important; /* Fondo azul nocturno veraniego */
-    border: 2px solid rgb(255, 183, 3) !important; /* Borde brillante de sol */
+    width: calc(100% / 5 - 10px);
+    /* Ancho adaptable con espacio entre tarjetas */
+    background-color: rgba(48, 72, 118, 0.9) !important;
+    /* Fondo azul nocturno veraniego */
+    border: 2px solid rgb(255, 183, 3) !important;
+    /* Borde brillante de sol */
     box-shadow: 0 0 15px rgba(48, 72, 118, 0.6) !important;
     transition: all 0.4s ease !important;
     border-radius: 12px;
@@ -400,9 +418,11 @@ img.icono-menu {
     left: 0;
     width: 100%;
     padding: 16px 24px;
-    background-color: rgba(25, 42, 72, 0.95) !important; /* Azul un poco más profundo para la base */
+    background-color: rgba(25, 42, 72, 0.95) !important;
+    /* Azul un poco más profundo para la base */
     border-top: 1px solid rgb(255, 183, 3) !important;
-    color: #ffe1a4 !important; /* Color de texto claro en tono crema */
+    color: #ffe1a4 !important;
+    /* Color de texto claro en tono crema */
     border-bottom-left-radius: 12px;
     border-bottom-right-radius: 12px;
     transition: background-color 0.4s ease;
@@ -413,7 +433,8 @@ img.icono-menu {
     font-family: 'VarsityTeam';
     font-size: 24px;
     font-weight: bold;
-    color: #ffe1a4 !important; /* Tono crema para resaltar elegante */
+    color: #ffe1a4 !important;
+    /* Tono crema para resaltar elegante */
     text-shadow: 0 0 6px rgba(255, 234, 0, 0.4) !important;
 }
 
@@ -423,7 +444,8 @@ img.icono-menu {
     font-size: 16px;
     letter-spacing: 2px;
     font-weight: 500;
-    color: rgb(255, 183, 3) !important; /* Amarillo/dorado solar */
+    color: rgb(255, 183, 3) !important;
+    /* Amarillo/dorado solar */
 }
 
 /* Efecto hover */
@@ -434,8 +456,10 @@ img.icono-menu {
 }
 
 .card:hover .card__img {
-    transform: scale(1.1); /* Suaviza el efecto de zoom */
-    filter: brightness(0.9); /* Oscurece ligeramente la imagen en hover */
+    transform: scale(1.1);
+    /* Suaviza el efecto de zoom */
+    filter: brightness(0.9);
+    /* Oscurece ligeramente la imagen en hover */
 }
 
 
@@ -465,22 +489,24 @@ img.icono-menu {
     top: 50% !important;
     left: 50% !important;
     transform: translate(-50%, -50%) rotate(-8deg) !important;
-    
-    background: rgba(48, 72, 118, 0.9) !important; /* Azul nocturno sólido para que resalte */
+
+    background: rgba(48, 72, 118, 0.9) !important;
+    /* Azul nocturno sólido para que resalte */
     backdrop-filter: blur(8px) !important;
     -webkit-backdrop-filter: blur(8px) !important;
-    
+
     border: 2px solid rgb(255, 183, 3) !important;
     color: #F5EBDC !important;
-    
+
     font-family: 'VarsityTeam', sans-serif !important;
     font-size: 20px !important;
     font-weight: bold !important;
     letter-spacing: 2px !important;
-    
+
     padding: 8px 18px !important;
     border-radius: 10px !important;
-    z-index: 9999 !important; /* Siempre arriba */
+    z-index: 9999 !important;
+    /* Siempre arriba */
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6), 0 0 12px rgba(255, 183, 3, 0.4) !important;
     pointer-events: none !important;
     white-space: nowrap !important;
@@ -490,7 +516,8 @@ img.icono-menu {
 .card.sin-precio .card__info {
     position: relative !important;
     z-index: 5 !important;
-    background-color: rgba(25, 42, 72, 0.98) !important; /* Fondo firme para que no se mezcle */
+    background-color: rgba(25, 42, 72, 0.98) !important;
+    /* Fondo firme para que no se mezcle */
 }
 
 /* Aseguramos que la categoría y el título se vean con tus colores pedidos (#F5EBDC y el amarillo solar) */
@@ -597,7 +624,8 @@ img.icono-menu {
 .precio-modelo {
     font-size: 40px;
     text-align: center;
-    color: rgb(255, 183, 3) !important; /* Amarillo/dorado solar brillante */
+    color: rgb(255, 183, 3) !important;
+    /* Amarillo/dorado solar brillante */
     text-shadow: 0 0 10px rgba(255, 234, 0, 0.6) !important;
     margin: 0;
     font-family: 'VarsityTeam', sans-serif;
@@ -630,7 +658,7 @@ img.icono-menu {
     line-height: 1.5;
     font-style: italic;
     margin-top: 1rem;
-    color: #304876 !important; 
+    color: #304876 !important;
     letter-spacing: 2px;
     text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
 }
@@ -645,8 +673,10 @@ table {
     padding: 0;
     width: 100%;
     border-collapse: collapse;
-    background-color: rgba(48, 72, 118, 0.95); /* Fondo azul nocturno veraniego */
-    border: 2px solid rgb(255, 183, 3); /* Marco dorado de sol */
+    background-color: rgba(48, 72, 118, 0.95);
+    /* Fondo azul nocturno veraniego */
+    border: 2px solid rgb(255, 183, 3);
+    /* Marco dorado de sol */
     box-shadow: 0 0 20px rgba(48, 72, 118, 0.7);
     border-radius: 12px;
     overflow: hidden;
@@ -659,9 +689,11 @@ td {
     user-select: none;
     padding: 16px 18px;
     font-size: 1.2em;
-    color: #ffe1a4; /* Texto claro en tono crema */
+    color: #ffe1a4;
+    /* Texto claro en tono crema */
     border-bottom: 1px solid rgba(255, 234, 0, 0.2);
-    background-color: rgba(35, 55, 90, 0.8); /* Azul interno más profundo */
+    background-color: rgba(35, 55, 90, 0.8);
+    /* Azul interno más profundo */
 }
 
 /* Cabecera de la tabla */
@@ -670,7 +702,8 @@ th {
     font-weight: bold;
     text-transform: uppercase;
     letter-spacing: 1.5px;
-    color: rgb(255, 183, 3); /* Títulos de cabecera en dorado */
+    color: rgb(255, 183, 3);
+    /* Títulos de cabecera en dorado */
     border-bottom: 2px solid rgb(255, 183, 3);
 }
 
@@ -684,7 +717,8 @@ td.titulo_td {
 
 /* Efecto hover al pasar el cursor por la fila */
 tr:hover td {
-    background-color: rgba(255, 158, 0, 0.25) !important; /* Toque cálido solar al pasar el mouse */
+    background-color: rgba(255, 158, 0, 0.25) !important;
+    /* Toque cálido solar al pasar el mouse */
     color: #ffffff !important;
 }
 
@@ -724,6 +758,8 @@ table tr:last-child td {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    transform: none ;
+    transition: none ;
 }
 
 /* CONTENEDOR DE LAS FLECHAS */
@@ -749,11 +785,7 @@ table tr:last-child td {
     width: 35px;
     height: 35px;
 
-    filter: brightness(0) saturate(100%)
-        invert(70%) sepia(99%) saturate(1000%)
-        hue-rotate(359deg) brightness(103%)
-        drop-shadow(0 0 5px rgba(255, 183, 3, 0.8))
-        drop-shadow(0 0 10px rgba(255, 183, 3, 0.4));
+    filter: brightness(0) saturate(100%) invert(70%) sepia(99%) saturate(1000%) hue-rotate(359deg) brightness(103%) drop-shadow(0 0 5px rgba(255, 183, 3, 0.8)) drop-shadow(0 0 10px rgba(255, 183, 3, 0.4));
 }
 
 /* Carrusel */
@@ -769,6 +801,7 @@ table tr:last-child td {
 #carouselExampleIndicators2 .carousel-inner,
 #carouselExampleIndicators3 .carousel-inner {
     order: 1;
+    overflow: hidden;
 }
 
 /* Indicadores debajo de la imagen */
@@ -909,7 +942,8 @@ h1 {
 
 .btn-tienda2:hover {
     background-color: #20b858;
-    box-shadow: 0 0 20px rgba(37, 211, 102, 0.8), 0 0 10px #ff6600; /* Toque naranja de verano en el hover */
+    box-shadow: 0 0 20px rgba(37, 211, 102, 0.8), 0 0 10px #ff6600;
+    /* Toque naranja de verano en el hover */
     transform: scale(1.03);
 }
 
@@ -932,7 +966,7 @@ h1 {
     margin-bottom: 1rem;
     display: inline-block;
     text-align: center;
-    font-size: 0.95rem; 
+    font-size: 0.95rem;
 }
 
 .btn-tienda:hover {
@@ -1008,8 +1042,10 @@ h1 {
 
 /* 1. Fondo de productos y contenedor principal */
 body {
-    background-color: #304876 !important; /* Fondo azul nocturno veraniego */
-    color: #ffe1a4 !important; /* Tipografía clara en tono crema */
+    background-color: #304876 !important;
+    /* Fondo azul nocturno veraniego */
+    color: #ffe1a4 !important;
+    /* Tipografía clara en tono crema */
 }
 
 .contenedor-principal {
@@ -1018,9 +1054,10 @@ body {
 }
 
 /* 2. Carruseles Redondeados */
-.carru_cont_producto img, 
-.carru_cont_producto2 img{
-    border: 3px solid rgb(255, 183, 3) !important; /* Nuevo amarillo solar */
+.carru_cont_producto img,
+.carru_cont_producto2 img {
+    border: 3px solid rgb(255, 183, 3) !important;
+    /* Nuevo amarillo solar */
     border-radius: 20px !important;
     overflow: hidden !important;
     box-shadow: 0 0 25px rgba(255, 183, 3, 0.4) !important;
@@ -1043,7 +1080,8 @@ table {
 
 th {
     background-color: rgba(25, 42, 72, 0.98) !important;
-    color: rgb(255, 183, 3) !important; /* Títulos de cabecera con el nuevo tono */
+    color: rgb(255, 183, 3) !important;
+    /* Títulos de cabecera con el nuevo tono */
     border-bottom: 2px solid rgb(255, 183, 3) !important;
 }
 
@@ -1059,14 +1097,17 @@ td {
 }
 
 tr:hover td {
-    background-color: rgba(255, 183, 3, 0.2) !important; /* Toque cálido con el nuevo color al pasar el mouse */
+    background-color: rgba(255, 183, 3, 0.2) !important;
+    /* Toque cálido con el nuevo color al pasar el mouse */
     color: #ffffff !important;
 }
 
 /* 4. Botones de Tienda */
 .btn-tienda {
-    background-color: rgb(255, 183, 3) !important; /* Botón con el nuevo tono solar */
-    color: #304876 !important; /* Texto oscuro para alto contraste y elegancia */
+    background-color: rgb(255, 183, 3) !important;
+    /* Botón con el nuevo tono solar */
+    color: #304876 !important;
+    /* Texto oscuro para alto contraste y elegancia */
     font-weight: bold !important;
     border-radius: 8px !important;
     box-shadow: 0 0 15px rgba(255, 183, 3, 0.5) !important;
@@ -1075,7 +1116,8 @@ tr:hover td {
 }
 
 .btn-tienda:hover {
-    background-color: #ffffff !important; /* Pasa a blanco brillante al hacer hover */
+    background-color: #ffffff !important;
+    /* Pasa a blanco brillante al hacer hover */
     color: #304876 !important;
     box-shadow: 0 0 25px rgb(255, 183, 3), 0 0 10px rgba(255, 255, 255, 0.8) !important;
     transform: scale(1.05) !important;
@@ -1109,7 +1151,8 @@ tr:hover td {
         flex-direction: column;
         align-items: center;
         text-align: center;
-        gap: 1px; /* espacio mínimo */
+        gap: 1px;
+        /* espacio mínimo */
         margin-top: 10px;
     }
 
@@ -1122,9 +1165,10 @@ tr:hover td {
         width: 100%;
         max-width: 260px;
         margin-top: 1px;
-        margin-bottom: 0; /* clave */
+        margin-bottom: 0;
+        /* clave */
         padding: 14px 14px;
-    border-radius: 8px;
+        border-radius: 8px;
     }
 }
 
@@ -1186,7 +1230,7 @@ tr:hover td {
         -moz-user-select: none;
         -ms-user-select: none;
     }
-    
+
     .card {
         width: 30%;
         background-color: #e0d19c;
@@ -1239,7 +1283,7 @@ tr:hover td {
     .carru_cont_producto,
     .carru_cont_producto2 {
         aspect-ratio: 1 / 1;
-        height: 100%;
+
         max-width: 250px;
     }
 
@@ -1253,7 +1297,7 @@ tr:hover td {
 }
 
 @media screen and (max-width: 410px) {
-.cont_tabla tr {
-    font-size: 8px;
-}
+    .cont_tabla tr {
+        font-size: 8px;
+    }
 }
