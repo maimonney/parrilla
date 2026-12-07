@@ -74,8 +74,6 @@ img.icono-menu {
 }
 
 
-
-
 /* texto principal */
 
 .centralcontainer2 {
@@ -221,7 +219,7 @@ img.icono-menu {
 .bloque-contenido {
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
     margin: 50px;
     margin-bottom: 90px;
 }
@@ -237,12 +235,14 @@ img.icono-menu {
     gap: 40px;
 }
 
-/* Estilos para el contenido */
+/* Contenedor del carrusel y texto */
 .bloque-carruInfo {
     display: flex;
     flex-direction: row;
+    align-items: flex-start;
     gap: 60px;
     width: 100%;
+    min-width: 0;
 }
 
 .texto {
@@ -282,8 +282,6 @@ img.icono-menu {
 }
 
 
-
-
 /* Media query para pantallas pequeñas */
 @media (max-width: 992px) {
     .bloque-principal {
@@ -297,12 +295,10 @@ img.icono-menu {
         align-items: center;
     }
 
-    .carru_cont_producto2 {
+     .carru_cont_producto2 {
         aspect-ratio: 1 / 1;
-        /* Mantiene la proporción cuadrada */
         width: 100%;
         max-width: 450px;
-        /* Aumentar para hacer el cuadro más cuadrado */
         height: 400px;
         border-radius: 12px !important;
         overflow: hidden !important;
@@ -325,13 +321,17 @@ img.icono-menu {
         /* Centrar elementos */
     }
 
-    .carru_cont_producto2 {
+     .carru_cont_producto2 {
         width: 100%;
-        /* Ajustar el ancho al 100% */
         max-width: 300px;
-        /* Hacerlo más pequeño */
         height: 300px;
-        /* Ajustar la altura para mantener la proporción cuadrada */
+        aspect-ratio: 1 / 1;
+    }
+
+    .carru_cont_producto {
+        width: 100%;
+        max-width: 250px;
+        aspect-ratio: 1 / 1;
     }
     
 
@@ -804,6 +804,19 @@ table tr:last-child td {
     overflow: hidden;
 }
 
+#carouselExampleIndicators1 .carousel-item {
+    height: 100%;
+}
+
+#carouselExampleIndicators1 .carousel-item img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    transform: none !important;
+    transition: none !important;
+}
+
 /* Indicadores debajo de la imagen */
 #carouselExampleIndicators1 .carousel-indicators,
 #carouselExampleIndicators2 .carousel-indicators,
@@ -1057,9 +1070,7 @@ body {
 .carru_cont_producto img,
 .carru_cont_producto2 img {
     border: 3px solid rgb(255, 183, 3) !important;
-    /* Nuevo amarillo solar */
     border-radius: 20px !important;
-    overflow: hidden !important;
     box-shadow: 0 0 25px rgba(255, 183, 3, 0.4) !important;
     background-color: rgba(30, 48, 80, 0.95) !important;
 }
@@ -1283,7 +1294,6 @@ tr:hover td {
     .carru_cont_producto,
     .carru_cont_producto2 {
         aspect-ratio: 1 / 1;
-
         max-width: 250px;
     }
 

@@ -548,12 +548,218 @@ nav ul li a:hover {
     }
 }
 
+/* SECCIÓN PRODUCTOS POPULARES */
+.contenedor-productos {
+    width: 90%;
+    max-width: 1300px;
+    margin-top: 0;
+    margin-bottom: 50px;
+    padding: 0 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
 
+/* TÍTULO */
+.titulo-productos {
+    text-align: center;
+    margin-bottom: 35px;
+}
 
+.titulo-productos h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #304876;
+    text-transform: uppercase;
+    text-shadow: 0 0 8px rgba(255, 183, 3, 0.3);
+}
 
+.titulo-productos p {
+    color: #304876;
+    font-size: 1rem;
+}
 
+/* SUBTÍTULO */
+.subtitulo-productos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
 
+.subtitulo-productos span {
+    color: rgb(255, 183, 3);
+    font-size: 1.2rem;
+    text-shadow: 0 0 8px rgba(255, 183, 3, 0.5);
+}
 
+.subtitulo-productos p {
+    margin: 0;
+    color: #C28A16;
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* CONTENEDOR DE TARJETAS */
+.productos-populares {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+/* TARJETAS */
+.producto-popular {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    width: 260px;
+    min-height: 420px;
+    flex: 0 1 260px;
+
+    overflow: hidden;
+    border-radius: 22px;
+    border: 2px solid rgba(255, 183, 3, 0.7);
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* CONTENEDOR DE IMAGEN */
+.producto-imagen {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* IMAGEN */
+.producto-imagen img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.4s ease;
+}
+
+/* DEGRADADO SOBRE LA IMAGEN */
+.producto-imagen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(20, 35, 58, 0.95) 0%,
+        rgba(20, 35, 58, 0.45) 40%,
+        transparent 80%
+    );
+}
+
+/* INFORMACIÓN */
+.producto-info {
+    position: relative;
+    z-index: 2;
+    margin-top: auto;
+    padding: 22px;
+    text-align: center;
+}
+
+.producto-info h3 {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* ENLACE */
+.producto-link {
+    display: inline-block;
+    margin: 0 auto;
+    padding: 10px 14px;
+    border-radius: 10px;
+
+    background: rgb(255, 183, 3);
+    color: #304876;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+
+    box-shadow: 0 0 15px rgba(255, 183, 3, 0.3);
+
+    transition: all 0.3s ease;
+}
+
+.producto-link:hover {
+    color: #304876;
+    transform: scale(1.04);
+    box-shadow: 0 0 20px rgba(255, 183, 3, 0.5);
+}
+
+/* HOVER DE TARJETA */
+.producto-popular:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.35),
+        0 0 25px rgba(255, 193, 7, 0.25);
+}
+
+/* ZOOM DE IMAGEN */
+.producto-popular:hover .producto-imagen img {
+    transform: scale(1.05);
+}
+
+/* TABLETS */
+@media (max-width: 992px) {
+    .productos-populares {
+        gap: 18px;
+    }
+}
+
+/* CELULARES */
+@media (max-width: 580px) {
+
+    .productos-populares {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        gap: 15px;
+        padding: 10px 5px 25px;
+
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+
+        scrollbar-width: none;
+    }
+
+    .productos-populares::-webkit-scrollbar {
+        display: none;
+    }
+
+    .producto-popular {
+        flex: 0 0 85%;
+        width: 85%;
+        max-width: 300px;
+
+        scroll-snap-align: center;
+    }
+}
 
 /* =====================================================
    DROPDOWN PRODUCTOS: APERTURA SÓLO POR CLIC + ESTILO VERANO ☀️
