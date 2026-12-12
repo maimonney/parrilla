@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", function () {
   // CÓDIGO PARA PRODUCTOS - MENÚ
   var productoLink = document.getElementById("producto-link");
@@ -21,7 +22,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // APARICIÓN DE TEXTO
   const containers = document.querySelectorAll(
-    ".conteinertienda, .infotienda, .centralcontainer, .centralcontainer2, .logo-icon, .tienda-informacion, .conteinerinfo",
+    ".conteinertienda, .infotienda, .centralcontainer, .centralcontainer2, .logo-icon, .tienda-informacion, .conteinerinfo"
   );
 
   function revealOnScroll() {
@@ -155,17 +156,15 @@ document.addEventListener("DOMContentLoaded", function () {
       return response.json();
     })
     .then((datos) => {
-      const productos = datos.QBO;
-
-      if (!Array.isArray(productos)) {
-        throw new Error("No se encontró la categoría QBO");
-      }
+      // OBTENER PRODUCTOS DE TODAS LAS CATEGORÍAS
+      const productos = Object.values(datos).flatMap((categoria) =>
+        Array.isArray(categoria) ? categoria : []
+      );
 
       productos.forEach((producto) => {
         const bloque = document.getElementById(producto.id);
 
         if (!bloque) {
-          console.warn("No existe el bloque:", producto.id);
           return;
         }
 
@@ -183,11 +182,11 @@ document.addEventListener("DOMContentLoaded", function () {
           galeria.innerHTML = producto.imagenes
             .map(
               (imagen, index) => `
-              <div class="carousel-item ${index === 0 ? "active" : ""}">
-                <img src="${imagen}" class="d-block w-100"
-                     alt="${producto.nombre} - Imagen ${index + 1}">
-              </div>
-            `,
+                <div class="carousel-item ${index === 0 ? "active" : ""}">
+                  <img src="${imagen}" class="d-block w-100"
+                       alt="${producto.nombre} - Imagen ${index + 1}">
+                </div>
+              `
             )
             .join("");
         }
@@ -199,11 +198,11 @@ document.addEventListener("DOMContentLoaded", function () {
           tabla.innerHTML = Object.entries(producto.medidas)
             .map(
               ([nombre, valor]) => `
-              <tr>
-                <td class="titulo_td">${nombre}</td>
-                <td>${valor}</td>
-              </tr>
-            `,
+                <tr>
+                  <td class="titulo_td">${nombre}</td>
+                  <td>${valor}</td>
+                </tr>
+              `
             )
             .join("");
         }
@@ -212,13 +211,14 @@ document.addEventListener("DOMContentLoaded", function () {
         const precio = bloque.querySelector('[data-campo="precio"]');
 
         if (precio) {
-          precio.style.display = producto.existencia ? "" : "none";
-
-          if (producto.existencia) {
+          if (producto.existencia === true) {
+            precio.style.display = "";
             precio.textContent =
               producto.precio > 0
                 ? `$${producto.precio.toLocaleString("es-AR")}`
                 : "";
+          } else {
+            precio.style.display = "none";
           }
         }
 

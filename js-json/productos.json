@@ -126,21 +126,63 @@
     ],
     "FLAMA": [
         {
-            "id": "FLAMA-G1",
-            "nombre": "Flama a gas",
-            "precio": 0,
-            "existencia": false,
+            "id": "flamaN0",
+            "nombre": "Flama n˚0",
+            "precio": 1500000,
+            "existencia": true,
             "imagenes": [
-                "img/galerias/flamag1.jpg",
-                "img/galerias/flamag2.jpg",
-                "img/galerias/flamag3.jpg",
-                "img/galerias/flamag4.jpg"
+                "img/galerias/flama1.jpg",
+                "img/galerias/flama2.jpg",
+                "img/galerias/flama3.jpg",
+                "img/galerias/flama4.jpg"
             ],
             "medidas": {
                 "alto": "110cm",
-                "ancho": "85cm",
-                "profundidad": "55cm",
-                "herraje": "70 x 45cm"
+                "ancho": "125cm",
+                "profundidad": "50cm",
+                "herraje": "50 x 35cm",
+                "quemadores": "3 inox",
+                "encensdido": "piezoeléctrico en cada llave"
+            }
+        },
+        {
+            "id": "flamaN1",
+            "nombre": "Flama n˚1",
+            "precio": 2500000,
+            "existencia": true,
+            "imagenes": [
+                "img/galerias/flama5.jpg",
+                "img/galerias/flama6.jpg",
+                "img/galerias/flama7.jpg",
+                "img/galerias/flama8.jpg"
+            ],
+            "medidas": {
+                "alto": "110cm",
+                "ancho": "125cm",
+                "profundidad": "50cm",
+                "herraje": "50 x 35cm",
+                "quemadores": "3 inox",
+                "encensdido": "piezoeléctrico en cada llave"
+            }
+        },
+        {
+            "id": "flamaN2",
+            "nombre": "Flama n˚2",
+            "precio": 3000000,
+            "existencia": true,
+            "imagenes": [
+                "img/galerias/flama9.jpg",
+                "img/galerias/flama10.jpg",
+                "img/galerias/flama11.jpg",
+                "img/galerias/flama12.jpg"
+            ],
+            "medidas": {
+                "alto": "110cm",
+                "ancho": "145cm",
+                "profundidad": "50cm",
+                "herraje": "70 x 35cm",
+                "quemadores": "5 inox",
+                "encensdido": "Encendido piezoeléctrico a pulsador"
             }
         }
     ]
