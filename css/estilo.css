@@ -1,35 +1,68 @@
 /* Importacion de estilos */
 @import url("fuentes.css");
 @import url("temporada.css");
+@import url("productos.css");
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    color: var(--color-principal);
 }
 
+/* BODY */
 body {
     font-family: var(--fuente-principal);
     margin: 0;
-    background-color: var(--color-principal);
-    color: #f0f0f0;
+
+    background-color: var(--color-PrimarioOscuro);
+
+    background-image:
+        /* Onditas decorativas */
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30' viewBox='0 0 60 30'%3E%3Cpath d='M0 15 Q 15 5, 30 15 T 60 15' fill='none' stroke='%23C2A682' stroke-width='1.2' stroke-opacity='0.12'/%3E%3C/svg%3E"),
+
+        /* Degradado */
+        linear-gradient(to bottom, #FAF0E6 0%, #F5EBDC 100%);
+
+    background-size: 60px 30px, 100% 100%;
+    background-attachment: fixed;
+
+    color: var(--color-principal);
 }
 
+/* Brillo solar inferior cálido sutil */
+body::after {
+    content: '';
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(to top, rgba(255, 183, 3, 0.15), transparent);
+    pointer-events: none;
+    z-index: 999;
+}
+
+/* TÍTULOS GENERALES */
+h1, h2, h3, .card__title, .card__category {
+    color: #304876;
+    text-shadow: 0 0 0 rgba(0, 0, 0, 0.425);
+}
+
+/* TÍTULOS H2 */
 h2 {
     color: var(--color-principal);
     font-family: var(--fuente-titulo);
     font-size: 42px;
     text-transform: uppercase;
+
     user-select: none;
-    /* Para navegadores modernos */
     -webkit-user-select: none;
-    /* Para Safari */
     -moz-user-select: none;
-    /* Para Firefox */
     -ms-user-select: none;
-    /* Para Internet Explorer/Edge */
 }
 
+/* TÍTULOS H3 */
 h3 {
     color: var(--color-Primario);
     font-size: 20px;
