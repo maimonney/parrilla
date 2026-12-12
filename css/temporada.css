@@ -1,0 +1,246 @@
+
+/** ========================================
+/**             ESTILO DE TEMPORADA
+/**   ========================================== */
+
+
+#verano-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    /* Para que no bloquee los clics en la página */
+    z-index: 99999;
+}
+
+
+/* ==========================================
+   ESTILOS verano RESPONSIVOS (< 1360px y < 994px) ☀️
+   ========================================== */
+
+@media screen and (max-width: 1360px) {
+    #toggleveranoBtn.btn-verano-flotante {
+        position: absolute !important;
+        top: 100% !important;
+        right: 15px !important;
+        left: auto !important;
+        bottom: auto !important;
+        margin-top: 10px !important;
+
+        width: 48px !important;
+        height: 48px !important;
+        min-width: 48px !important;
+        padding: 0 !important;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 0 !important;
+
+        border-radius: 50% !important;
+        background-color: #ff9e00 !important;
+        /* Sol brillante */
+        border: 2px solid #ffea00 !important;
+
+        color: #ffe1a4 !important;
+        font-size: 25px !important;
+        line-height: 1 !important;
+
+        box-shadow: 0 0 15px rgba(255, 158, 0, 0.7) !important;
+        backdrop-filter: blur(4px);
+        z-index: 1050 !important;
+        transition: all 0.3s ease;
+    }
+
+    /* Ocultar solo el texto */
+    #toggleveranoBtn #veranoText {
+        display: none !important;
+    }
+
+    #toggleveranoBtn.btn-verano-flotante:hover {
+        background-color: #ffea00 !important;
+        transform: scale(1.1);
+        box-shadow: 0 0 22px #ffea00 !important;
+    }
+}
+
+@media screen and (max-width: 994px) {
+
+    /* 1. Botón Hamburguesa transformado en Sol ☀️ */
+    .navbar-toggler {
+        background-color: #ff9e00 !important;
+        border: 2px solid #ffea00 !important;
+        border-radius: 50% !important;
+        width: 48px !important;
+        height: 48px !important;
+        min-width: 48px !important;
+        min-height: 48px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        display: inline-flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        position: relative !important;
+        box-shadow: 0 0 20px rgba(255, 158, 0, 0.8), inset 0 0 10px rgba(255, 234, 0, 0.6) !important;
+        backdrop-filter: blur(4px);
+        transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease, background-color 0.3s ease !important;
+        margin-right: 4px !important;
+    }
+
+    .navbar-toggler:active {
+        transform: scale(0.9) rotate(-5deg) !important;
+        box-shadow: 0 0 30px #ffea00, inset 0 0 12px #ff9e00 !important;
+    }
+
+    /* Anillo de rayos solares con ::after */
+    .navbar-toggler::after {
+        content: '' !important;
+        position: absolute !important;
+        inset: -6px !important;
+        border-radius: 50% !important;
+        border: 3px dashed #ffea00 !important;
+        z-index: -1 !important;
+        opacity: 0.7 !important;
+        transition: transform 0.4s ease, opacity 0.4s ease !important;
+    }
+
+    /* Puntos luminosos internos */
+    .navbar-toggler-icon {
+        background-image: none !important;
+        display: block !important;
+        width: 5px !important;
+        height: 5px !important;
+        background-color: #ffea00 !important;
+        border-radius: 50% !important;
+        box-shadow: 9px 0 0 #ffea00, -9px 0 0 #ffea00 !important;
+        margin: 0 auto !important;
+        transition: all 0.3s ease;
+        z-index: 2;
+    }
+
+    .navbar-toggler:hover::after {
+        transform: rotate(90deg) scale(1.05);
+        opacity: 1;
+    }
+
+    /* 2. Menú Desplegable Principal - 🌟 Centrado Absoluto */
+    .navbar-collapse {
+        background: radial-gradient(circle at 50% 0%, rgba(55, 85, 135, 0.98) 0%, rgba(30, 48, 80, 0.99) 85%) !important;
+        border: 2px solid #ffea00 !important;
+        border-radius: 16px !important;
+        padding: 20px 15px !important;
+        margin-top: 12px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        text-align: center !important;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3) !important;
+        box-sizing: border-box !important;
+    }
+
+    .navbar-collapse .navbar-nav {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .navbar-nav li {
+        width: 100% !important;
+        text-align: center !important;
+        list-style: none !important;
+    }
+
+    .navbar-nav a {
+        color: #ffe1a4 !important;
+        font-weight: bold;
+        font-size: 15px;
+        text-transform: uppercase;
+        padding: 10px 16px;
+        display: block !important;
+        text-decoration: none !important;
+        transition: color 0.3s ease;
+    }
+
+    .navbar-nav a:hover {
+        color: #ffffff !important;
+    }
+
+    /* 3. Menú de Productos - 🌟 Centrado y simétrico */
+    .dropdown-menu#producto-menu {
+        position: static !important;
+        float: none !important;
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        display: none !important;
+        width: 100% !important;
+        max-width: none !important;
+        height: auto !important;
+        max-height: none !important;
+        padding: 0 !important;
+        margin: 20px 0 10px 0 !important;
+        transform: none !important;
+        left: auto !important;
+        top: auto !important;
+        backdrop-filter: none !important;
+        z-index: 9999 !important;
+    }
+
+    .dropdown.show .dropdown-menu#producto-menu,
+    .dropdown-menu#producto-menu.show {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 10px !important;
+        width: 100% !important;
+    }
+
+    .dropdown-menu#producto-menu li {
+        width: auto !important;
+        flex: 0 1 auto !important;
+    }
+
+    /* OCULTAMOS las fotos/imágenes en este breakpoint */
+    .dropdown-menu#producto-menu img {
+        display: none !important;
+    }
+
+    /* Estilizado de las categorías internas */
+    .dropdown-menu#producto-menu .li_productos,
+    .dropdown-menu#producto-menu .dropdown-item {
+        display: inline-block !important;
+        background: rgba(255, 158, 0, 0.2) !important;
+        border: 1px solid #ffea00 !important;
+        border-radius: 6px !important;
+        padding: 8px 14px !important;
+        font-size: 13px !important;
+        color: #ffe1a4 !important;
+        text-align: center !important;
+        width: auto !important;
+        height: auto !important;
+        box-shadow: 0 0 5px rgba(255, 158, 0, 0.3) !important;
+        text-decoration: none !important;
+    }
+
+    /* Animación y brillo intenso al pasar el mouse */
+    .dropdown-menu#producto-menu .li_productos:hover,
+    .dropdown-menu#producto-menu .li_productos:active {
+        transform: scale(0.95) rotate(-2deg) !important;
+        background: rgba(255, 158, 0, 0.4) !important;
+        color: #ffffff !important;
+        box-shadow: 0 0 20px #ffea00, 0 0 10px #ff9e00, inset 0 0 8px #ff9e00 !important;
+    }
+
+    .dropdown-menu#producto-menu .dropdown-item {
+        display: none !important;
+    }
+}

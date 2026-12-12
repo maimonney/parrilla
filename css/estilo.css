@@ -1,293 +1,23 @@
+/* Importacion de estilos */
+@import url("fuentes.css");
+@import url("temporada.css");
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-@font-face {
-    font-family: 'VarsityTeam';
-    /* Nombre para usar en el CSS */
-    src: url('../font/VarsityTeam-Bold.otf') format('opentype');
-    /* Ruta al archivo .otf */
-    font-weight: bold;
-    /* Ajusta según el estilo de la fuente */
-    font-style: normal;
-    /* Ajusta si es necesario */
-}
-
-
-/* ===== MODAL FUERA DE SERVICIO - ESTILO VERANO ☀️ ===== */
-
-
-.fs-overlay {
-    position: fixed;
-    inset: 0;
-    background: rgba(20, 35, 60, 0.75);
-    backdrop-filter: blur(5px);
-    display: none;
-    /* flex para mostrarlo */
-    align-items: center;
-    justify-content: center;
-    z-index: 999999;
-    padding: 20px;
-}
-
-.fs-box {
-    position: relative;
-    width: 100%;
-    max-width: 420px;
-
-    background: radial-gradient(circle at 50% 0%, rgba(55, 85, 135, 0.98) 0%, rgba(30, 48, 80, 0.99) 85%) !important;
-    backdrop-filter: blur(12px) !important;
-    -webkit-backdrop-filter: blur(12px) !important;
-
-    border: 2px solid rgb(255, 183, 3) !important;
-
-    padding: 35px 25px;
-    border-radius: 22px;
-    text-align: center;
-    color: #ffe1a4 !important;
-
-    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7),
-        0 0 30px rgba(255, 183, 3, 0.25),
-        inset 0 0 20px rgba(255, 183, 3, 0.15) !important;
-
-    animation: fsFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-    overflow: hidden !important;
-}
-
-/* ==========================================================================
-   🫧 EFECTO DE BURBUJAS OCEANICAS FLOTANTES
-   ========================================================================== */
-
-.fs-box::before {
-    content: "" !important;
-    position: absolute !important;
-    bottom: -20px;
-    left: 20%;
-    width: 12px;
-    height: 12px;
-    background-color: rgba(255, 183, 3, 0.25);
-    border: 1px solid rgba(255, 183, 3, 0.6);
-    border-radius: 50%;
-    box-shadow: inset 0 0 4px rgba(255, 255, 255, 0.4);
-    animation: subirBurbuja 4s infinite ease-in-out;
-    pointer-events: none;
-    z-index: 1;
-}
-
-.fs-box::after {
-    content: "" !important;
-    position: absolute !important;
-    bottom: -20px;
-    right: 25%;
-    width: 8px;
-    height: 8px;
-    background-color: rgba(255, 255, 255, 0.2);
-    border: 1px solid rgba(245, 235, 220, 0.5);
-    border-radius: 50%;
-    box-shadow: inset 0 0 3px rgba(255, 255, 255, 0.5);
-    animation: subirBurbuja 3s infinite ease-in-out 1.5s;
-    pointer-events: none;
-    z-index: 1;
-}
-
-@keyframes subirBurbuja {
-    0% {
-        transform: translateY(0) translateX(0) scale(0.8);
-        opacity: 0;
-    }
-
-    20% {
-        opacity: 0.8;
-    }
-
-    80% {
-        opacity: 0.8;
-    }
-
-    100% {
-        transform: translateY(-380px) translateX(15px) scale(1.2);
-        opacity: 0;
-    }
-}
-
-@keyframes fsFadeIn {
-    from {
-        opacity: 0;
-        transform: scale(0.95);
-    }
-
-    to {
-        opacity: 1;
-        transform: scale(1);
-    }
-}
-
-/*! IMPORTANTE - se tomo el estilo fs para el POP-UP */
-
-.fs-close {
-    position: absolute;
-    top: 12px;
-    right: 12px;
-    background: none;
-    border: none;
-    font-size: 1.4rem;
-    cursor: pointer;
-    color: #ffe1a4 !important;
-    transition: color 0.3s ease;
-}
-
-.fs-close:hover {
-    color: rgb(255, 183, 3) !important;
-}
-
-.fs-title {
-    font-size: 1.6rem;
-    margin: 0 0 10px;
-    color: #ffe1a4 !important;
-    text-shadow: 0 0 8px rgba(255, 183, 3, 0.4);
-}
-
-.fs-text {
-    font-size: 1rem;
-    line-height: 1.5;
-    margin: 12px 0;
-    color: #ffe1a4 !important;
-}
-
-.fs-buttons {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    margin: 22px 0;
-}
-
-.fs-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    width: 100%;
-    padding: 14px;
-    border-radius: 12px;
-    text-decoration: none;
-    font-weight: 700;
-    font-size: 1rem;
-    transition: transform 0.2s ease, box-shadow 0.3s ease;
-}
-
-.fs-btn:hover {
-    transform: scale(1.02);
-}
-
-.fs-btn img {
-    width: 22px;
-    height: auto;
-}
-
-.fs-whatsapp {
-    background: #25D366;
-    color: #ffffff;
-    box-shadow: 0 0 15px rgba(37, 211, 102, 0.4);
-}
-
-.fs-ml {
-    background: rgb(255, 183, 3);
-    color: #304876;
-    box-shadow: 0 0 15px rgba(255, 183, 3, 0.4);
-}
-
-.fs-directions {
-    margin-top: 18px;
-    font-size: 0.95rem;
-    color: #ffe1a4 !important;
-}
-
-.fs-hours {
-    display: block;
-    font-size: 0.85rem;
-    color: #d1d9e6 !important;
-    margin-top: 4px;
-}
-
-/* POP-UP */
-/*! IMPORTANTE - se tomo el estilo fs para el POP-UP */
-.pop_up_overlay {
-    position: fixed;
-    inset: 0;
-    background: rgba(8, 18, 38, 0.82);
-    backdrop-filter: blur(7px);
-    -webkit-backdrop-filter: blur(7px);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    z-index: 999999;
-    padding: 20px;
-}
-
-.pop_up_box {
-    position: relative;
-    width: 100%;
-    max-width: 420px;
-
-    /* Fondo azul profundo */
-    background-image:
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30' viewBox='0 0 60 30'%3E%3Cpath d='M0 15 Q 15 5, 30 15 T 60 15' fill='none' stroke='%23C2A682' stroke-width='1.2' stroke-opacity='0.12'/%3E%3C/svg%3E"),
-        linear-gradient(to bottom, #FAF0E6 0%, #F5EBDC 100%);
-
-    background-size: 60px 30px, 100% 100%;
-    background-attachment: fixed;
-
-    border: 1px solid rgba(255, 193, 7, 0.65) !important;
-
-    padding: 35px 25px;
-    border-radius: 22px;
-    text-align: center;
-
-    color: #ffdf80 !important;
-
-    /* Sombras y brillo */
-    box-shadow:
-        0 25px 60px rgba(0, 0, 0, 0.55),
-        0 0 25px rgba(255, 193, 7, 0.12),
-        inset 0 1px 0 rgba(255, 255, 255, 0.12);
-
-    animation: fsFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-
-    overflow: hidden !important;
-}
-
-.logo_pop_up img {
-    margin: 25px 0;
-    width: 100%;
-    object-fit: cover;
-}
-
-.pop_up_overlay {
-    display: none;
-}
-
-.pop_up_text {
-    font-size: 1rem;
-    line-height: 1.5;
-    margin: 12px 0;
-    color: #243F67 !important;
-}
-
-/* ----- */
-
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: var(--fuente-principal);
     margin: 0;
-    background-color: var(--color-PrimarioOscuro);
+    background-color: var(--color-principal);
     color: #f0f0f0;
 }
 
 h2 {
-    color: var(--color-Primario);
-    font-family: 'VarsityTeam';
-    src: url('../font/VarsityTeam-Bold.otf') format('opentype');
+    color: var(--color-principal);
+    font-family: var(--fuente-titulo);
     font-size: 42px;
     text-transform: uppercase;
     user-select: none;
@@ -381,12 +111,269 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-    color: #FFB703;
+    color: var(--color-terciario);
     /* Acento amarillo al pasar el mouse por los links */
 }
 
 
+/* ===== MODAL FUERA DE SERVICIO - ESTILO VERANO ☀️ ===== */
 
+
+.fs-overlay {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(color-mix(in srgb, var(--color-secundario) 75%, transparent));
+    backdrop-filter: blur(5px);
+    display: none;
+    /* flex para mostrarlo */
+    align-items: center;
+    justify-content: center;
+    z-index: 999999;
+    padding: 20px;
+}
+
+.fs-box {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+
+    background: radial-gradient(circle at 50% 0%, rgba(55, 85, 135, 0.98) 0%, rgba(30, 48, 80, 0.99) 85%) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+
+    border: 2px solid var(--color-terciario) !important;
+
+    padding: 35px 25px;
+    border-radius: 22px;
+    text-align: center;
+    color: var(--color-cuaternario) !important;
+
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7),
+        0 0 30px rgba(255, 183, 3, 0.25),
+        inset 0 0 20px rgba(255, 183, 3, 0.15) !important;
+
+    animation: fsFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    overflow: hidden !important;
+}
+
+/* ==========================================================================
+   🫧 EFECTO DE BURBUJAS OCEANICAS FLOTANTES
+   ========================================================================== */
+
+.fs-box::before {
+    content: "" !important;
+    position: absolute !important;
+    bottom: -20px;
+    left: 20%;
+    width: 12px;
+    height: 12px;
+    background-color: rgba(255, 183, 3, 0.25);
+    border: 1px solid rgba(255, 183, 3, 0.6);
+    border-radius: 50%;
+    box-shadow: inset 0 0 4px rgba(255, 255, 255, 0.4);
+    animation: subirBurbuja 4s infinite ease-in-out;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.fs-box::after {
+    content: "" !important;
+    position: absolute !important;
+    bottom: -20px;
+    right: 25%;
+    width: 8px;
+    height: 8px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(245, 235, 220, 0.5);
+    border-radius: 50%;
+    box-shadow: inset 0 0 3px rgba(255, 255, 255, 0.5);
+    animation: subirBurbuja 3s infinite ease-in-out 1.5s;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes subirBurbuja {
+    0% {
+        transform: translateY(0) translateX(0) scale(0.8);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.8;
+    }
+
+    80% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-380px) translateX(15px) scale(1.2);
+        opacity: 0;
+    }
+}
+
+@keyframes fsFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/*! IMPORTANTE - se tomo el estilo fs para el POP-UP */
+
+.fs-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    color: var(--color-cuaternario) !important;
+    transition: color 0.3s ease;
+}
+
+.fs-close:hover {
+    color: var(--color-terciario) !important;
+}
+
+.fs-title {
+    font-size: 1.6rem;
+    margin: 0 0 10px;
+    color: var(--color-terciario) !important;
+    text-shadow: 0 0 8px rgba(255, 183, 3, 0.4);
+}
+
+.fs-text {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 12px 0;
+    color: var(--color-cuaternario) !important;
+}
+
+.fs-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 22px 0;
+}
+
+.fs-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.fs-btn:hover {
+    transform: scale(1.02);
+}
+
+.fs-btn img {
+    width: 22px;
+    height: auto;
+}
+
+.fs-whatsapp {
+    background: var(--color-sextario);
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(37, 211, 102, 0.4);
+}
+
+.fs-ml {
+    background: var(--color-amarillo);
+    color: var(--color-azul);
+    box-shadow: 0 0 15px rgba(255, 183, 3, 0.4);
+}
+
+.fs-directions {
+    margin-top: 18px;
+    font-size: 0.95rem;
+    color: var(--color-cuaternario) !important;
+}
+
+.fs-hours {
+    display: block;
+    font-size: 0.85rem;
+    color: #d1d9e6 !important;
+    margin-top: 4px;
+}
+
+/* POP-UP */
+/*! IMPORTANTE - se tomo el estilo fs para el POP-UP */
+.pop_up_overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(8, 18, 38, 0.82);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999999;
+    padding: 20px;
+}
+
+.pop_up_box {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+
+    /* Fondo azul profundo */
+    background-image:
+        var(--fondo-principal),
+        linear-gradient(to bottom, #FAF0E6 0%, #F5EBDC 100%);
+
+    background-size: 60px 30px, 100% 100%;
+    background-attachment: fixed;
+
+    border: 1px solid rgba(255, 193, 7, 0.65) !important;
+
+    padding: 35px 25px;
+    border-radius: 22px;
+    text-align: center;
+
+    color: var(--color-cuaternario) !important;
+
+    /* Sombras y brillo */
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.55),
+        0 0 25px rgba(255, 193, 7, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+
+    animation: fsFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+
+    overflow: hidden !important;
+}
+
+.logo_pop_up img {
+    margin: 25px 0;
+    width: 100%;
+    object-fit: cover;
+}
+
+.pop_up_overlay {
+    display: none;
+}
+
+.pop_up_text {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 12px 0;
+    color: var(--color-principal) !important;
+}
 
 /* Galeria flecha */
 
@@ -454,10 +441,6 @@ nav ul li a:hover {
         /* Muestra la flecha en pantallas pequeñas */
     }
 }
-
-
-
-
 
 
 /* Galeria de productos */
@@ -532,7 +515,7 @@ nav ul li a:hover {
 
 /* 🔥 Efecto hover: se tornan color arena cálido y hacen un sutil zoom */
 .galeria-name:hover {
-    color: #ffe1a4 !important;
+    color: var(--color-cuaternario) !important;
     /* Tono arena / crema brillante */
     text-shadow: 0 0 15px rgba(255, 225, 164, 0.8);
     /* Resplandor cálido */
@@ -568,13 +551,13 @@ nav ul li a:hover {
 .titulo-productos h2 {
     font-size: 2rem;
     font-weight: 800;
-    color: #304876;
+    color: var(--color-principal);
     text-transform: uppercase;
     text-shadow: 0 0 8px rgba(255, 183, 3, 0.3);
 }
 
 .titulo-productos p {
-    color: #304876;
+    color: var(--color-principal);
     font-size: 1rem;
 }
 
@@ -588,14 +571,14 @@ nav ul li a:hover {
 }
 
 .subtitulo-productos span {
-    color: rgb(255, 183, 3);
+    color: var(--color-terciario);
     font-size: 1.2rem;
     text-shadow: 0 0 8px rgba(255, 183, 3, 0.5);
 }
 
 .subtitulo-productos p {
     margin: 0;
-    color: #C28A16;
+    color: var(--color-quinto);
     font-size: 0.85rem;
     font-weight: 800;
     letter-spacing: 2px;
@@ -656,12 +639,10 @@ nav ul li a:hover {
     position: absolute;
     inset: 0;
 
-    background: linear-gradient(
-        to top,
-        rgba(20, 35, 58, 0.95) 0%,
-        rgba(20, 35, 58, 0.45) 40%,
-        transparent 80%
-    );
+    background: linear-gradient(to top,
+            rgba(20, 35, 58, 0.95) 0%,
+            rgba(20, 35, 58, 0.45) 40%,
+            transparent 80%);
 }
 
 /* INFORMACIÓN */
@@ -688,7 +669,7 @@ nav ul li a:hover {
     border-radius: 10px;
 
     background: rgb(255, 183, 3);
-    color: #304876;
+    color: var(--color-principal);
 
     font-size: 12px;
     font-weight: 800;
@@ -701,7 +682,7 @@ nav ul li a:hover {
 }
 
 .producto-link:hover {
-    color: #304876;
+    color: var(--color-principal);
     transform: scale(1.04);
     box-shadow: 0 0 20px rgba(255, 183, 3, 0.5);
 }
@@ -832,7 +813,7 @@ nav ul li a:hover {
 /* Títulos de las categorías */
 .li_productos {
     opacity: 1 !important;
-    color: #ffe1a4 !important;
+    color: var(--color-cuaternario) !important;
     /* Tipografía en tono crema acordada */
     font-family: 'VarsityTeam', sans-serif !important;
     font-size: 1.1rem !important;
@@ -892,7 +873,7 @@ nav ul li a:hover {
 /* Hover individual en las tarjetas con tono dorado/solar */
 .dropdown-item:hover {
     background-color: rgba(255, 158, 0, 0.25) !important;
-    border-color: #ff6600 !important;
+    border-color: var(--color-terciario) !important;
     box-shadow: 0 0 20px rgba(255, 234, 0, 0.6) !important;
     transform: translateY(-4px) !important;
 }
@@ -909,10 +890,6 @@ nav ul li a:hover {
 .dropdown-item::after {
     display: none !important;
 }
-
-
-
-
 
 
 /* Animación de entrada desde el centro */
@@ -936,8 +913,6 @@ nav ul li a:hover {
         clip-path: inset(100% 100% 100% 100%);
     }
 }
-
-
 
 /* Video TODO PARRILLA */
 
@@ -2016,7 +1991,7 @@ img.icono-menu2 {
 
 
 /* ==========================================
-   MENÚ FLOTANTE - SOL 
+   MENÚ FLOTANTE - SOL
    ========================================== */
 
 .floating-button {
@@ -2217,14 +2192,52 @@ footer {
 }
 
 .footer-section a:hover {
-    color: #ff9e00 !important;
+    color: var(--color-terciario) !important;
     /* Un toque cálido de luz solar al pasar el mouse */
     opacity: 0.9;
 }
 
-/* Media queries */
+/* Footer abajo */
+.footer-abajo {
+    background-color: transparent !important;
+    /* Hereda el satinado del footer principal */
+    color: #304876 !important;
+    padding: 30px 20px;
+}
 
-/* Pantallas grandes (1200px o menos) */
+.footer-logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0 90px;
+}
+
+.footer-logo strong {
+    margin: 0;
+    font-size: 14px;
+    color: #304876 !important;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+.footer-logo img {
+    height: auto;
+    max-width: 350px;
+    width: 100%;
+}
+
+.footer-logo a.ma img {
+    max-width: 150px;
+}
+
+
+/** ========================================
+/**             MEDIA QUERIES
+/**   ========================================== */
+/*TODO DESKTOP */
 @media (max-width: 1200px) {
     .footer-arriba {
         padding: 60px;
@@ -2270,8 +2283,8 @@ footer {
     }
 }
 
-/* Pantallas pequeñas (830px o menos) */
-@media (max-width: 830px) {
+/*TODO TABLETS GRANDES */
+@media (max-width: 992px) {
     .footer-arriba {
         padding: 30px;
         /* Reduce padding para móviles */
@@ -2287,12 +2300,34 @@ footer {
         /* Alinea verticalmente los elementos */
     }
 
+    .footer-logo {
+        flex-direction: column;
+        /* Cambia a columna en pantallas pequeñas */
+        text-align: center;
+        /* Centra el texto */
+    }
 
+    .footer-logo img {
+        margin-top: 25px;
+        margin-bottom: 15px;
+    }
+
+    .footer-logo a.ma img {
+        height: 25px;
+        /* Ajusta el tamaño de esta imagen como prefieras */
+        margin: 0;
+    }
+
+    .footer-logo strong {
+        margin: 0;
+        font-size: 12px;
+        /* Ajusta el tamaño del texto si es necesario */
+    }
 }
 
-/* Móviles muy pequeños (576px o menos) */
-@media (max-width: 576px) {
-    .footer-arriba {
+/*TODO CELULARES */
+@media (max-width: 580px) {
+.footer-arriba {
         padding: 20px;
         /* Aún menos padding para móviles más pequeños */
     }
@@ -2320,71 +2355,6 @@ footer {
     }
 }
 
-
-/* Footer abajo */
-.footer-abajo {
-    background-color: transparent !important;
-    /* Hereda el satinado del footer principal */
-    color: #304876 !important;
-    padding: 30px 20px;
-}
-
-.footer-logo {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    padding: 0 90px;
-}
-
-.footer-logo strong {
-    margin: 0;
-    font-size: 14px;
-    color: #304876 !important;
-    user-select: none;
-    -webkit-user-select: none;
-    -moz-user-select: none;
-    -ms-user-select: none;
-}
-
-.footer-logo img {
-    height: auto;
-    max-width: 350px;
-    width: 100%;
-}
-
-.footer-logo a.ma img {
-    max-width: 150px;
-}
-
-/* Pantallas de tamaño medio (920px o menos) */
-@media (max-width: 920px) {
-    .footer-logo {
-        flex-direction: column;
-        /* Cambia a columna en pantallas pequeñas */
-        text-align: center;
-        /* Centra el texto */
-    }
-
-    .footer-logo img {
-        margin-top: 25px;
-        margin-bottom: 15px;
-    }
-
-    .footer-logo a.ma img {
-        height: 25px;
-        /* Ajusta el tamaño de esta imagen como prefieras */
-        margin: 0;
-    }
-
-    .footer-logo strong {
-        margin: 0;
-        font-size: 12px;
-        /* Ajusta el tamaño del texto si es necesario */
-    }
-}
-
-/* Pantallas pequeñas (520px o menos) */
 @media (max-width: 520px) {
     .footer-logo img {
         max-width: 1200px;
@@ -2397,247 +2367,9 @@ footer {
         font-size: 10px;
         /* Ajusta el tamaño del texto si es necesario */
     }
-
-
 }
 
-#verano-canvas {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    pointer-events: none;
-    /* Para que no bloquee los clics en la página */
-    z-index: 99999;
-}
+/*TODO CELULARES PEQUEÑOS */
+@media (max-width: 400px) {
 
-
-/* ==========================================
-   ESTILOS verano RESPONSIVOS (< 1360px y < 994px) ☀️
-   ========================================== */
-
-@media screen and (max-width: 1360px) {
-    #toggleveranoBtn.btn-verano-flotante {
-        position: absolute !important;
-        top: 100% !important;
-        right: 15px !important;
-        left: auto !important;
-        bottom: auto !important;
-        margin-top: 10px !important;
-
-        width: 48px !important;
-        height: 48px !important;
-        min-width: 48px !important;
-        padding: 0 !important;
-
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        gap: 0 !important;
-
-        border-radius: 50% !important;
-        background-color: #ff9e00 !important;
-        /* Sol brillante */
-        border: 2px solid #ffea00 !important;
-
-        color: #ffe1a4 !important;
-        font-size: 25px !important;
-        line-height: 1 !important;
-
-        box-shadow: 0 0 15px rgba(255, 158, 0, 0.7) !important;
-        backdrop-filter: blur(4px);
-        z-index: 1050 !important;
-        transition: all 0.3s ease;
-    }
-
-    /* Ocultar solo el texto */
-    #toggleveranoBtn #veranoText {
-        display: none !important;
-    }
-
-    #toggleveranoBtn.btn-verano-flotante:hover {
-        background-color: #ffea00 !important;
-        transform: scale(1.1);
-        box-shadow: 0 0 22px #ffea00 !important;
-    }
-}
-
-@media screen and (max-width: 994px) {
-
-    /* 1. Botón Hamburguesa transformado en Sol ☀️ */
-    .navbar-toggler {
-        background-color: #ff9e00 !important;
-        border: 2px solid #ffea00 !important;
-        border-radius: 50% !important;
-        width: 48px !important;
-        height: 48px !important;
-        min-width: 48px !important;
-        min-height: 48px !important;
-        padding: 0 !important;
-        margin: 0 !important;
-        display: inline-flex !important;
-        justify-content: center !important;
-        align-items: center !important;
-        position: relative !important;
-        box-shadow: 0 0 20px rgba(255, 158, 0, 0.8), inset 0 0 10px rgba(255, 234, 0, 0.6) !important;
-        backdrop-filter: blur(4px);
-        transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease, background-color 0.3s ease !important;
-        margin-right: 4px !important;
-    }
-
-    .navbar-toggler:active {
-        transform: scale(0.9) rotate(-5deg) !important;
-        box-shadow: 0 0 30px #ffea00, inset 0 0 12px #ff9e00 !important;
-    }
-
-    /* Anillo de rayos solares con ::after */
-    .navbar-toggler::after {
-        content: '' !important;
-        position: absolute !important;
-        inset: -6px !important;
-        border-radius: 50% !important;
-        border: 3px dashed #ffea00 !important;
-        z-index: -1 !important;
-        opacity: 0.7 !important;
-        transition: transform 0.4s ease, opacity 0.4s ease !important;
-    }
-
-    /* Puntos luminosos internos */
-    .navbar-toggler-icon {
-        background-image: none !important;
-        display: block !important;
-        width: 5px !important;
-        height: 5px !important;
-        background-color: #ffea00 !important;
-        border-radius: 50% !important;
-        box-shadow: 9px 0 0 #ffea00, -9px 0 0 #ffea00 !important;
-        margin: 0 auto !important;
-        transition: all 0.3s ease;
-        z-index: 2;
-    }
-
-    .navbar-toggler:hover::after {
-        transform: rotate(90deg) scale(1.05);
-        opacity: 1;
-    }
-
-    /* 2. Menú Desplegable Principal - 🌟 Centrado Absoluto */
-    .navbar-collapse {
-        background: radial-gradient(circle at 50% 0%, rgba(55, 85, 135, 0.98) 0%, rgba(30, 48, 80, 0.99) 85%) !important;
-        border: 2px solid #ffea00 !important;
-        border-radius: 16px !important;
-        padding: 20px 15px !important;
-        margin-top: 12px !important;
-        width: 100% !important;
-        max-width: 100% !important;
-        margin-left: auto !important;
-        margin-right: auto !important;
-        text-align: center !important;
-        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3) !important;
-        box-sizing: border-box !important;
-    }
-
-    .navbar-collapse .navbar-nav {
-        width: 100% !important;
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-        justify-content: center !important;
-        margin: 0 !important;
-        padding: 0 !important;
-    }
-
-    .navbar-nav li {
-        width: 100% !important;
-        text-align: center !important;
-        list-style: none !important;
-    }
-
-    .navbar-nav a {
-        color: #ffe1a4 !important;
-        font-weight: bold;
-        font-size: 15px;
-        text-transform: uppercase;
-        padding: 10px 16px;
-        display: block !important;
-        text-decoration: none !important;
-        transition: color 0.3s ease;
-    }
-
-    .navbar-nav a:hover {
-        color: #ffffff !important;
-    }
-
-    /* 3. Menú de Productos - 🌟 Centrado y simétrico */
-    .dropdown-menu#producto-menu {
-        position: static !important;
-        float: none !important;
-        background: transparent !important;
-        border: none !important;
-        box-shadow: none !important;
-        display: none !important;
-        width: 100% !important;
-        max-width: none !important;
-        height: auto !important;
-        max-height: none !important;
-        padding: 0 !important;
-        margin: 20px 0 10px 0 !important;
-        transform: none !important;
-        left: auto !important;
-        top: auto !important;
-        backdrop-filter: none !important;
-        z-index: 9999 !important;
-    }
-
-    .dropdown.show .dropdown-menu#producto-menu,
-    .dropdown-menu#producto-menu.show {
-        display: flex !important;
-        flex-direction: row !important;
-        flex-wrap: wrap !important;
-        justify-content: center !important;
-        align-items: center !important;
-        gap: 10px !important;
-        width: 100% !important;
-    }
-
-    .dropdown-menu#producto-menu li {
-        width: auto !important;
-        flex: 0 1 auto !important;
-    }
-
-    /* OCULTAMOS las fotos/imágenes en este breakpoint */
-    .dropdown-menu#producto-menu img {
-        display: none !important;
-    }
-
-    /* Estilizado de las categorías internas */
-    .dropdown-menu#producto-menu .li_productos,
-    .dropdown-menu#producto-menu .dropdown-item {
-        display: inline-block !important;
-        background: rgba(255, 158, 0, 0.2) !important;
-        border: 1px solid #ffea00 !important;
-        border-radius: 6px !important;
-        padding: 8px 14px !important;
-        font-size: 13px !important;
-        color: #ffe1a4 !important;
-        text-align: center !important;
-        width: auto !important;
-        height: auto !important;
-        box-shadow: 0 0 5px rgba(255, 158, 0, 0.3) !important;
-        text-decoration: none !important;
-    }
-
-    /* Animación y brillo intenso al pasar el mouse */
-    .dropdown-menu#producto-menu .li_productos:hover,
-    .dropdown-menu#producto-menu .li_productos:active {
-        transform: scale(0.95) rotate(-2deg) !important;
-        background: rgba(255, 158, 0, 0.4) !important;
-        color: #ffffff !important;
-        box-shadow: 0 0 20px #ffea00, 0 0 10px #ff9e00, inset 0 0 8px #ff9e00 !important;
-    }
-
-    .dropdown-menu#producto-menu .dropdown-item {
-        display: none !important;
-    }
 }

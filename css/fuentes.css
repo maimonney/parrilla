@@ -1,0 +1,43 @@
+/* Se importa usando var() */
+
+/*? ===============
+/*?   Tipografía
+/*?   ============= */
+
+/* Primero se importa */
+@font-face {
+    font-family: 'VarsityTeam';
+    src: url('../font/VarsityTeam-Bold.otf') format('opentype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* Despues se declara */
+
+:root {
+    --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;;
+    --fuente-titulo: 'VarsityTeam', sans-serif;
+}
+
+/*? ===============
+/*?     Colores
+/*?   ============= */
+
+:root {
+    --color-principal: #304876;
+    --color-secundario: #14233A;
+    --color-terciario: #FFB703;
+    --color-cuaternario: #ffe1a4;
+    --color-quinto: #C28A16;
+    --color-sextario: #25D366;
+    --color-septimo: #FF8E00;
+}
+
+/*? ===============
+/*?     Fondos
+/*?   ============= */
+
+:root {
+    --fondo-principal: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30' viewBox='0 0 60 30'%3E%3Cpath d='M0 15 Q 15 5, 30 15 T 60 15' fill='none' stroke='%23C2A682' stroke-width='1.2' stroke-opacity='0.12'/%3E%3C/svg%3E");
+    --fondo-secundario: url("");
+}
