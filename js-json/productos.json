@@ -1,31 +1,147 @@
 {
-    "Barba": [
-      {
-        "id": "MLA1119091532",
-        "nombre": "Producto 1"
-      },
-      {
-        "id": "MLA1234567890",
-        "nombre": "Producto 2"
-      }
-    ],
     "QBO": [
-      {
-        "id": "MLA2345678901",
-        "nombre": "Producto QBO 1"
-      }
+        {
+            "id": "card-gas1",
+            "nombre": "Qbo a gas",
+            "precio": 1000000,
+            "existencia": false,
+            "imagenes": [
+                "img/galerias/qbog1.jpg",
+                "img/galerias/qbog2.jpg",
+                "img/galerias/qbog3.jpg",
+                "img/galerias/qbog4.jpg"
+            ],
+            "medidas": {
+                "alto": "110cm",
+                "ancho": "85cm",
+                "profundidad": "55cm",
+                "herraje": "70 x 45cm"
+            }
+        },
+
+        {
+            "id": "card-gas2",
+            "nombre": "Qbito a gas",
+            "precio": 1000000,
+            "existencia": false,
+            "imagenes": [
+                "img/galerias/fundaqbito.jpg"
+            ],
+            "medidas": {
+                "alto": "110cm",
+                "ancho": "65cm",
+                "profundidad": "55cm",
+                "herraje": "50 x 45cm"
+            }
+        },
+
+        {
+            "id": "card-gas3",
+            "nombre": "QboT a gas",
+            "precio": 100,
+            "existencia": false,
+            "imagenes": [
+                "img/galerias/fundaqbot.jpg"
+            ],
+            "medidas": {
+                "alto": "120cm",
+                "ancho": "115cm",
+                "profundidad": "55cm",
+                "herraje": "95 x 45cm"
+            }
+        },
+
+        {
+            "id": "card-car1",
+            "nombre": "Qbo a carbón",
+            "precio": 1990000,
+            "existencia": true,
+            "imagenes": [
+                "img/galerias/qbo3.jpg",
+                "img/galerias/qbo2.jpg",
+                "img/galerias/qbo1.jpg",
+                "img/galerias/qbo4.jpg"
+            ],
+            "medidas": {
+                "alto": "110cm",
+                "ancho": "165cm",
+                "profundidad": "55cm",
+                "herraje": "70 x 45cm"
+            }
+        },
+
+        {
+            "id": "card-car2",
+            "nombre": "Qbito a carbón",
+            "precio": 1550000,
+            "existencia": true,
+            "imagenes": [
+                "img/galerias/qbito1.jpg",
+                "img/galerias/qbito2.jpg",
+                "img/galerias/qbito3.jpg",
+                "img/galerias/qbito4.jpg"
+            ],
+            "medidas": {
+                "alto": "110cm",
+                "ancho": "95cm",
+                "profundidad": "55cm",
+                "herraje": "50 x 45cm"
+            }
+        },
+        {
+            "id": "card-car3",
+            "nombre": "QboT a carbón",
+            "precio": 2990000,
+            "existencia": true,
+            "imagenes": [
+                "img/galerias/qbot1.jpg",
+                "img/galerias/qbot4.jpg",
+                "img/galerias/qbot5.jpg",
+                "img/galerias/qbot6.jpg"
+            ],
+            "medidas": {
+                "alto": "110cm",
+                "ancho": "180cm",
+                "profundidad": "55cm",
+                "herraje": "95 x 45cm"
+            }
+        },
+        {
+            "id": "qbo-c",
+            "nombre": "Kit Para Fogon",
+            "precio": 480000,
+            "existencia": true,
+            "imagenes": [
+                "img/accesorios-barba.png",
+                "img/accesorios-barba4.jpg",
+                "img/accesorios-barba3.jpg",
+                "img/accesorios-barba2.jpg"
+            ],
+            "medidas": {
+                "alto": "60cm",
+                "ancho": "35cm",
+                "profundidad": "35cm"
+            }
+        }
     ],
-    "Flama": [
-      {
-        "id": "MLA3456789012",
-        "nombre": "Producto Flama 1"
-      }
-    ],
-    "Gillotina": [
-      {
-        "id": "MLA4567890123",
-        "nombre": "Producto Gillotina 1"
-      }
+    "FLAMA": [
+        {
+            "id": "FLAMA-G1",
+            "nombre": "Flama a gas",
+            "precio": 0,
+            "existencia": false,
+            "imagenes": [
+                "img/galerias/flamag1.jpg",
+                "img/galerias/flamag2.jpg",
+                "img/galerias/flamag3.jpg",
+                "img/galerias/flamag4.jpg"
+            ],
+            "medidas": {
+                "alto": "110cm",
+                "ancho": "85cm",
+                "profundidad": "55cm",
+                "herraje": "70 x 45cm"
+            }
+        }
     ]
-  }
-  
+}

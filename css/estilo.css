@@ -2,8 +2,6 @@
 @import url("fuentes.css");
 @import url("temporada.css");
 @import url("productos.css");
-/* ! este deberia desaparecer */
-@import url("menu.css");
 
 * {
     margin: 0;
@@ -46,14 +44,17 @@ body::after {
 }
 
 /* TÍTULOS GENERALES */
-h1, h2, h3, .card__title, .card__category {
-    color: #304876;
+h1,
+h2,
+h3,
+.card__title,
+.card__category {
+    color: var(--color-principal);
     text-shadow: 0 0 0 rgba(0, 0, 0, 0.425);
 }
 
 /* TÍTULOS H2 */
 h2 {
-    color: var(--color-principal);
     font-family: var(--fuente-titulo);
     font-size: 42px;
     text-transform: uppercase;
@@ -66,7 +67,6 @@ h2 {
 
 /* TÍTULOS H3 */
 h3 {
-    color: var(--color-Primario);
     font-size: 20px;
     font-weight: 700;
     text-align: center;
@@ -81,6 +81,17 @@ ul {
 
 li {
     list-style-type: none;
+}
+
+.container p {
+    font-size: 1rem;
+    line-height: 1.6;
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
 }
 
 /* Header */
@@ -128,6 +139,7 @@ header {
     justify-content: center !important;
     align-items: center !important;
     gap: 20px;
+    color: var(--color-principal);
 }
 
 .cont_res div ul {
@@ -139,7 +151,7 @@ header {
 }
 
 nav ul li a {
-    color: #FFFFFF;
+    color: var(--color-principal);
     text-decoration: none;
     padding: 14px 20px;
     transition: color 0.3s ease;
@@ -2362,7 +2374,7 @@ footer {
 
 /*TODO CELULARES */
 @media (max-width: 580px) {
-.footer-arriba {
+    .footer-arriba {
         padding: 20px;
         /* Aún menos padding para móviles más pequeños */
     }
@@ -2405,6 +2417,4 @@ footer {
 }
 
 /*TODO CELULARES PEQUEÑOS */
-@media (max-width: 400px) {
-
-}
+@media (max-width: 400px) {}
