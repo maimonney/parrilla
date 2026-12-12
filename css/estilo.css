@@ -1,7 +1,9 @@
-/* Importacion de estilos */
+/* Importacion de estilos al CSS principal */
 @import url("fuentes.css");
 @import url("temporada.css");
 @import url("productos.css");
+/* ! este deberia desaparecer */
+@import url("menu.css");
 
 * {
     margin: 0;
