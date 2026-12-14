@@ -22,7 +22,7 @@ body {
         url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30' viewBox='0 0 60 30'%3E%3Cpath d='M0 15 Q 15 5, 30 15 T 60 15' fill='none' stroke='%23C2A682' stroke-width='1.2' stroke-opacity='0.12'/%3E%3C/svg%3E"),
 
         /* Degradado */
-        linear-gradient(to bottom, #FAF0E6 0%, #F5EBDC 100%);
+        linear-gradient(to bottom, #FAF0E6 0%, var(--color-cuaternario) 100%);
 
     background-size: 60px 30px, 100% 100%;
     background-attachment: fixed;
@@ -96,7 +96,7 @@ li {
 
 /* Header */
 header {
-    background-color: #ffe1a4 !important;
+    background-color: var(--color-cuaternario) !important;
     background-image:
         linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, transparent 50%, rgba(48, 72, 118, 0.08) 100%),
         linear-gradient(45deg, rgba(48, 72, 118, 0.05) 0%, transparent 60%, rgba(255, 255, 255, 0.3) 100%) !important;
@@ -381,7 +381,7 @@ nav ul li a:hover {
     /* Fondo azul profundo */
     background-image:
         var(--fondo-principal),
-        linear-gradient(to bottom, #FAF0E6 0%, #F5EBDC 100%);
+        linear-gradient(to bottom, #FAF0E6 0%, var(--color-cuaternario) 100%);
 
     background-size: 60px 30px, 100% 100%;
     background-attachment: fixed;
@@ -545,7 +545,7 @@ nav ul li a:hover {
     font-size: 1.5rem;
     text-shadow: 0 0 10px rgba(138, 67, 0, 0.6);
     font-weight: bold;
-    color: #F5EBDC !important;
+    color: var(--color-cuaternario) !important;
     cursor: pointer;
     text-align: center;
     text-decoration: none;
@@ -557,7 +557,7 @@ nav ul li a:hover {
 .separator {
     font-size: 50px;
     font-weight: bold;
-    color: #F5EBDC;
+    color: var(--color-cuaternario);
 }
 
 /* 🔥 Efecto hover: se tornan color arena cálido y hacen un sutil zoom */
@@ -715,7 +715,7 @@ nav ul li a:hover {
     padding: 10px 14px;
     border-radius: 10px;
 
-    background: rgb(255, 183, 3);
+    background: var(--color-terciario);
     color: var(--color-principal);
 
     font-size: 12px;
@@ -801,7 +801,7 @@ nav ul li a:hover {
 .dropdown-menu {
     /* Fondo con el azul nocturno veraniego #304876 y degradado suave */
     background: radial-gradient(circle at 50% 0%, rgba(48, 72, 118, 0.98) 0%, rgba(20, 35, 60, 0.99) 80%) !important;
-    border: 2px solid #ffe1a4 !important;
+    border: 2px solid var(--color-cuaternario) !important;
     border-radius: 18px !important;
     /* Sombra elegante en tonos azules y destellos dorados */
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7),
@@ -1328,7 +1328,7 @@ a.btn-verano-flotante.inactivo:hover,
 /* Efecto hover elegante al pasar por una columna informativa */
 .columna-informacion:hover {
     transform: translateY(-5px);
-    border-color: rgb(255, 183, 3);
+    border-color: var(--color-terciario);
     box-shadow: 0 15px 35px rgba(255, 183, 3, 0.15), 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
@@ -1351,7 +1351,7 @@ a.btn-verano-flotante.inactivo:hover,
 .tienda-informacion h2 {
     font-size: 2.2rem;
     font-family: 'VarsityTeam', sans-serif;
-    color: #F5EBDC !important;
+    color: var(--color-cuaternario) !important;
     /* Tono crema oficial de la web */
     text-shadow: 0 0 12px rgba(255, 183, 3, 0.4);
     margin-bottom: 15px;
@@ -1359,7 +1359,7 @@ a.btn-verano-flotante.inactivo:hover,
 }
 
 .tienda-informacion h3 {
-    color: #ffe1a4 !important;
+    color: var(--color-cuaternario) !important;
     font-size: 1.3rem;
     margin-bottom: 10px;
 }
@@ -1374,7 +1374,7 @@ a.btn-verano-flotante.inactivo:hover,
     font-size: 1rem;
     margin-bottom: 12px;
     text-align: center;
-    color: #F5EBDC !important;
+    color: var(--color-cuaternario) !important;
 }
 
 .infocaja {
@@ -1467,7 +1467,7 @@ a.btn-verano-flotante.inactivo:hover,
     border-radius: 20px;
     overflow: hidden;
     /* Marco brillante de verano con el azul nocturno y dorado */
-    border: 3px solid #ffe1a4;
+    border: 3px solid var(--color-cuaternario);
     box-shadow: 0 0 25px rgba(48, 72, 118, 0.6),
         inset 0 0 15px rgba(48, 72, 118, 0.8);
     background-color: #304876;
@@ -2188,7 +2188,7 @@ img.icono-menu2 {
 
 /* Estilos generales para el footer */
 footer {
-    background-color: #ffe1a4 !important;
+    background-color: var(--color-cuaternario) !important;
     /* Efecto satinado: degradados cruzados sutiles que imitan el brillo de la tela al reflejar la luz */
     background-image:
         linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, transparent 50%, rgba(48, 72, 118, 0.08) 100%),
