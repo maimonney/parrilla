@@ -273,7 +273,8 @@ nav ul li a:hover {
 
 /*! IMPORTANTE - se tomo el estilo fs para el POP-UP */
 
-.fs-close {
+.fs-close,
+.fs-close2 {
     position: absolute;
     top: 12px;
     right: 12px;
@@ -285,7 +286,12 @@ nav ul li a:hover {
     transition: color 0.3s ease;
 }
 
-.fs-close:hover {
+.fs-close2{
+    color: var(--color-secundario);
+}
+
+.fs-close:hover,
+.fs-close2:hover {
     color: var(--color-terciario) !important;
 }
 
@@ -296,7 +302,8 @@ nav ul li a:hover {
     text-shadow: 0 0 8px rgba(255, 183, 3, 0.4);
 }
 
-.fs-text {
+.fs-text,
+.fs-text strong {
     font-size: 1rem;
     line-height: 1.5;
     margin: 12px 0;
@@ -340,12 +347,14 @@ nav ul li a:hover {
 }
 
 .fs-ml {
-    background: var(--color-amarillo);
-    color: var(--color-azul);
+    background: var(--color-terciario);
+    color: var(--color-principal);
     box-shadow: 0 0 15px rgba(255, 183, 3, 0.4);
 }
 
-.fs-directions {
+.fs-directions,
+.fs-directions strong,
+.fs-directions p {
     margin-top: 18px;
     font-size: 0.95rem;
     color: var(--color-cuaternario) !important;
@@ -536,7 +545,7 @@ nav ul li a:hover {
     justify-content: space-between;
     align-items: center;
     width: 90%;
-    font-family: 'VarsityTeam', sans-serif;
+    font-family: var(--font-titulo);
     z-index: 10;
     /* 🔥 Asegura que los nombres queden por encima de las imágenes de fondo */
 }
@@ -580,11 +589,10 @@ nav ul li a:hover {
 
 /* SECCIÓN PRODUCTOS POPULARES */
 .contenedor-productos {
-    width: 90%;
+    width: 100%;
     max-width: 1300px;
     margin-top: 0;
-    margin-bottom: 50px;
-    padding: 0 15px;
+    margin-bottom: 100px;
     margin-left: auto;
     margin-right: auto;
 }
@@ -638,6 +646,8 @@ nav ul li a:hover {
     align-items: stretch;
     flex-wrap: wrap;
     gap: 22px;
+    width: 100%;
+    margin-bottom: 100px;
 }
 
 /* TARJETAS */
@@ -862,7 +872,7 @@ nav ul li a:hover {
     opacity: 1 !important;
     color: var(--color-cuaternario) !important;
     /* Tipografía en tono crema acordada */
-    font-family: 'VarsityTeam', sans-serif !important;
+    font-family: var(--font-titulo) !important;
     font-size: 1.1rem !important;
     text-align: center !important;
     text-transform: uppercase !important;
@@ -1069,7 +1079,7 @@ a.btn-verano-flotante,
     /* Texto oscuro para legibilidad sobre el amarillo */
     background-color: #FFB703 !important;
     /* Amarillo sol cálido */
-    font-family: 'VarsityTeam', sans-serif !important;
+    font-family: var(--font-titulo) !important;
     font-size: 0.95rem !important;
     font-weight: bold !important;
     border: 2px solid #FF8E00 !important;
@@ -1146,7 +1156,7 @@ a.btn-verano-flotante.inactivo:hover,
 .conteinerinfo {
     width: 1920px;
     height: auto;
-    margin-bottom: 150px;
+    margin-bottom: 80px;
     margin-top: 150px;
     opacity: 0;
     transform: translateY(20px);
@@ -1196,7 +1206,7 @@ a.btn-verano-flotante.inactivo:hover,
 .conteinerinfo h2 {
     font-size: 36px;
     text-align: center;
-    font-family: 'VarsityTeam', sans-serif;
+    font-family: var(--font-titulo);
 }
 
 .conteinerinfo li {
@@ -1244,7 +1254,7 @@ a.btn-verano-flotante.inactivo:hover,
 
 .centralcontent h2 {
     font-size: 2rem;
-    font-family: 'VarsityTeam', sans-serif;
+    font-family: var(--font-titulo);
     margin-bottom: 10px;
 }
 
@@ -1350,7 +1360,7 @@ a.btn-verano-flotante.inactivo:hover,
 
 .tienda-informacion h2 {
     font-size: 2.2rem;
-    font-family: 'VarsityTeam', sans-serif;
+    font-family: var(--font-titulo);
     color: var(--color-cuaternario) !important;
     /* Tono crema oficial de la web */
     text-shadow: 0 0 12px rgba(255, 183, 3, 0.4);
@@ -1442,7 +1452,7 @@ a.btn-verano-flotante.inactivo:hover,
 }
 
 .tienda h2 {
-    font-family: 'VarsityTeam', sans-serif;
+    font-family: var(--font-titulo);
     font-size: 3rem;
     color: white;
 }
@@ -1516,9 +1526,9 @@ a.btn-verano-flotante.inactivo:hover,
     height: 56px;
     bottom: 25px;
     left: 25px;
-    background-color: #ff9e00 !important;
+    background-color: var(--color-septimo) !important;
     /* Color base solar */
-    border: 3px solid #ffea00 !important;
+    border: 3px solid var(--color-terciario) !important;
     /* Borde brillante */
     border-radius: 50% !important;
     /* Forma perfectamente circular */
@@ -1541,7 +1551,7 @@ a.btn-verano-flotante.inactivo:hover,
     inset: -6px;
     /* Hace que los rayos sobresalgan del círculo */
     border-radius: 50%;
-    border: 3px dashed #ffea00;
+    border: 3px dashed var(--color-terciario);
     /* Simula los rayos del sol */
     z-index: -1;
     opacity: 0.7;
@@ -1571,8 +1581,8 @@ a.btn-verano-flotante.inactivo:hover,
 
 /* Efecto Hover: Supernova y rotación de rayos */
 #scroll_btn:hover {
-    background-color: #ffea00 !important;
-    box-shadow: 0 0 30px #ffea00, 0 0 15px rgba(255, 255, 255, 0.8) !important;
+    background-color: var(--color-terciario) !important;
+    box-shadow: 0 0 30px var(--color-terciario), 0 0 15px rgba(255, 255, 255, 0.8) !important;
     transform: scale(1.15) translateY(-5px) !important;
     border-radius: 50% !important;
 }
@@ -1894,7 +1904,7 @@ img.icono-menu2 {
     .navbar-nav li,
     .li_productos {
         text-align: left;
-        font-family: 'VarsityTeam';
+        font-family: var(--font-titulo);
         text-transform: uppercase;
         color: white;
         margin-bottom: 1px;
@@ -2042,9 +2052,9 @@ img.icono-menu2 {
    ========================================== */
 
 .floating-button {
-    background-color: #ff9e00 !important;
+    background-color: var(--color-septimo) !important;
     /* Color base solar */
-    border: 3px solid #ffea00 !important;
+    border: 3px solid var(--color-terciario) !important;
     /* Borde brillante */
     border-radius: 50% !important;
     /* Forma perfectamente circular */
@@ -2059,7 +2069,7 @@ img.icono-menu2 {
     inset: -6px;
     /* Hace que los rayos sobresalgan del círculo */
     border-radius: 50%;
-    border: 3px dashed #ffea00;
+    border: 3px dashed var(--color-terciario);
     /* Simula los rayos del sol */
     z-index: -1;
     opacity: 0.7;
@@ -2071,18 +2081,18 @@ img.icono-menu2 {
     display: block;
     width: 6px;
     height: 6px;
-    background-color: #ffea00;
+    background-color: var(--color-terciario);
     /* Color inicial de los detalles */
     border-radius: 50%;
-    box-shadow: 10px 0 0 #ffea00, -10px 0 0 #ffea00;
+    box-shadow: 10px 0 0 var(--color-terciario), -10px 0 0 var(--color-terciario);
     /* Puntos al costado adaptados al sol */
     transition: all 0.3s ease;
     z-index: 2;
 }
 
 .floating-button:hover {
-    background-color: #ffea00 !important;
-    box-shadow: 0 0 30px #ffea00, 0 0 15px rgba(255, 255, 255, 0.8) !important;
+    background-color: var(--color-terciario) !important;
+    box-shadow: 0 0 30px var(--color-terciario), 0 0 15px rgba(255, 255, 255, 0.8) !important;
     transform: scale(1.1) !important;
     /* Mantiene tu configuración sin salto */
     border-radius: 50% !important;
@@ -2120,9 +2130,9 @@ img.icono-menu2 {
    ========================================== */
 
 .floating-container .float-element {
-    background-color: #ff9e00 !important;
+    background-color: var(--color-septimo) !important;
     /* Dorado/Naranja solar */
-    border: 3px solid #ffea00 !important;
+    border: 3px solid var(--color-terciario) !important;
     /* Amarillo radiante */
     border-radius: 50% !important;
     /* Forma circular para el núcleo del sol */
@@ -2144,7 +2154,7 @@ img.icono-menu2 {
     inset: -8px;
     /* Controla qué tanto sobresalen los rayos */
     border-radius: 50%;
-    border: 3px dashed #ffea00;
+    border: 3px dashed var(--color-terciario);
     /* Genera los destellos/rayos */
     z-index: -1;
     opacity: 0.8;
@@ -2154,7 +2164,7 @@ img.icono-menu2 {
 /* Rotamos el segundo grupo de rayos para intercalarlos */
 .floating-container .float-element::after {
     transform: rotate(45deg);
-    border-color: #ff9e00;
+    border-color: var(--color-septimo);
 }
 
 .floating-container .float-element img {
@@ -2165,8 +2175,8 @@ img.icono-menu2 {
 
 /* Efecto al pasar el cursor (supernova) */
 .floating-container .float-element:hover {
-    background-color: #ffea00 !important;
-    box-shadow: 0 0 35px #ffea00, 0 0 15px rgba(255, 255, 255, 0.9) !important;
+    background-color: var(--color-terciario) !important;
+    box-shadow: 0 0 35px var(--color-terciario), 0 0 15px rgba(255, 255, 255, 0.9) !important;
     transform: scale(1.15) !important;
 }
 
@@ -2338,7 +2348,7 @@ footer {
     /* Menú Desplegable Principal */
     .navbar-collapse {
         background: radial-gradient(circle at 50% 0%, rgba(55, 85, 135, 0.98) 0%, rgba(30, 48, 80, 0.99) 85%) !important;
-        border: 2px solid #ffea00 !important;
+        border: 2px solid var(--color-terciario) !important;
         border-radius: 16px !important;
         padding: 20px 15px !important;
         margin-top: 12px !important;
@@ -2368,7 +2378,7 @@ footer {
     }
 
     .navbar-nav a {
-        color: #ffe1a4 !important;
+        color: var(--color-cuaternario) !important;
         font-weight: bold;
         font-size: 15px;
         text-transform: uppercase;
@@ -2429,11 +2439,11 @@ footer {
     .dropdown-menu#producto-menu .dropdown-item {
         display: inline-block !important;
         background: rgba(255, 158, 0, 0.2) !important;
-        border: 1px solid #ffea00 !important;
+        border: 1px solid var(--color-terciario) !important;
         border-radius: 6px !important;
         padding: 8px 14px !important;
         font-size: 13px !important;
-        color: #ffe1a4 !important;
+        color: var(--color-cuaternario) !important;
         text-align: center !important;
         width: auto !important;
         height: auto !important;
@@ -2447,7 +2457,7 @@ footer {
         transform: scale(0.95) rotate(-2deg) !important;
         background: rgba(255, 158, 0, 0.4) !important;
         color: #ffffff !important;
-        box-shadow: 0 0 20px #ffea00, 0 0 10px #ff9e00, inset 0 0 8px #ff9e00 !important;
+        box-shadow: 0 0 20px var(--color-terciario), 0 0 10px var(--color-septimo), inset 0 0 8px var(--color-septimo) !important;
     }
 
     .dropdown-menu#producto-menu .dropdown-item {

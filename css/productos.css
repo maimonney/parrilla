@@ -101,7 +101,7 @@ img.icono-menu {
 
 .centralcontent2 h2 {
     font-size: 2rem;
-    font-family: 'VarsityTeam', sans-serif;
+    font-family: var(--font-titulo), sans-serif;
     margin-bottom: 10px;
 }
 
@@ -450,7 +450,7 @@ img.icono-menu {
 
 .card__title {
     margin-top: 5px;
-    font-family: 'VarsityTeam';
+    font-family: var(--font-titulo);
     font-size: 24px;
     font-weight: bold;
     color: var(--color-cuaternario) !important;
@@ -459,7 +459,7 @@ img.icono-menu {
 }
 
 .card__category {
-    font-family: 'VarsityTeam';
+    font-family: var(--font-titulo);
     text-transform: uppercase;
     font-size: 16px;
     letter-spacing: 2px;
@@ -518,7 +518,7 @@ img.icono-menu {
     border: 2px solid var(--color-terciario) !important;
     color: var(--color-cuaternario) !important;
 
-    font-family: 'VarsityTeam', sans-serif !important;
+    font-family: var(--font-titulo), sans-serif !important;
     font-size: 20px !important;
     font-weight: bold !important;
     letter-spacing: 2px !important;
@@ -598,7 +598,7 @@ img.icono-menu {
     color: var(--color-septimo) !important;
     text-shadow: 0 0 10px rgba(255, 102, 0, 0.8) !important;
     margin: 0;
-    font-family: 'VarsityTeam', sans-serif;
+    font-family: var(--font-titulo), sans-serif;
     letter-spacing: 2px;
 }
 
@@ -640,7 +640,7 @@ img.icono-menu {
     /* Amarillo/dorado solar brillante */
     text-shadow: 0 0 10px rgba(255, 234, 0, 0.6) !important;
     margin: 0;
-    font-family: 'VarsityTeam', sans-serif;
+    font-family: var(--font-titulo), sans-serif;
     letter-spacing: 2px;
 }
 
@@ -650,7 +650,7 @@ img.icono-menu {
 
 /* Tabla */
 .cont_tabla {
-    font-family: 'VarsityTeam', sans-serif;
+    font-family: var(--font-titulo), sans-serif;
     text-align: center;
     width: 600px;
 }
@@ -665,7 +665,7 @@ img.icono-menu {
 
 .cont_tabla p,
 .cont_tabla strong {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: var(--fuente-peincipal);
     font-size: 1rem;
     line-height: 1.5;
     font-style: italic;
@@ -901,8 +901,7 @@ table tr:last-child td {
 
 h1,
 h2 {
-    font-family: 'VarsityTeam';
-    src: url('../font/VarsityTeam-Bold.otf') format('opentype');
+    font-family: var(--font-titulo);
     color: var(--color-SecundarioOscuro);
     text-transform: uppercase;
 }
