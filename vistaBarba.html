@@ -225,12 +225,12 @@
 
         <!-- Barba1 -->
         <section class="divisiones">
-            <!-- Contenedor de carrusel y tabla al lado derecho -->
+
             <div class="contenedor-principal" id="b1">
-                <!-- Carrusel a la izquierda -->
+
                 <div class="cont_carruInfo">
                     <div class="con_carru">
-                        <h1>Barba N˚1</h1>
+                        <h1 data-campo="nombre"></h1>
 
                         <div class="galeria-producto">
 
@@ -243,23 +243,8 @@
 
                             <div id="carouselExampleIndicators1" class="carousel slide carru_cont_producto">
 
-                                <!-- Imagenes de la galería -->
-                                <div class="carousel-inner carru_cont_img">
-                                    <div class="carousel-item active">
-                                        <img src="img/galerias/b5.jpg" class="d-block w-100" alt="Imagen 1">
-                                    </div>
-
-                                    <div class="carousel-item">
-                                        <img src="img/galerias/b1.jpg" class="d-block w-100" alt="Imagen 2">
-                                    </div>
-
-                                    <div class="carousel-item">
-                                        <img src="img/galerias/b3.jpg" class="d-block w-100" alt="Imagen 3">
-                                    </div>
-
-                                    <div class="carousel-item">
-                                        <img src="img/galerias/b4.jpg" class="d-block w-100" alt="Imagen 4">
-                                    </div>
+                                <!-- Imágenes del JSON -->
+                                <div class="carousel-inner carru_cont_img" data-campo="imagenes">
                                 </div>
 
                                 <!-- Indicadores de posición (puntos) de la galería -->
@@ -290,58 +275,40 @@
 
 
                     </div>
+                    <!-- PRECIO  -->
                     <div class="link_precio">
-                        <div class="info-modelo">
-                            <p data-item-id="MLA862170267">
-                                <span class="precio-modelo">$1.250.000</span>
-                            </p>
-                        </div>
-                        <a class="btn-tienda"
-                            href="https://wa.me/5491160249087?text=Hola,%20estoy%20interesado%20en%20Barba%20N1"
-                            target="_blank">Encargar por WhatsApp</a>
+                        <span class="precio-modelo" data-campo="precio"></span>
+
+                        <a class="btn-tienda" data-campo="boton"
+                            href="https://api.whatsapp.com/send?phone=5491160249087&text=Hola,%20vengo%20desde%20la%20tienda%20y%20quiero%20hacer%20una%20compra%20por%20WhatsApp."
+                            target="_blank">
+                        </a>
                     </div>
                 </div>
 
-                <!-- Tabla al lado derecho del carrusel -->
+                <!-- Tabla e información -->
                 <div class="cont_tabla">
                     <h2>Información técnica</h2>
                     <div class="table-responsive">
                         <table>
-                            <tr>
-                                <th></th>
-                                <th></th>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Alto</td>
-                                <td>125cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Ancho</td>
-                                <td>145cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Profundidad</td>
-                                <td>55cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Herraje</td>
-                                <td>55 x 45cm</td>
-                            </tr>
+                            <tbody data-campo="medidas">
+                            </tbody>
                         </table>
                     </div>
+                    <!-- DESCRIPCIÓN DESDE JSON -->
+                    <div data-campo="descripcion"></div>
                 </div>
             </div>
         </section>
 
         <!-- Barba n2 -->
         <section class="divisiones">
-            <!-- Contenedor de carrusel y tabla al lado derecho -->
+
             <div class="contenedor-principal cont_p_reverse" id="b2">
-                <!-- Carrusel a la izquierda -->
+
                 <div class="cont_carruInfo">
                     <div class="con_carru">
-                        <h1>Barba n˚2</h1>
-
+                        <h1 data-campo="nombre"></h1>
                         <div class="galeria-producto">
 
                             <!-- Flecha izquierda -->
@@ -353,23 +320,8 @@
 
                             <div id="carouselExampleIndicators2" class="carousel slide carru_cont_producto">
 
-                                <!-- Imágenes -->
-                                <div class="carousel-inner carru_cont_img">
-                                    <div class="carousel-item active">
-                                        <img src="img/galerias/bfunda.jpg" class="d-block w-100" alt="Imagen 1">
-                                    </div>
-
-                                    <div class="carousel-item">
-                                        <img src="img/galerias/b1.jpg" class="d-block w-100" alt="Imagen 2">
-                                    </div>
-
-                                    <div class="carousel-item">
-                                        <img src="img/galerias/b3.jpg" class="d-block w-100" alt="Imagen 3">
-                                    </div>
-
-                                    <div class="carousel-item">
-                                        <img src="img/galerias/b4.jpg" class="d-block w-100" alt="Imagen 4">
-                                    </div>
+                                <!-- Imágenes del JSON -->
+                                <div class="carousel-inner carru_cont_img" data-campo="imagenes">
                                 </div>
 
                                 <!-- Indicadores -->
@@ -398,58 +350,40 @@
 
                         </div>
                     </div>
+                    <!-- PRECIO  -->
                     <div class="link_precio">
-                        <div class="info-modelo">
-                            <p data-item-id="MLA862170158">
-                                <span class="precio-modelo">$1.650.000</span>
-                            </p>
-                        </div>
-                        <a class="btn-tienda"
-                            href="https://wa.me/5491160249087?text=Hola,%20estoy%20interesado%20en%20Barba%20N2"
-                            target="_blank">Encargar por WhatsApp</a>
+                        <span class="precio-modelo" data-campo="precio"></span>
+
+                        <a class="btn-tienda" data-campo="boton"
+                            href="https://api.whatsapp.com/send?phone=5491160249087&text=Hola,%20vengo%20desde%20la%20tienda%20y%20quiero%20hacer%20una%20compra%20por%20WhatsApp."
+                            target="_blank">
+                        </a>
                     </div>
                 </div>
 
-                <!-- Tabla al lado derecho del carrusel -->
+                <!-- Tabla e información -->
                 <div class="cont_tabla">
                     <h2>Información técnica</h2>
                     <div class="table-responsive">
                         <table>
-                            <tr>
-                                <th></th>
-                                <th></th>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Alto</td>
-                                <td>125cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Ancho</td>
-                                <td>165cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Profundidad</td>
-                                <td>55cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Herraje</td>
-                                <td>75 x 45cm</td>
-                            </tr>
+                            <tbody data-campo="medidas">
+                            </tbody>
                         </table>
                     </div>
+                    <!-- DESCRIPCIÓN DESDE JSON -->
+                    <div data-campo="descripcion"></div>
                 </div>
             </div>
         </section>
 
         <!-- Barba n3 -->
         <section class="divisiones">
-            <!-- Contenedor de carrusel y tabla al lado derecho -->
+
             <div class="contenedor-principal" id="b3">
-                <!-- Carrusel a la izquierda -->
+
                 <div class="cont_carruInfo">
                     <div class="con_carru">
-                        <h1>Barba n˚3</h1>
-
+                        <h1 data-campo="nombre"></h1>
                         <div class="galeria-producto">
 
                             <!-- Flecha izquierda -->
@@ -461,23 +395,8 @@
 
                             <div id="carouselExampleIndicators3" class="carousel slide carru_cont_producto">
 
-                                <!-- Imágenes -->
-                                <div class="carousel-inner carru_cont_img">
-                                    <div class="carousel-item active">
-                                        <img src="img/galerias/bfunda.jpg" class="d-block w-100" alt="Imagen 1">
-                                    </div>
-
-                                    <div class="carousel-item">
-                                        <img src="img/galerias/b1.jpg" class="d-block w-100" alt="Imagen 2">
-                                    </div>
-
-                                    <div class="carousel-item">
-                                        <img src="img/galerias/b3.jpg" class="d-block w-100" alt="Imagen 3">
-                                    </div>
-
-                                    <div class="carousel-item">
-                                        <img src="img/galerias/b4.jpg" class="d-block w-100" alt="Imagen 4">
-                                    </div>
+                                <!-- Imágenes del JSON -->
+                                <div class="carousel-inner carru_cont_img" data-campo="imagenes">
                                 </div>
 
                                 <!-- Indicadores -->
@@ -506,45 +425,28 @@
 
                         </div>
                     </div>
+                    <!-- PRECIO  -->
                     <div class="link_precio">
-                        <div class="info-modelo">
-                            <p data-item-id="MLA862171332">
-                                <span class="precio-modelo">$1.900.000</span>
-                            </p>
-                        </div>
-                        <a class="btn-tienda"
-                            href="https://wa.me/5491160249087?text=Hola,%20estoy%20interesado%20en%20Barba%20N3"
-                            target="_blank">Encargar por WhatsApp</a>
+                        <span class="precio-modelo" data-campo="precio"></span>
+
+                        <a class="btn-tienda" data-campo="boton"
+                            href="https://api.whatsapp.com/send?phone=5491160249087&text=Hola,%20vengo%20desde%20la%20tienda%20y%20quiero%20hacer%20una%20compra%20por%20WhatsApp."
+                            target="_blank">
+                        </a>
                     </div>
                 </div>
 
-                <!-- Tabla al lado derecho del carrusel -->
+                <!-- Tabla e información -->
                 <div class="cont_tabla">
                     <h2>Información técnica</h2>
                     <div class="table-responsive">
                         <table>
-                            <tr>
-                                <th></th>
-                                <th></th>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Alto</td>
-                                <td>125cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Ancho</td>
-                                <td>185cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Profundidad</td>
-                                <td>55cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Herraje</td>
-                                <td>95 x 45cm</td>
-                            </tr>
+                            <tbody data-campo="medidas">
+                            </tbody>
                         </table>
                     </div>
+                    <!-- DESCRIPCIÓN DESDE JSON -->
+                    <div data-campo="descripcion"></div>
                 </div>
             </div>
         </section>
@@ -555,100 +457,82 @@
             <p>Págalo hasta en 3 cuotas sin interés</p>
         </section>
 
-
-
-        <!-- Accesorios Especiales y a medida -->
         <section class="divisiones">
-            <!-- Contenedor de carrusel y tabla al lado derecho -->
             <div class="contenedor-principal" id="qbo-c">
-                <!-- Carrusel a la izquierda -->
+
                 <div class="cont_carruInfo">
                     <div class="con_carru">
-                        <h1>Kit Para Fogon</h1>
-                        <div id="carouselExampleIndicators5" class="carousel slide carru_cont_producto">
-                            <div class="carousel-indicators">
-                                <button type="button" data-bs-target="#carouselExampleIndicators5" data-bs-slide-to="0"
-                                    class="active" aria-current="true" aria-label="Slide 1"></button>
-                                <button type="button" data-bs-target="#carouselExampleIndicators5" data-bs-slide-to="1"
-                                    aria-label="Slide 2"></button>
-                                <button type="button" data-bs-target="#carouselExampleIndicators5" data-bs-slide-to="2"
-                                    aria-label="Slide 3"></button>
-                                <button type="button" data-bs-target="#carouselExampleIndicators5" data-bs-slide-to="3"
-                                    aria-label="Slide 4"></button>
-                            </div>
 
-                            <div class="carousel-inner carru_cont_img">
-                                <div class="carousel-item active">
-                                    <img src="img/accesorios-barba.png" class="d-block w-100" alt="Imagen 1">
-                                </div>
-                                <div class="carousel-item">
-                                    <img src="img/accesorios-barba4.jpg" class="d-block w-100" alt="Imagen 2">
-                                </div>
-                                <div class="carousel-item">
-                                    <img src="img/accesorios-barba3.jpg" class="d-block w-100" alt="Imagen 3">
-                                </div>
-                                <div class="carousel-item">
-                                    <img src="img/accesorios-barba2.jpg" class="d-block w-100" alt="Imagen 4">
-                                </div>
-                            </div>
+                        <h1 data-campo="nombre"></h1>
 
+                        <div class="galeria-producto">
+
+                            <!-- Flecha izquierda -->
                             <button class="carousel-control-prev" type="button"
                                 data-bs-target="#carouselExampleIndicators5" data-bs-slide="prev">
                                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                                <span class="visually-hidden">Previous</span>
+                                <span class="visually-hidden">Anterior</span>
                             </button>
+
+                            <div id="carouselExampleIndicators5" class="carousel slide carru_cont_producto">
+
+                                <!-- Imágenes del JSON -->
+                                <div class="carousel-inner carru_cont_img" data-campo="imagenes">
+                                </div>
+
+                                <!-- Indicadores -->
+                                <div class="carousel-indicators indicadores-externos">
+                                    <button type="button" data-bs-target="#carouselExampleIndicators4"
+                                        data-bs-slide-to="0" class="active" aria-current="true"></button>
+
+                                    <button type="button" data-bs-target="#carouselExampleIndicators4"
+                                        data-bs-slide-to="1"></button>
+
+                                    <button type="button" data-bs-target="#carouselExampleIndicators4"
+                                        data-bs-slide-to="2"></button>
+
+                                    <button type="button" data-bs-target="#carouselExampleIndicators4"
+                                        data-bs-slide-to="3"></button>
+                                </div>
+                            </div>
+
+                            <!-- Flecha derecha -->
                             <button class="carousel-control-next" type="button"
                                 data-bs-target="#carouselExampleIndicators5" data-bs-slide="next">
                                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                                <span class="visually-hidden">Next</span>
+                                <span class="visually-hidden">Siguiente</span>
                             </button>
+
                         </div>
                     </div>
+
+                    <!-- PRECIO -->
                     <div class="link_precio">
-                        <div class="info-modelo">
-                            <p data-item-id="MLA863897337">
-                                <span class="precio-modelo">$480.000</span>
-                            </p>
-                        </div>
-                        <a class="btn-tienda"
-                            href="https://wa.me/5491160249087?text=Hola,%20estoy%20interesado%20en%20el%20Kit%20para%20fogon"
-                            target="_blank">Encargar por WhatsApp</a>
+                        <span class="precio-modelo" data-campo="precio"></span>
+
+                        <a class="btn-tienda" data-campo="boton"
+                            href="https://api.whatsapp.com/send?phone=5491160249087&text=Hola,%20vengo%20desde%20la%20tienda%20y%20quiero%20hacer%20una%20compra%20por%20WhatsApp."
+                            target="_blank">
+                        </a>
                     </div>
                 </div>
 
-                <!-- Tabla al lado derecho del carrusel -->
+                <!-- Tabla -->
                 <div class="cont_tabla">
                     <h2>Información técnica</h2>
+
                     <div class="table-responsive">
                         <table>
-                            <tr>
-                                <th></th>
-                                <th></th>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Alto</td>
-                                <td>60cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Ancho</td>
-                                <td>35cm</td>
-                            </tr>
-                            <tr>
-                                <td class="titulo_td">Profundidad</td>
-                                <td>35cm</td>
-                            </tr>
+                            <tbody data-campo="medidas"></tbody>
                         </table>
                     </div>
-                    <ul class="lista_kit">
-                        <li>Faldon alto de planchuela</li>
-                        <li>Plancha lisa enlozada</li>
-                        <li>Brasero de hierro</li>
-                    </ul>
+
+                    <!-- DESCRIPCIÓN DESDE JSON -->
+                    <div data-campo="descripcion"></div>
                 </div>
 
             </div>
         </section>
-
 
         <div class="floating-container">
             <div class="floating-button" aria-label="Menú flotante">
@@ -674,9 +558,6 @@
                 </a>
             </div>
         </div>
-
-
-
 
         <button id="scroll_btn">
             <img src="img/arrow.png" alt="Menú flotante" class="icono-menu2" />

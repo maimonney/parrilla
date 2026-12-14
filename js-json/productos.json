@@ -18,7 +18,6 @@
                 "herraje": "70 x 45cm"
             }
         },
-
         {
             "id": "card-gas2",
             "nombre": "Qbito a gas",
@@ -34,7 +33,6 @@
                 "herraje": "50 x 45cm"
             }
         },
-
         {
             "id": "card-gas3",
             "nombre": "QboT a gas",
@@ -50,7 +48,6 @@
                 "herraje": "95 x 45cm"
             }
         },
-
         {
             "id": "card-car1",
             "nombre": "Qbo a carbón",
@@ -69,7 +66,6 @@
                 "herraje": "70 x 45cm"
             }
         },
-
         {
             "id": "card-car2",
             "nombre": "Qbito a carbón",
@@ -121,7 +117,12 @@
                 "alto": "60cm",
                 "ancho": "35cm",
                 "profundidad": "35cm"
-            }
+            },
+            "descripcion": [
+                "Faldon alto de planchuela",
+                "Plancha lisa enlozada",
+                "Brasero de hierro"
+            ]
         }
     ],
     "FLAMA": [
@@ -143,7 +144,11 @@
                 "herraje": "50 x 35cm",
                 "quemadores": "3 inox",
                 "encensdido": "piezoeléctrico en cada llave"
-            }
+            },
+            "descripcion": [
+                "Tapa superior cuero y patas pintadas",
+                "Sin puerta inferiores"
+            ]
         },
         {
             "id": "flamaN1",
@@ -183,6 +188,62 @@
                 "herraje": "70 x 35cm",
                 "quemadores": "5 inox",
                 "encensdido": "Encendido piezoeléctrico a pulsador"
+            }
+        }
+    ],
+    "BARBA": [
+        {
+            "id": "b1",
+            "nombre": "Barba n˚1",
+            "precio": 1250000,
+            "existencia": true,
+            "imagenes": [
+                "img/galerias/b5.jpg",
+                "img/galerias/b1.jpg",
+                "img/galerias/b3.jpg",
+                "img/galerias/b4.jpg"
+            ],
+            "medidas": {
+                "alto": "125cm",
+                "ancho": "145cm",
+                "profundidad": "5cm",
+                "herraje": "55 x 45cm"
+            }
+        },
+        {
+            "id": "b2",
+            "nombre": "Barba n˚2",
+            "precio": 1560000,
+            "existencia": true,
+            "imagenes": [
+                "img/galerias/bfunda.jpg",
+                "img/galerias/b1.jpg",
+                "img/galerias/b3.jpg",
+                "img/galerias/b4.jpg"
+            ],
+            "medidas": {
+                "alto": "125cm",
+                "ancho": "165cm",
+                "profundidad": "55cm",
+                "herraje": "75 x 45cm"
+            }
+        },
+        {
+            "id": "b3",
+            "nombre": "Barba n˚3",
+            "precio": 1900000,
+            "existencia": true,
+            "imagenes": [
+                "img/galerias/bfunda.jpg",
+                "img/galerias/b1.jpg",
+                "img/galerias/b3.jpg",
+                "img/galerias/b4.jpg"
+            ],
+            "medidas": {
+                "alto": "125cm",
+                "ancho": "85cm",
+                "profundidad": "55cm",
+                "herraje": "95 x 45cm"
             }
         }
     ]

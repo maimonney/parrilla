@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", function () {
   // CÓDIGO PARA PRODUCTOS - MENÚ
   var productoLink = document.getElementById("producto-link");
@@ -22,7 +21,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // APARICIÓN DE TEXTO
   const containers = document.querySelectorAll(
-    ".conteinertienda, .infotienda, .centralcontainer, .centralcontainer2, .logo-icon, .tienda-informacion, .conteinerinfo"
+    ".conteinertienda, .infotienda, .centralcontainer, .centralcontainer2, .logo-icon, .tienda-informacion, .conteinerinfo",
   );
 
   function revealOnScroll() {
@@ -158,7 +157,7 @@ document.addEventListener("DOMContentLoaded", function () {
     .then((datos) => {
       // OBTENER PRODUCTOS DE TODAS LAS CATEGORÍAS
       const productos = Object.values(datos).flatMap((categoria) =>
-        Array.isArray(categoria) ? categoria : []
+        Array.isArray(categoria) ? categoria : [],
       );
 
       productos.forEach((producto) => {
@@ -186,7 +185,7 @@ document.addEventListener("DOMContentLoaded", function () {
                   <img src="${imagen}" class="d-block w-100"
                        alt="${producto.nombre} - Imagen ${index + 1}">
                 </div>
-              `
+              `,
             )
             .join("");
         }
@@ -202,9 +201,27 @@ document.addEventListener("DOMContentLoaded", function () {
                   <td class="titulo_td">${nombre}</td>
                   <td>${valor}</td>
                 </tr>
-              `
+              `,
             )
             .join("");
+        }
+
+        // DESCRIPCIÓN
+        const descripcion = bloque.querySelector('[data-campo="descripcion"]');
+
+        if (descripcion) {
+          if (
+            Array.isArray(producto.descripcion) &&
+            producto.descripcion.length > 0
+          ) {
+            descripcion.innerHTML = `
+      <ul class="lista_kit">
+        ${producto.descripcion.map((texto) => `<li>${texto}</li>`).join("")}
+      </ul>
+    `;
+          } else {
+            descripcion.innerHTML = "";
+          }
         }
 
         // PRECIO SEGÚN EXISTENCIA

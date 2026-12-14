@@ -213,22 +213,22 @@
 
         <!-- Flama 1 -->
         <section class="divisiones">
-            <!-- Contenedor de carrusel y tabla al lado derecho -->
+            
             <div class="contenedor-principal" id="flamaN0">
-                <!-- Carrusel a la izquierda -->
+                
                 <div class="cont_carruInfo">
                     <div class="con_carru">
                         <h1 data-campo="nombre"></h1>
-                         <div class="galeria-producto">
+                        <div class="galeria-producto">
 
                             <!-- Flecha izquierda -->
                             <button class="carousel-control-prev" type="button"
-                                data-bs-target="#carouselExampleIndicators2 #carouselQboGas1" data-bs-slide="prev">
+                                data-bs-target="#carouselExampleIndicators1" data-bs-slide="prev">
                                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                                 <span class="visually-hidden">Anterior</span>
                             </button>
 
-                            <div id="carouselExampleIndicators2" class="carousel slide carru_cont_producto">
+                            <div id="carouselExampleIndicators1" class="carousel slide carru_cont_producto">
 
                                 <!-- Imágenes del JSON -->
                                 <div class="carousel-inner carru_cont_img" data-campo="imagenes">
@@ -236,16 +236,20 @@
 
                                 <!-- Indicadores -->
                                 <div class="carousel-indicators indicadores-externos">
-                                    <button type="button" data-bs-target="#carouselExampleIndicators2"
+                                    <button type="button" data-bs-target="#carouselExampleIndicators1"
                                         data-bs-slide-to="0" class="active" aria-current="true"></button>
 
-                                    <button type="button" data-bs-target="#carouselExampleIndicators2"
+                                    <button type="button" data-bs-target="#carouselExampleIndicators1"
                                         data-bs-slide-to="1"></button>
 
-                                    <button type="button" data-bs-target="#carouselExampleIndicators2"
+                                    <button type="button" data-bs-target="#carouselExampleIndicators1"
                                         data-bs-slide-to="2"></button>
 
-                                    <button type="button" data-bs-target="#carouselExampleIndicators2"
+
+
+
+
+                                    <button type="button" data-bs-target="#carouselExampleIndicators1"
                                         data-bs-slide-to="3"></button>
                                 </div>
 
@@ -253,14 +257,15 @@
 
                             <!-- Flecha derecha -->
                             <button class="carousel-control-next" type="button"
-                                data-bs-target="#carouselExampleIndicators2" data-bs-slide="next">
+                                data-bs-target="#carouselExampleIndicators1" data-bs-slide="next">
                                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
                                 <span class="visually-hidden">Siguiente</span>
                             </button>
 
                         </div>
                     </div>
-                   <!-- PRECIO  -->
+
+                    <!-- PRECIO  -->
                     <div class="link_precio">
                         <span class="precio-modelo" data-campo="precio"></span>
 
@@ -272,38 +277,34 @@
 
                 </div>
 
-                <!-- Tabla al lado derecho del carrusel -->
+                <!-- Tabla e información -->
                 <div class="cont_tabla">
                     <h2>Información técnica</h2>
-                      <div class="table-responsive">
+                    <div class="table-responsive">
                         <table>
                             <tbody data-campo="medidas">
                             </tbody>
                         </table>
                     </div>
-                    <p>
-                        Tapa superior cuerpo y patas pintadas
-                    </p>
-                    <strong>
-                        SIN PUERTAS INFERIORES
-                    </strong>
+                    <!-- DESCRIPCIÓN DESDE JSON -->
+                    <div data-campo="descripcion"></div>
                 </div>
             </div>
         </section>
 
         <!-- Flama 2 -->
         <section class="divisiones">
-            <!-- Contenedor de carrusel y tabla al lado derecho -->
+            
             <div class="contenedor-principal cont_p_reverse" id="flamaN1">
-                <!-- Carrusel a la izquierda -->
+                
                 <div class="cont_carruInfo">
-                   <div class="con_carru">
+                    <div class="con_carru">
                         <h1 data-campo="nombre"></h1>
                         <div class="galeria-producto">
 
                             <!-- Flecha izquierda -->
                             <button class="carousel-control-prev" type="button"
-                                data-bs-target="#carouselExampleIndicators2 #carouselQboGas1" data-bs-slide="prev">
+                                data-bs-target="#carouselExampleIndicators2" data-bs-slide="prev">
                                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                                 <span class="visually-hidden">Anterior</span>
                             </button>
@@ -352,61 +353,55 @@
                     </div>
                 </div>
 
-                <!-- Tabla al lado derecho del carrusel -->
+                <!-- Tabla e información -->
                 <div class="cont_tabla">
                     <h2>Información técnica</h2>
-
                     <div class="table-responsive">
                         <table>
                             <tbody data-campo="medidas">
                             </tbody>
                         </table>
                     </div>
-                    <p>
-                        Tapa superior y puertas inferiores en acero inoxidable
-                    </p>
-                    <p>
-                        Gabinete y estructura en chapa pintada
-                    </p>
+                    <!-- DESCRIPCIÓN DESDE JSON -->
+                    <div data-campo="descripcion"></div>
                 </div>
             </div>
         </section>
 
         <!-- Flama 3-->
         <section class="divisiones">
-            <!-- Contenedor de carrusel y tabla al lado derecho -->
             <div class="contenedor-principal" id="flamaN2">
-                <!-- Carrusel a la izquierda -->
                 <div class="cont_carruInfo">
-                   <div class="con_carru">
+                    <div class="con_carru">
                         <h1 data-campo="nombre"></h1>
                         <div class="galeria-producto">
 
                             <!-- Flecha izquierda -->
                             <button class="carousel-control-prev" type="button"
-                                data-bs-target="#carouselExampleIndicators2 #carouselQboGas1" data-bs-slide="prev">
+                                data-bs-target="#carouselExampleIndicators3" data-bs-slide="prev">
                                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                                 <span class="visually-hidden">Anterior</span>
                             </button>
 
-                            <div id="carouselExampleIndicators2" class="carousel slide carru_cont_producto">
+                            <div id="carouselExampleIndicators3" class="carousel slide carru_cont_producto">
 
-                                <!-- Imágenes del JSON -->
+                               <!-- Imágenes del JSON -->
                                 <div class="carousel-inner carru_cont_img" data-campo="imagenes">
                                 </div>
 
                                 <!-- Indicadores -->
                                 <div class="carousel-indicators indicadores-externos">
-                                    <button type="button" data-bs-target="#carouselExampleIndicators2"
+                                    <button type="button" data-bs-target="#carouselExampleIndicators3"
                                         data-bs-slide-to="0" class="active" aria-current="true"></button>
 
-                                    <button type="button" data-bs-target="#carouselExampleIndicators2"
+                                    <button type="button" data-bs-target="#carouselExampleIndicators3"
                                         data-bs-slide-to="1"></button>
 
-                                    <button type="button" data-bs-target="#carouselExampleIndicators2"
+                                    <button type="button" data-bs-target="#carouselExampleIndicators3"
                                         data-bs-slide-to="2"></button>
 
-                                    <button type="button" data-bs-target="#carouselExampleIndicators2"
+
+                                    <button type="button" data-bs-target="#carouselExampleIndicators3"
                                         data-bs-slide-to="3"></button>
                                 </div>
 
@@ -414,14 +409,15 @@
 
                             <!-- Flecha derecha -->
                             <button class="carousel-control-next" type="button"
-                                data-bs-target="#carouselExampleIndicators2" data-bs-slide="next">
+                                data-bs-target="#carouselExampleIndicators3" data-bs-slide="next">
                                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
                                 <span class="visually-hidden">Siguiente</span>
                             </button>
 
                         </div>
                     </div>
-                     <!-- PRECIO  -->
+
+                    <!-- PRECIO  -->
                     <div class="link_precio">
                         <span class="precio-modelo" data-campo="precio"></span>
 
@@ -433,7 +429,7 @@
 
                 </div>
 
-                <!-- Tabla al lado derecho del carrusel -->
+                <!-- Tabla e informaciónmación -->
                 <div class="cont_tabla">
                     <h2>Información técnica</h2>
                     <div class="table-responsive">
@@ -442,12 +438,8 @@
                             </tbody>
                         </table>
                     </div>
-                    <p>
-                        Tapa superior y puertas inferiores en acero inoxidable
-                    </p>
-                    <p>
-                        Gabinete y estructura en chapa pintada
-                    </p>
+                    <!-- DESCRIPCIÓN DESDE JSON -->
+                    <div data-campo="descripcion"></div>
                 </div>
             </div>
         </section>
@@ -477,8 +469,6 @@
                 </a>
             </div>
         </div>
-
-
 
 
         <button id="scroll_btn">
