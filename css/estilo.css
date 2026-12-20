@@ -545,7 +545,7 @@ nav ul li a:hover {
     justify-content: space-between;
     align-items: center;
     width: 90%;
-    font-family: var(--font-titulo);
+    font-family: var(--fuente-titulo);
     z-index: 10;
     /* 🔥 Asegura que los nombres queden por encima de las imágenes de fondo */
 }
@@ -872,7 +872,7 @@ nav ul li a:hover {
     opacity: 1 !important;
     color: var(--color-cuaternario) !important;
     /* Tipografía en tono crema acordada */
-    font-family: var(--font-titulo) !important;
+    font-family: var(--fuente-titulo) !important;
     font-size: 1.1rem !important;
     text-align: center !important;
     text-transform: uppercase !important;
@@ -1079,7 +1079,7 @@ a.btn-verano-flotante,
     /* Texto oscuro para legibilidad sobre el amarillo */
     background-color: #FFB703 !important;
     /* Amarillo sol cálido */
-    font-family: var(--font-titulo) !important;
+    font-family: var(--fuente-titulo) !important;
     font-size: 0.95rem !important;
     font-weight: bold !important;
     border: 2px solid #FF8E00 !important;
@@ -1206,7 +1206,7 @@ a.btn-verano-flotante.inactivo:hover,
 .conteinerinfo h2 {
     font-size: 36px;
     text-align: center;
-    font-family: var(--font-titulo);
+    font-family: var(--fuente-titulo);
 }
 
 .conteinerinfo li {
@@ -1254,7 +1254,7 @@ a.btn-verano-flotante.inactivo:hover,
 
 .centralcontent h2 {
     font-size: 2rem;
-    font-family: var(--font-titulo);
+    font-family: var(--fuente-titulo);
     margin-bottom: 10px;
 }
 
@@ -1360,7 +1360,7 @@ a.btn-verano-flotante.inactivo:hover,
 
 .tienda-informacion h2 {
     font-size: 2.2rem;
-    font-family: var(--font-titulo);
+    font-family: var(--fuente-titulo);
     color: var(--color-cuaternario) !important;
     /* Tono crema oficial de la web */
     text-shadow: 0 0 12px rgba(255, 183, 3, 0.4);
@@ -1452,7 +1452,7 @@ a.btn-verano-flotante.inactivo:hover,
 }
 
 .tienda h2 {
-    font-family: var(--font-titulo);
+    font-family: var(--fuente-titulo);
     font-size: 3rem;
     color: white;
 }
@@ -1904,7 +1904,7 @@ img.icono-menu2 {
     .navbar-nav li,
     .li_productos {
         text-align: left;
-        font-family: var(--font-titulo);
+        font-family: var(--fuente-titulo);
         text-transform: uppercase;
         color: white;
         margin-bottom: 1px;
