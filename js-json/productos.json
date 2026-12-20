@@ -36,7 +36,7 @@
         {
             "id": "card-gas3",
             "nombre": "QboT a gas",
-            "precio": 100,
+            "precio": 1000000,
             "existencia": false,
             "imagenes": [
                 "img/galerias/fundaqbot.jpg"
@@ -143,7 +143,7 @@
                 "profundidad": "50cm",
                 "herraje": "50 x 35cm",
                 "quemadores": "3 inox",
-                "encensdido": "piezoeléctrico en cada llave"
+                "encendido": "piezoeléctrico en cada llave"
             },
             "descripcion": [
                 "Tapa superior cuero y patas pintadas",
@@ -167,7 +167,7 @@
                 "profundidad": "50cm",
                 "herraje": "50 x 35cm",
                 "quemadores": "3 inox",
-                "encensdido": "piezoeléctrico en cada llave"
+                "encendido": "piezoeléctrico en cada llave"
             }
         },
         {
@@ -187,7 +187,7 @@
                 "profundidad": "50cm",
                 "herraje": "70 x 35cm",
                 "quemadores": "5 inox",
-                "encensdido": "Encendido piezoeléctrico a pulsador"
+                "encendido": "Encendido piezoeléctrico a pulsador"
             }
         }
     ],
@@ -206,7 +206,7 @@
             "medidas": {
                 "alto": "125cm",
                 "ancho": "145cm",
-                "profundidad": "5cm",
+                "profundidad": "55cm",
                 "herraje": "55 x 45cm"
             }
         },

@@ -102,7 +102,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // MENÚ FLOTANTE
   const button = document.querySelector(".floating-button");
-  const content = document.querySelector(".floating-content");
+  const content = document.querySelector(".element-container");
   let closeTimer;
 
   if (button && content) {
@@ -279,4 +279,5 @@ document.addEventListener("DOMContentLoaded", function () {
       img.classList.add("hover-out");
     });
   });
+  
 });
