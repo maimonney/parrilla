@@ -282,7 +282,7 @@ nav ul li a:hover {
     border: none;
     font-size: 1.4rem;
     cursor: pointer;
-    color: var(--color-cuaternario) !important;
+    color: black !important;
     transition: color 0.3s ease;
 }
 
