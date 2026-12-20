@@ -341,7 +341,7 @@ nav ul li a:hover {
 }
 
 .fs-whatsapp {
-    background: var(--color-sextario);
+    background: var(--color-verde);
     color: #ffffff;
     box-shadow: 0 0 15px rgba(37, 211, 102, 0.4);
 }

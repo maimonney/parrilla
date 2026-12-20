@@ -950,7 +950,7 @@ h1 {
     padding: 15px 20px;
     font-size: 1em;
     color: #FFF;
-    background-color: var(--color-sextario);
+    background-color: var(--color-verde);
     text-decoration: none;
     border-radius: 8px;
     box-shadow: 0 0 12px rgba(37, 211, 102, 0.4);
@@ -965,7 +965,7 @@ h1 {
 }
 
 .btn-tienda2:hover {
-    background-color: var(--color-sextario);
+    background-color: var(--color-verde);
     box-shadow: 0 0 20px rgba(37, 211, 102, 0.8), 0 0 10px #ff6600;
     /* Toque naranja de verano en el hover */
     transform: scale(1.03);
