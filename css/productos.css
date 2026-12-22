@@ -419,10 +419,10 @@ img.icono-menu {
     z-index: 5;
     width: 100%;
     padding: 16px 24px;
-    background-color: rgba(25, 42, 72, 0.98) !important;
+    background-color: rgba(25, 72, 58, 0.98) !important;
     border-top: 1px solid var(--color-terciario) !important;
     border-radius: 0 0 12px 12px;
-    color: var(--color-cuaternario) !important;
+    color: var(--color-quinto) !important;
 }
 
 .card__title {
@@ -430,8 +430,8 @@ img.icono-menu {
     font-family: var(--fuente-titulo);
     font-size: 24px;
     font-weight: bold;
-    color: var(--color-cuaternario) !important;
-    text-shadow: 0 0 6px rgba(48, 72, 118, 0.8) !important;
+    color: var(--color-principal) !important;
+    text-shadow: 0 0 6px rgba(35, 100, 57, 0.8) !important;
 }
 
 .card__category {
@@ -440,7 +440,7 @@ img.icono-menu {
     font-size: 16px;
     letter-spacing: 2px;
     font-weight: 500;
-    color: var(--color-terciario) !important;
+    color: var(--color-quinto) !important;
 }
 
 /* HOVER */
@@ -550,7 +550,7 @@ img.icono-menu {
     font-size: 40px;
     text-align: center;
     color: var(--color-septimo) !important;
-    text-shadow: 0 0 10px rgba(255, 102, 0, 0.8) !important;
+    text-shadow: 0 0 10px rgba(124, 23, 16, 0.8) !important;
     margin: 0;
     font-family: var(--fuente-titulo), sans-serif;
     letter-spacing: 2px;
@@ -614,12 +614,12 @@ img.icono-menu {
     margin-bottom: 25px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    text-shadow: 0 3px 8px rgba(48, 72, 118, 0.6);
+    text-shadow: 0 3px 8px rgba(109, 26, 26, 0.6);
 }
 
 .cont_tabla p,
 .cont_tabla strong {
-    font-family: var(--fuente-peincipal);
+    font-family: var(--fuente-principal);
     font-size: 1rem;
     line-height: 1.5;
     font-style: italic;
@@ -639,11 +639,11 @@ table {
     padding: 0;
     width: 100%;
     border-collapse: collapse;
-    background-color: rgba(48, 72, 118, 0.95);
+    background-color: rgba(48, 118, 52, 0.95);
     /* Fondo azul nocturno veraniego */
     border: 2px solid var(--color-terciario);
     /* Marco dorado de sol */
-    box-shadow: 0 0 20px rgba(48, 72, 118, 0.7);
+    box-shadow: 0 0 20px rgba(56, 118, 48, 0.7);
     border-radius: 12px;
     overflow: hidden;
 }
@@ -657,35 +657,35 @@ td {
     font-size: 1.2em;
     color: var(--color-cuaternario);
     /* Texto claro en tono crema */
-    border-bottom: 1px solid rgba(255, 234, 0, 0.2);
-    background-color: rgba(35, 55, 90, 0.8);
+    border-bottom: 1px solid rgba(255, 0, 0, 0.2);
+    background-color: var(--color-cuaternario);
     /* Azul interno más profundo */
 }
 
 /* Cabecera de la tabla */
 th {
-    background-color: rgba(25, 42, 72, 0.98);
+    background-color: var(--color-cuaternario);
     font-weight: bold;
     text-transform: uppercase;
     letter-spacing: 1.5px;
     color: var(--color-terciario);
     /* Títulos de cabecera en dorado */
-    border-bottom: 2px solid var(--color-terciario);
+    border-bottom: 2px solid var(--color-quinto);
 }
 
 /* Columna izquierda (Alto, Ancho, etc.) */
 td.titulo_td {
     font-weight: bold;
-    background-color: rgba(20, 35, 60, 0.95);
+    background-color: var(--color-cuaternario);
     color: var(--color-cuaternario);
-    border-right: 1px solid rgba(255, 234, 0, 0.2);
+    border-right: 1px solid var(--color-quinto);
 }
 
 /* Efecto hover al pasar el cursor por la fila */
 tr:hover td {
-    background-color: rgba(255, 158, 0, 0.25) !important;
+    background-color: rgba(255, 30, 0, 0.25) !important;
     /* Toque cálido solar al pasar el mouse */
-    color: #ffffff !important;
+    color: var(--color-quinto) !important;
 }
 
 table tr:last-child td {
@@ -758,7 +758,7 @@ table tr:last-child td {
     width: 35px;
     height: 35px;
 
-    filter: brightness(0) saturate(100%) invert(70%) sepia(99%) saturate(1000%) hue-rotate(359deg) brightness(103%) drop-shadow(0 0 5px rgba(255, 183, 3, 0.8)) drop-shadow(0 0 10px rgba(255, 183, 3, 0.4));
+    filter: brightness(0) saturate(100%) invert(70%) sepia(99%) saturate(1000%) hue-rotate(359deg) brightness(103%) drop-shadow(0 0 5px rgba(138, 10, 31, 0.8)) drop-shadow(0 0 10px rgba(255, 183, 3, 0.4));
 }
 
 /* Carrusel */
@@ -1003,14 +1003,6 @@ h1 {
    ☀️ SECCIÓN MODO VERANO / NOCTURNO (Con nuevo tono solar)
    ========================================================================== */
 
-/* 1. Fondo de productos y contenedor principal */
-body {
-    background-color: #304876 !important;
-    /* Fondo azul nocturno veraniego */
-    color: var(--color-cuaternario) !important;
-    /* Tipografía clara en tono crema */
-}
-
 .contenedor-principal {
     border-radius: 24px !important;
     backdrop-filter: blur(5px) !important;
@@ -1030,7 +1022,7 @@ body {
 
 /* 3. Estilo verano para las Tablas */
 table {
-    background-color: rgba(48, 72, 118, 0.95) !important;
+    background-color: rgba(118, 48, 48, 0.95) !important;
     border: 2px solid var(--color-terciario) !important;
     border-radius: 12px !important;
     overflow: hidden !important;
@@ -1038,20 +1030,20 @@ table {
 }
 
 th {
-    background-color: rgba(25, 42, 72, 0.98) !important;
+    background-color: rgba(36, 72, 25, 0.98) !important;
     color: var(--color-terciario) !important;
     /* Títulos de cabecera con el nuevo tono */
     border-bottom: 2px solid var(--color-terciario) !important;
 }
 
 td.titulo_td {
-    background-color: rgba(20, 35, 60, 0.95) !important;
-    color: var(--color-cuaternario) !important;
+    background-color: rgba(60, 20, 20, 0.95) !important;
+    color: var(--color-quinto) !important;
 }
 
 td {
-    color: var(--color-cuaternario) !important;
-    background-color: rgba(35, 55, 90, 0.8) !important;
+    color: var(--color-septimo) !important;
+    background-color: rgba(71, 10, 10, 0.8) !important;
     border-bottom: 1px solid rgba(255, 183, 3, 0.2) !important;
 }
 
@@ -1064,10 +1056,10 @@ tr:hover td {
 /* 4. Botones de Tienda */
 .btn-tienda {
     background-color: var(--color-terciario);
-    color: var(--color-principal);
+    color: var(--color-quinto);
     font-weight: bold !important;
     border-radius: 8px !important;
-    box-shadow: 0 0 12px rgba(255, 102, 0, 0.6) !important;
+    box-shadow: 0 0 12px rgba(122, 13, 9, 0.6) !important;
     transition: all 0.3s ease !important;
     padding: 6px 12px;
     text-decoration: none;
@@ -1080,7 +1072,7 @@ tr:hover td {
 .btn-tienda:hover {
     background-color: var(--color-cuaternario) !important;
     /* Pasa a blanco brillante al hacer hover */
-    color: #304876 !important;
+    color: #581313 !important;
     box-shadow: 0 0 25px var(--color-terciario), 0 0 10px rgba(255, 255, 255, 0.8) !important;
     transform: scale(1.05) !important;
 }

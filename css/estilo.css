@@ -98,9 +98,20 @@ li {
 header {
     background-color: var(--color-cuaternario) !important;
     background-image:
+<<<<<<< HEAD
         linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, transparent 50%, rgba(48, 72, 118, 0.08) 100%),
         linear-gradient(45deg, rgba(48, 72, 118, 0.05) 0%, transparent 60%, rgba(255, 255, 255, 0.3) 100%) !important;
     border-bottom: 3px solid #304876;
+=======
+        linear-gradient(135deg,
+            rgba(29, 94, 64, 0.45) 0%,
+            transparent 50%,
+            rgba(20, 69, 47, 0.25) 100%),
+        linear-gradient(45deg,
+            rgba(20, 69, 47, 0.15) 0%,
+            transparent 60%,
+            rgba(29, 94, 64, 0.35) 100%) !important;
+>>>>>>> 8d46230 (se modificaron cositas)
     /* Línea inferior */
     box-shadow: 0 4px 20px rgba(255, 142, 0, 0.25);
     /* Sombra cálida suave */
@@ -170,7 +181,6 @@ nav ul li a:hover {
     position: fixed;
     inset: 0;
     background: linear-gradient(color-mix(in srgb, var(--color-secundario) 75%, transparent));
-    backdrop-filter: blur(5px);
     display: none;
     /* flex para mostrarlo */
     align-items: center;
@@ -184,7 +194,7 @@ nav ul li a:hover {
     width: 100%;
     max-width: 420px;
 
-    background: radial-gradient(circle at 50% 0%, rgba(55, 85, 135, 0.98) 0%, rgba(30, 48, 80, 0.99) 85%) !important;
+    background-color: #d4cdcd;
     backdrop-filter: blur(12px) !important;
     -webkit-backdrop-filter: blur(12px) !important;
 
@@ -363,7 +373,7 @@ nav ul li a:hover {
 .fs-hours {
     display: block;
     font-size: 0.85rem;
-    color: #d1d9e6 !important;
+    color: var(--color-cuaternario);
     margin-top: 4px;
 }
 
@@ -387,23 +397,16 @@ nav ul li a:hover {
     width: 100%;
     max-width: 420px;
 
-    /* Fondo azul profundo */
-    background-image:
-        var(--fondo-principal),
-        linear-gradient(to bottom, #FAF0E6 0%, var(--color-cuaternario) 100%);
+    background-color: #d4cdcd;
 
-    background-size: 60px 30px, 100% 100%;
-    background-attachment: fixed;
 
-    border: 1px solid rgba(255, 193, 7, 0.65) !important;
+    border: none;
+    border-radius: 22px;
 
     padding: 35px 25px;
-    border-radius: 22px;
     text-align: center;
-
     color: var(--color-cuaternario) !important;
 
-    /* Sombras y brillo */
     box-shadow:
         0 25px 60px rgba(0, 0, 0, 0.55),
         0 0 25px rgba(255, 193, 7, 0.12),
@@ -414,10 +417,37 @@ nav ul li a:hover {
     overflow: hidden !important;
 }
 
+/* BORDE BASTÓN DE CARAMELO */
+.pop_up_box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 5px;
+    border-radius: 22px;
+
+    background: repeating-linear-gradient(
+        -45deg,
+        #c41e3a 0px,
+        #c41e3a 6px,
+        #fdf8ec 6px,
+        #fdf8ec 12px
+    );
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
+    z-index: 10;
+}
+
 .logo_pop_up img {
     margin: 25px 0;
     width: 100%;
     object-fit: cover;
+    filter: drop-shadow(0 0 10px rgba(255, 183, 3, 0.4));
 }
 
 .pop_up_overlay {
@@ -508,8 +538,8 @@ nav ul li a:hover {
     margin: 60px auto;
     border-radius: 20px;
     overflow: hidden;
-    border: 3px solid #304876;
-    box-shadow: 0 0 25px rgba(3, 0, 187, 0.671), inset 0 0 30px rgba(18, 10, 31, 0.8);
+    border: 3px solid var(--color-principal);
+    box-shadow: 0 0 25px rgba(5, 4, 63, 0.671), inset 0 0 30px rgba(18, 10, 31, 0.8);
     background-color: #120a1f;
 }
 
@@ -554,7 +584,7 @@ nav ul li a:hover {
     font-size: 1.5rem;
     text-shadow: 0 0 10px rgba(138, 67, 0, 0.6);
     font-weight: bold;
-    color: var(--color-cuaternario) !important;
+    color: var(--color-quinto) !important;
     cursor: pointer;
     text-align: center;
     text-decoration: none;
@@ -663,11 +693,22 @@ nav ul li a:hover {
 
     overflow: hidden;
     border-radius: 22px;
-    border: 2px solid rgba(255, 183, 3, 0.7);
+    border: 2px solid #B91C1C;
 
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
 
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Borde interior dorado */
+.producto-popular::after {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    border: 2px solid #E5B94C;
+    border-radius: 18px;
+    pointer-events: none;
+    z-index: 10;
 }
 
 /* CONTENEDOR DE IMAGEN */
@@ -697,8 +738,8 @@ nav ul li a:hover {
     inset: 0;
 
     background: linear-gradient(to top,
-            rgba(20, 35, 58, 0.95) 0%,
-            rgba(20, 35, 58, 0.45) 40%,
+            rgba(58, 20, 33, 0.95) 0%,
+            rgba(58, 20, 36, 0.45) 40%,
             transparent 80%);
 }
 
@@ -729,7 +770,7 @@ nav ul li a:hover {
     border-radius: 10px;
 
     background: var(--color-terciario);
-    color: var(--color-principal);
+    color: var(--color-quinto);
 
     font-size: 12px;
     font-weight: 800;
@@ -742,7 +783,7 @@ nav ul li a:hover {
 }
 
 .producto-link:hover {
-    color: var(--color-principal);
+    color: var(--color-septimo);
     transform: scale(1.04);
     box-shadow: 0 0 20px rgba(255, 183, 3, 0.5);
 }
@@ -1328,7 +1369,7 @@ a.btn-verano-flotante.inactivo:hover,
     width: 50%;
     background: rgba(48, 72, 118, 0.15);
     /* 🔥 Sutil toque de tu azul nocturno translúcido */
-    border: 2px solid rgba(255, 183, 3, 0.3);
+    border: 2px solid var(--color-septimo);
     /* Borde sutil con tu tono solar */
     border-radius: 20px;
     padding: 35px 25px;
@@ -1341,7 +1382,7 @@ a.btn-verano-flotante.inactivo:hover,
 /* Efecto hover elegante al pasar por una columna informativa */
 .columna-informacion:hover {
     transform: translateY(-5px);
-    border-color: var(--color-terciario);
+    border-color: var(--color-quinto);
     box-shadow: 0 15px 35px rgba(255, 183, 3, 0.15), 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
@@ -1364,7 +1405,7 @@ a.btn-verano-flotante.inactivo:hover,
 .tienda-informacion h2 {
     font-size: 2.2rem;
     font-family: var(--fuente-titulo);
-    color: var(--color-cuaternario) !important;
+    color: var(--color-quinto) !important;
     /* Tono crema oficial de la web */
     text-shadow: 0 0 12px rgba(255, 183, 3, 0.4);
     margin-bottom: 15px;
@@ -1372,7 +1413,7 @@ a.btn-verano-flotante.inactivo:hover,
 }
 
 .tienda-informacion h3 {
-    color: var(--color-cuaternario) !important;
+    color: var(--color-quinto) !important;
     font-size: 1.3rem;
     margin-bottom: 10px;
 }
@@ -1387,7 +1428,7 @@ a.btn-verano-flotante.inactivo:hover,
     font-size: 1rem;
     margin-bottom: 12px;
     text-align: center;
-    color: var(--color-cuaternario) !important;
+    color: var(--color-septimo) !important;
 }
 
 .infocaja {
@@ -1547,8 +1588,8 @@ a.btn-verano-flotante.inactivo:hover,
     /* Esfera roja 3D */
     background:
         radial-gradient(ellipse at 30% 20%,
-            rgba(255,255,255,0.85) 0%,
-            rgba(255,255,255,0.35) 9%,
+            rgba(255, 255, 255, 0.85) 0%,
+            rgba(255, 255, 255, 0.35) 9%,
             transparent 28%),
         radial-gradient(circle at 35% 30%,
             #ff5555 0%,
@@ -1557,10 +1598,10 @@ a.btn-verano-flotante.inactivo:hover,
             #65000b 100%) !important;
 
     box-shadow:
-        0 5px 12px rgba(0,0,0,0.3),
-        0 0 12px rgba(190,20,25,0.4),
-        inset -5px -6px 10px rgba(70,0,0,0.45),
-        inset 3px 3px 8px rgba(255,255,255,0.3);
+        0 5px 12px rgba(0, 0, 0, 0.3),
+        0 0 12px rgba(190, 20, 25, 0.4),
+        inset -5px -6px 10px rgba(70, 0, 0, 0.45),
+        inset 3px 3px 8px rgba(255, 255, 255, 0.3);
 
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     overflow: visible;
@@ -1581,7 +1622,7 @@ a.btn-verano-flotante.inactivo:hover,
     transform: rotate(45deg);
     margin-top: 7px;
 
-    filter: drop-shadow(0 1px 2px rgba(0,0,0,0.3));
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
 }
 
 /* Reflejo de la esfera */
@@ -1594,10 +1635,10 @@ a.btn-verano-flotante.inactivo:hover,
 
     background:
         linear-gradient(135deg,
-            rgba(255,255,255,0.28),
+            rgba(255, 255, 255, 0.28),
             transparent 35%,
             transparent 75%,
-            rgba(0,0,0,0.12));
+            rgba(0, 0, 0, 0.12));
 
     z-index: 1;
 }
@@ -1611,9 +1652,7 @@ a.btn-verano-flotante.inactivo:hover,
     left: 50%;
     transform: translateX(-50%);
 
-    background: linear-gradient(
-        90deg, #a66b13, #ffe28a, #c18a25
-    );
+    background: linear-gradient(90deg, #a66b13, #ffe28a, #c18a25);
 
     border: 1px solid #a87925;
     border-radius: 4px 4px 2px 2px;
@@ -1639,7 +1678,7 @@ a.btn-verano-flotante.inactivo:hover,
     color: #ffda78;
     z-index: 3;
     pointer-events: none;
-    text-shadow: 0 1px 2px rgba(90,30,0,0.5);
+    text-shadow: 0 1px 2px rgba(90, 30, 0, 0.5);
 }
 
 #scroll_btn .copo-1 {
@@ -1671,9 +1710,9 @@ a.btn-verano-flotante.inactivo:hover,
     transform: scale(1.15) translateY(-4px) !important;
 
     box-shadow:
-        0 8px 18px rgba(0,0,0,0.3),
-        0 0 20px rgba(255,50,50,0.65),
-        inset -5px -6px 10px rgba(70,0,0,0.4);
+        0 8px 18px rgba(0, 0, 0, 0.3),
+        0 0 20px rgba(255, 50, 50, 0.65),
+        inset -5px -6px 10px rgba(70, 0, 0, 0.4);
 }
 
 #scroll_btn:hover .navidad-copo {
