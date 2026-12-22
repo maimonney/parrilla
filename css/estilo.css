@@ -286,7 +286,7 @@ nav ul li a:hover {
     transition: color 0.3s ease;
 }
 
-.fs-close2{
+.fs-close2 {
     color: var(--color-secundario);
 }
 
@@ -705,15 +705,18 @@ nav ul li a:hover {
 /* INFORMACIÓN */
 .producto-info {
     position: relative;
+    text-transform: uppercase;
     z-index: 2;
     margin-top: auto;
-    padding: 22px;
+    padding: 20px;
     text-align: center;
 }
 
 .producto-info h3 {
+    font-family: var(--fuente-titulo);
     color: #fff;
     font-size: 1.5rem;
+    padding-bottom: 10px;
     font-weight: 800;
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
 }
@@ -1669,7 +1672,6 @@ a.btn-verano-flotante.inactivo:hover,
     bottom: 0;
     right: 0;
     margin: 35px 25px;
-    ;
 }
 
 .floating-button img.icono-menu {
@@ -1682,7 +1684,7 @@ a.btn-verano-flotante.inactivo:hover,
 
 /* Cambios de tamaño en el hover */
 .floating-container:hover {
-    height: 270px;
+    height: 330px;
     /* con 4 es height: 340px; */
 }
 
@@ -1922,9 +1924,6 @@ img.icono-menu2 {
 
     /* ---------- CONTENIDO ---------- */
 
-    .carousel {
-        height: 530px;
-    }
 
     .content1 h2 {
         font-size: 1.5rem;
@@ -2144,6 +2143,7 @@ img.icono-menu2 {
     justify-content: center;
     position: relative;
     margin-top: 20px;
+    margin-bottom: 30px;
 }
 
 /* Rayos principales (cruz y diagonales) */
@@ -2552,5 +2552,3 @@ footer {
 
 /*TODO CELULARES PEQUEÑOS */
 @media (max-width: 400px) {}
-
-
