@@ -15,17 +15,11 @@ body {
     font-family: var(--fuente-principal);
     margin: 0;
 
-    background-color: var(--color-PrimarioOscuro);
-
+    background-color: #F8F8F5;
     background-image:
-        /* Onditas decorativas */
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30' viewBox='0 0 60 30'%3E%3Cpath d='M0 15 Q 15 5, 30 15 T 60 15' fill='none' stroke='%23C2A682' stroke-width='1.2' stroke-opacity='0.12'/%3E%3C/svg%3E"),
-
-        /* Degradado */
-        linear-gradient(to bottom, #FAF0E6 0%, var(--color-cuaternario) 100%);
-
-    background-size: 60px 30px, 100% 100%;
-    background-attachment: fixed;
+        var(--fondo-navidad),
+        linear-gradient(to bottom, #FAF0E6 0%, #b4b3b3 100%);
+    background-repeat: repeat;
 
     color: var(--color-principal);
 }
@@ -98,9 +92,18 @@ li {
 header {
     background-color: var(--color-cuaternario) !important;
     background-image:
-        linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, transparent 50%, rgba(48, 72, 118, 0.08) 100%),
-        linear-gradient(45deg, rgba(48, 72, 118, 0.05) 0%, transparent 60%, rgba(255, 255, 255, 0.3) 100%) !important;
-    border-bottom: 3px solid #304876;
+    linear-gradient(
+        135deg,
+        rgba(29, 94, 64, 0.45) 0%,
+        transparent 50%,
+        rgba(20, 69, 47, 0.25) 100%
+    ),
+    linear-gradient(
+        45deg,
+        rgba(20, 69, 47, 0.15) 0%,
+        transparent 60%,
+        rgba(29, 94, 64, 0.35) 100%
+    ) !important;
     /* Línea inferior */
     box-shadow: 0 4px 20px rgba(255, 142, 0, 0.25);
     /* Sombra cálida suave */
@@ -347,7 +350,7 @@ nav ul li a:hover {
 }
 
 .fs-ml {
-    background: var(--color-terciario);
+    background: var(--color-quinto);
     color: var(--color-principal);
     box-shadow: 0 0 15px rgba(255, 183, 3, 0.4);
 }
@@ -1078,14 +1081,14 @@ a.btn-verano-flotante,
     top: 20px !important;
     right: 30px !important;
     z-index: 999999 !important;
-    color: #1A1A1A !important;
+    color: #ffff !important;
     /* Texto oscuro para legibilidad sobre el amarillo */
-    background-color: #FFB703 !important;
+    background-color: var(--color-principal) !important;
     /* Amarillo sol cálido */
     font-family: var(--fuente-titulo) !important;
     font-size: 0.95rem !important;
     font-weight: bold !important;
-    border: 2px solid #FF8E00 !important;
+    border: 2px solid var(--color-quinto) !important;
     border-radius: 25px !important;
     padding: 10px 20px !important;
     text-decoration: none !important;
@@ -1098,10 +1101,10 @@ a.btn-verano-flotante,
 /* Hover deslumbrante */
 a.btn-verano-flotante:hover,
 #toggleveranoBtn:hover {
-    background-color: #FF8E00 !important;
+    background-color: var(--color-terciario) !important;
     /* Pasa a un naranja solar */
     color: #FFFFFF !important;
-    border-color: #FFD000 !important;
+    border-color: var(--color-quinto) !important;
     box-shadow: 0 0 22px rgba(255, 183, 3, 0.85) !important;
     transform: translateY(-2px) scale(1.05) !important;
 }
