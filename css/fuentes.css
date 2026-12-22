@@ -4,7 +4,6 @@
 /*?   Tipografía
 /*?   ============= */
 
-/* Primero se importa */
 @font-face {
     font-family: 'VarsityTeam';
     src: url('../font/VarsityTeam-Bold.otf') format('opentype');
@@ -12,11 +11,8 @@
     font-style: normal;
 }
 
-/* Despues se declara */
-
 :root {
     --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    ;
     --fuente-titulo: 'VarsityTeam', sans-serif;
 }
 
@@ -26,20 +22,18 @@
 
 :root {
     --color-principal: #B91C1C;
-    /* --color-principal: #304876; */
     --color-secundario: #F8F8F5;
-    /* --color-secundario: #14233A; */
     --color-verde: #25D366;
 
-    /* TEMPORADA */
+    /* TEMPORADA (Navidad activa) */
     --color-terciario: #7F1D1D;
-    /* --color-terciario: #FFB703; */
     --color-cuaternario: #14452F;
-    /* --color-cuaternario: #ffe1a4; */
     --color-quinto: #E5B94C;
-    /* --color-quinto: #C28A16; */
     --color-septimo: #B8862D;
-    /* --color-septimo: #FF8E00; */
+
+    /* Aliases seguros para evitar variables inexistentes */
+    --color-primario-oscuro: #7F1D1D;
+    --color-secundario-oscuro: #FDF8EC;
 }
 
 /*? ===============
