@@ -98,11 +98,6 @@ li {
 header {
     background-color: var(--color-cuaternario) !important;
     background-image:
-<<<<<<< HEAD
-        linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, transparent 50%, rgba(48, 72, 118, 0.08) 100%),
-        linear-gradient(45deg, rgba(48, 72, 118, 0.05) 0%, transparent 60%, rgba(255, 255, 255, 0.3) 100%) !important;
-    border-bottom: 3px solid #304876;
-=======
         linear-gradient(135deg,
             rgba(29, 94, 64, 0.45) 0%,
             transparent 50%,
@@ -111,10 +106,10 @@ header {
             rgba(20, 69, 47, 0.15) 0%,
             transparent 60%,
             rgba(29, 94, 64, 0.35) 100%) !important;
->>>>>>> 8d46230 (se modificaron cositas)
-    /* Línea inferior */
+
+    border-bottom: 3px solid #304876;
+
     box-shadow: 0 4px 20px rgba(255, 142, 0, 0.25);
-    /* Sombra cálida suave */
     position: fixed !important;
     top: 0;
     left: 0;
