@@ -15,17 +15,11 @@ body {
     font-family: var(--fuente-principal);
     margin: 0;
 
-    background-color: var(--color-PrimarioOscuro);
-
+    background-color: #F8F8F5;
     background-image:
-        /* Onditas decorativas */
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30' viewBox='0 0 60 30'%3E%3Cpath d='M0 15 Q 15 5, 30 15 T 60 15' fill='none' stroke='%23C2A682' stroke-width='1.2' stroke-opacity='0.12'/%3E%3C/svg%3E"),
-
-        /* Degradado */
-        linear-gradient(to bottom, #FAF0E6 0%, var(--color-cuaternario) 100%);
-
-    background-size: 60px 30px, 100% 100%;
-    background-attachment: fixed;
+        var(--fondo-navidad),
+        linear-gradient(to bottom, #FAF0E6 0%, #b4b3b3 100%);
+    background-repeat: repeat;
 
     color: var(--color-principal);
 }
@@ -106,10 +100,9 @@ header {
             rgba(20, 69, 47, 0.15) 0%,
             transparent 60%,
             rgba(29, 94, 64, 0.35) 100%) !important;
-
-    border-bottom: 3px solid #304876;
-
+    /* Línea inferior */
     box-shadow: 0 4px 20px rgba(255, 142, 0, 0.25);
+    /* Sombra cálida suave */
     position: fixed !important;
     top: 0;
     left: 0;
