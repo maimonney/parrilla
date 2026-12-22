@@ -176,3 +176,137 @@ header::after {
   from { background-position: 0 0; }
   to { background-position: 39.6px 0; }
 }
+
+/* ==========================================
+   ESTILOS NAVIDAD RESPONSIVOS (< 1360px y < 994px) 🎄
+   ========================================== */
+
+@media screen and (max-width: 1360px) {
+    #toggleveranoBtn.btn-verano-flotante {
+        position: absolute !important;
+        top: 100% !important;
+        right: 15px !important;
+        left: auto !important;
+        bottom: auto !important;
+        margin-top: 10px !important;
+
+        width: 48px !important;
+        height: 48px !important;
+        min-width: 48px !important;
+        padding: 0 !important;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 0 !important;
+
+        border-radius: 50% !important;
+        /* Verde pino con profundidad de esfera */
+        background: radial-gradient(circle at 35% 30%, #24734F 0%, #14452F 65%, #0F3524 100%) !important;
+        border: 2px solid #E5B94C !important;
+
+        color: #FDF8EC !important;
+        font-size: 22px !important;
+        line-height: 1 !important;
+
+        box-shadow:
+            0 6px 16px rgba(0, 0, 0, 0.4),
+            0 0 14px rgba(229, 185, 76, 0.35) !important;
+        backdrop-filter: blur(4px);
+        z-index: 1050 !important;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    /* Ocultar solo el texto */
+    #toggleveranoBtn #veranoText {
+        display: none !important;
+    }
+
+    #toggleveranoBtn.btn-verano-flotante:hover {
+        transform: scale(1.1);
+        box-shadow:
+            0 8px 20px rgba(0, 0, 0, 0.45),
+            0 0 20px rgba(229, 185, 76, 0.65) !important;
+    }
+}
+
+@media screen and (max-width: 994px) {
+
+    /* 1. Botón Hamburguesa transformado en Esfera de Navidad 🎄 */
+    .navbar-toggler {
+        background: radial-gradient(circle at 32% 28%, #DC2626 0%, #B91C1C 58%, #7F1D1D 100%) !important;
+        border: 2px solid #E5B94C !important;
+        border-radius: 50% !important;
+        width: 48px !important;
+        height: 48px !important;
+        min-width: 48px !important;
+        min-height: 48px !important;
+        padding: 0 !important;
+        margin: 0 4px 0 0 !important;
+        display: inline-flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        position: relative !important;
+        box-shadow:
+            0 6px 16px rgba(0, 0, 0, 0.42),
+            inset 0 2px 6px rgba(253, 248, 236, 0.35),
+            0 0 14px rgba(229, 185, 76, 0.35) !important;
+        transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease !important;
+    }
+
+    /* Casquillo dorado arriba de la esfera */
+    .navbar-toggler::before {
+        content: '' !important;
+        position: absolute !important;
+        top: -7px !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        width: 14px !important;
+        height: 7px !important;
+        background: linear-gradient(90deg, #B8862D 0%, #F7DF92 50%, #B8862D 100%) !important;
+        border-radius: 3px 3px 1px 1px !important;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35) !important;
+        z-index: 2 !important;
+    }
+
+    /* Argollita dorada sutil encima del casquillo */
+    .navbar-toggler::after {
+        content: '' !important;
+        position: absolute !important;
+        top: -13px !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        width: 8px !important;
+        height: 8px !important;
+        border: 2px solid #E5B94C !important;
+        border-radius: 50% !important;
+        background: transparent !important;
+        z-index: 1 !important;
+        transition: transform 0.3s ease !important;
+    }
+
+    /* Las 3 rayitas clásicas de hamburguesa en crema */
+    .navbar-toggler-icon {
+        background-image: none !important;
+        display: block !important;
+        width: 18px !important;
+        height: 2.5px !important;
+        background-color: #FDF8EC !important;
+        border-radius: 99px !important;
+        box-shadow: 0 -6px 0 #FDF8EC, 0 6px 0 #FDF8EC !important;
+        margin: 0 auto !important;
+        transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+        z-index: 2;
+    }
+
+    .navbar-toggler:hover {
+        transform: scale(1.06) rotate(-6deg) !important;
+        box-shadow:
+            0 8px 20px rgba(0, 0, 0, 0.5),
+            0 0 20px rgba(229, 185, 76, 0.55) !important;
+    }
+
+    .navbar-toggler:active {
+        transform: scale(0.92) rotate(6deg) !important;
+    }
+}

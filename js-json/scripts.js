@@ -42,6 +42,9 @@ document.addEventListener("DOMContentLoaded", function () {
   window.addEventListener("scroll", revealOnScroll);
   revealOnScroll();
 
+
+
+  
   // MODAL DE TIENDA
   const openFsModal = document.getElementById("openFsModal");
   const fsOverlay = document.getElementById("fsOverlay");
@@ -60,7 +63,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // POP-UP
+ // POP-UP
   const popup = document.getElementById("popup");
   const closePopup = document.getElementById("closePopup");
 
@@ -68,10 +71,19 @@ document.addEventListener("DOMContentLoaded", function () {
     popup.style.display = "flex";
   }
 
-  if (closePopup && popup) {
-    closePopup.addEventListener("click", () => {
-      popup.style.display = "none";
-      sessionStorage.setItem("popupCerrado", "true");
+  function cerrarPopup() {
+    if (!popup) return;
+    popup.style.display = "none";
+    sessionStorage.setItem("popupCerrado", "true");
+  }
+
+  if (closePopup) {
+    closePopup.addEventListener("click", cerrarPopup);
+  }
+
+  if (popup) {
+    popup.addEventListener("click", (e) => {
+      if (e.target === popup) cerrarPopup();
     });
   }
 
