@@ -280,4 +280,55 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
   
+
+
+
+
+
+
+
+
+
+
+
+// Menú flotante navideño
+const floatingContainer = document.querySelector('.floating-container');
+const floatingButton = document.querySelector('.floating-button');
+
+if (floatingContainer && floatingButton) {
+
+    floatingButton.addEventListener('click', () => {
+        const isOpen = floatingContainer.classList.toggle('is-open');
+
+        floatingButton.setAttribute('aria-expanded', isOpen);
+        floatingButton.setAttribute(
+            'aria-label',
+            isOpen ? 'Cerrar menú' : 'Abrir menú'
+        );
+    });
+
+    // Cerrar al hacer clic fuera del menú
+    document.addEventListener('click', (event) => {
+        if (!floatingContainer.contains(event.target)) {
+            floatingContainer.classList.remove('is-open');
+            floatingButton.setAttribute('aria-expanded', 'false');
+            floatingButton.setAttribute('aria-label', 'Abrir menú');
+        }
+    });
+
+    // Cerrar con Escape
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+            floatingContainer.classList.remove('is-open');
+            floatingButton.setAttribute('aria-expanded', 'false');
+            floatingButton.setAttribute('aria-label', 'Abrir menú');
+        }
+    });
+}
+
+
+
+
+
+
 });

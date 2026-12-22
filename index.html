@@ -430,30 +430,54 @@
             </div>
         </section>
 
-        <div class="floating-container">
-            <div class="floating-button" aria-label="Menú flotante">
-                <!-- Botón principal (la calabaza con los tres puntos vectoriales) -->
-            </div>
-            <div class="element-container">
-                <!-- 1. Contacto / Maps -->
-                <a href="https://maps.app.goo.gl/fYWkV2iST6nD9RFA8" class="float-element tooltip-left"
-                    aria-label="Contacto" target="_blank">
-                    <img src="img/icono3.png" alt="Contacto" />
-                </a>
+        
+<div class="floating-container">
 
-                <!-- 2. WhatsApp -->
-                <a href="https://wa.me/5491160249087?text=Hola!%20%0ATe%20escribo%20desde%20la%20web.%0AQuería%20hacer%20una%20consulta%20"
-                    class="float-element tooltip-left" aria-label="WhatsApp" target="_blank">
-                    <img src="img/icono1.png" alt="WhatsApp" />
-                </a>
+    <!-- Botón principal -->
+    <button class="floating-button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        type="button">
+        <span class="menu-dot"></span>
+        <span class="menu-dot"></span>
+        <span class="menu-dot"></span>
+    </button>
 
-                <!-- 3. Instagram -->
-                <a href="https://www.instagram.com/todo_parrillas/?hl=es" class="float-element tooltip-left"
-                    aria-label="Instagram" target="_blank">
-                    <img src="img/icono4.png" alt="Instagram" />
-                </a>
-            </div>
-        </div>
+    <div class="element-container">
+
+        <!-- Maps: esfera roja -->
+        <a href="https://maps.app.goo.gl/fYWwK2v1ST6nD9RFA8"
+            class="float-element"
+            aria-label="Contacto"
+            target="_blank"
+            rel="noopener noreferrer">
+            <span class="bauble-cap"></span>
+            <img src="img/icono3.png" alt="Contacto">
+        </a>
+
+        <!-- WhatsApp: esfera verde -->
+        <a href="https://wa.me/5491160249087?text=Hola!%20%0ATe%20escribo%20desde%20la%20web.%0AQuería%20hacer%20una%20consulta%20"
+            class="float-element"
+            aria-label="WhatsApp"
+            target="_blank"
+            rel="noopener noreferrer">
+            <span class="bauble-cap"></span>
+            <img src="img/icono1.png" alt="WhatsApp">
+        </a>
+
+        <!-- Instagram: esfera dorada -->
+        <a href="https://www.instagram.com/todo_parrillas/?hl=es"
+            class="float-element"
+            aria-label="Instagram"
+            target="_blank"
+            rel="noopener noreferrer">
+            <span class="bauble-cap"></span>
+            <img src="img/icono4.png" alt="Instagram">
+        </a>
+
+    </div>
+</div>
+
         <button id="scroll_btn" title="Volver arriba">
     <span class="navidad-tapa"></span>
     <span class="navidad-copo copo-1">❄</span>
