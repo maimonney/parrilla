@@ -1748,148 +1748,12 @@ a.btn-verano-flotante.inactivo:hover,
 }
 
 
-.fs-whatsapp,
-.float-element:nth-child(3) {
-    box-shadow: 0 0 15px rgba(0, 255, 13, 0.8);
-}
-
-/* Ocultar botón Mercado Shops (amarillo) */
-.element-container .float-element:nth-child(2) {
-    display: none;
-}
 
 
-/* Estilo para el contenedor flotante */
-.floating-container {
-    z-index: 9;
-    position: fixed;
-    width: 100px;
-    height: 100px;
-    bottom: 0;
-    right: 0;
-    margin: 35px 25px;
-}
-
-.floating-button img.icono-menu {
-    width: 25px;
-    /* Tamaño del ícono */
-    height: 25px;
-    display: block;
-    margin: auto;
-}
-
-/* Cambios de tamaño en el hover */
-.floating-container:hover {
-    height: 330px;
-    /* con 4 es height: 340px; */
-}
-
-/* Ajustes en la animación de los elementos flotantes */
-.floating-container:hover .floating-button {
-    transform: translateY(5px);
-    transition: all 0.3s;
-}
-
-/* Animaciones de aparición de los elementos flotantes */
-.floating-container:hover .element-container .float-element:nth-child(1) {
-    animation: come-in 0.4s forwards 0.2s;
-}
-
-.floating-container:hover .element-container .float-element:nth-child(2) {
-    animation: come-in 0.4s forwards 0.4s;
-}
-
-.floating-container:hover .element-container .float-element:nth-child(3) {
-    animation: come-in 0.4s forwards 0.6s;
-}
-
-.floating-container:hover .element-container .float-element:nth-child(4) {
-    animation: come-in 0.4s forwards 0.8s;
-}
 
 
-/* Estilo para el botón flotante */
-.floating-button {
-    position: absolute;
-    width: 60px;
-    height: 60px;
-    background-color: #ffcc00 !important;
-    bottom: -12px;
-    left: 0;
-    right: 0;
-    margin: auto;
-    border-radius: 50%;
-    color: white;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 30px;
-    z-index: 100;
-    cursor: pointer;
-    box-shadow: 0 0 15px rgba(255, 102, 0, 0.8);
-    transition: all 0.3s ease;
-    border: 2px solid #ffcc00 !important;
-}
-
-.floating-button:hover {
-    background-color: #e65c00 !important;
-    box-shadow: 0 0 25px #ffcc00;
-}
 
 
-img.icono-menu2 {
-    width: 25px;
-    /* Tamaño del ícono */
-    height: 25px;
-    display: block;
-    margin: auto;
-}
-
-.float-element {
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 50%;
-    width: 50px;
-    height: 50px;
-    margin: 15px auto;
-    z-index: 0;
-    opacity: 0;
-    -webkit-transform: translateY(100px);
-    transform: translateY(100px);
-    border: 2px solid #ffcc00;
-    box-shadow: 0 0 10px rgba(255, 102, 0, 0.6) !important;
-}
-
-.float-element:hover {
-    transform: scale(1.15) rotate(5deg);
-}
-
-.float-element img {
-    width: 24px;
-    height: 24px;
-}
-
-.float-element:nth-child(1) {
-    background: #cfe1ff;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
-}
-
-.float-element:nth-child(2) {
-    background-color: #ffe600;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
-}
-
-.float-element:nth-child(3) {
-    background: #009726;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
-}
-
-.float-element:nth-child(4) {
-    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
-}
 
 
 
@@ -2106,11 +1970,6 @@ img.icono-menu2 {
         height: 100vh;
     }
 
-    .floating-container {
-        width: 80px;
-        height: 80px;
-    }
-
     .centralcontainer {
         flex-direction: column;
         width: 100%;
@@ -2142,154 +2001,237 @@ img.icono-menu2 {
 }
 
 
-/* ==========================================
-   MENÚ FLOTANTE - SOL
-   ========================================== */
 
+
+/* ==========================================
+   TODO PARRILLAS - MENÚ FLOTANTE NAVIDEÑO
+========================================== */
+
+/* CONTENEDOR */
+.floating-container {
+    position: fixed;
+    z-index: 999;
+    width: 60px;
+    height: 60px;
+    right: 25px;
+    bottom: 25px;
+}
+
+/* BOTÓN PRINCIPAL ROJO */
 .floating-button {
-    background-color: var(--color-septimo) !important;
-    /* Color base solar */
-    border: 3px solid var(--color-terciario) !important;
-    /* Borde brillante */
-    border-radius: 50% !important;
-    /* Forma perfectamente circular */
-    box-shadow: 0 0 20px rgba(255, 158, 0, 0.8), inset 0 0 10px rgba(255, 234, 0, 0.6) !important;
-    backdrop-filter: blur(4px);
-    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: absolute;
+    width: 56px;
+    height: 56px;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    padding: 0;
+    border-radius: 50%;
+    border: 2px solid #b51c20;
+    cursor: pointer;
+    background: radial-gradient(ellipse at 30% 20%, rgba(255,255,255,.8), transparent 30%),
+                radial-gradient(circle at 35% 30%, #ff5555, #e51b24 45%, #8d0010 100%);
+    box-shadow: 0 5px 12px rgba(0,0,0,.3), 0 0 12px rgba(220,25,35,.4),
+                inset -5px -6px 10px rgba(70,0,0,.4), inset 3px 3px 8px rgba(255,255,255,.3);
+    transition: transform .3s ease;
+}
+
+.floating-button .menu-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,.3);
+    transition: transform .3s ease;
+}
+
+/* TAPA Y ARO DEL BOTÓN PRINCIPAL */
+.floating-button::before {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 7px;
+    top: -7px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(90deg, #a66b13, #ffe28a, #c18a25);
+    border: 1px solid #a87925;
+    border-radius: 4px;
 }
 
 .floating-button::after {
-    content: '' !important;
+    content: '';
     position: absolute;
-    inset: -6px;
-    /* Hace que los rayos sobresalgan del círculo */
+    width: 8px;
+    height: 8px;
+    top: -16px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 2px solid #d8ae50;
     border-radius: 50%;
-    border: 3px dashed var(--color-terciario);
-    /* Simula los rayos del sol */
-    z-index: -1;
-    opacity: 0.7;
-    transition: transform 0.4s ease, opacity 0.4s ease;
 }
 
-.floating-button::before {
-    content: '' !important;
-    display: block;
-    width: 6px;
-    height: 6px;
-    background-color: var(--color-terciario);
-    /* Color inicial de los detalles */
-    border-radius: 50%;
-    box-shadow: 10px 0 0 var(--color-terciario), -10px 0 0 var(--color-terciario);
-    /* Puntos al costado adaptados al sol */
-    transition: all 0.3s ease;
-    z-index: 2;
+.floating-button.active {
+    transform: rotate(45deg);
 }
 
 .floating-button:hover {
-    background-color: var(--color-terciario) !important;
-    box-shadow: 0 0 30px var(--color-terciario), 0 0 15px rgba(255, 255, 255, 0.8) !important;
-    transform: scale(1.1) !important;
-    /* Mantiene tu configuración sin salto */
-    border-radius: 50% !important;
-    /* Mantiene la forma circular limpia */
-}
-
-.floating-button:hover::after {
-    transform: rotate(90deg) scale(1.05);
-    opacity: 1;
-}
-
-.floating-button:hover::before {
-    background-color: #ffffff !important;
-    box-shadow: 8px 0 0 #ffffff, -10px 0 0 #ffffff !important;
-}
-
-
-
-
-/* Animación de salto al pasar el cursor (Hover) */
-@keyframes jumpHover {
-
-    0%,
-    100% {
-        transform: translateY(0) scale(1.1);
-    }
-
-    50% {
-        transform: translateY(-8px) scale(1.15);
-    }
-}
-
-/* ==========================================
-   Contenedor de cada ítem flotante que se despliega
-   ========================================== */
-
-.floating-container .float-element {
-    background-color: var(--color-septimo) !important;
-    /* Dorado/Naranja solar */
-    border: 3px solid var(--color-terciario) !important;
-    /* Amarillo radiante */
-    border-radius: 50% !important;
-    /* Forma circular para el núcleo del sol */
-    box-shadow: 0 0 20px rgba(255, 158, 0, 0.8), inset 0 0 10px rgba(255, 234, 0, 0.6) !important;
-    backdrop-filter: blur(4px);
-    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    display: flex !important;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    margin-top: 20px;
-    margin-bottom: 30px;
-}
-
-/* Rayos principales (cruz y diagonales) */
-.floating-container .float-element::before,
-.floating-container .float-element::after {
-    content: '' !important;
-    position: absolute;
-    inset: -8px;
-    /* Controla qué tanto sobresalen los rayos */
-    border-radius: 50%;
-    border: 3px dashed var(--color-terciario);
-    /* Genera los destellos/rayos */
-    z-index: -1;
-    opacity: 0.8;
-    transition: transform 0.4s ease, opacity 0.4s ease;
-}
-
-/* Rotamos el segundo grupo de rayos para intercalarlos */
-.floating-container .float-element::after {
-    transform: rotate(45deg);
-    border-color: var(--color-septimo);
-}
-
-.floating-container .float-element img {
-    filter: drop-shadow(0 0 10px rgba(255, 234, 0, 0.6));
-    transition: transform 0.3s ease;
-    z-index: 2;
-}
-
-/* Efecto al pasar el cursor (supernova) */
-.floating-container .float-element:hover {
-    background-color: var(--color-terciario) !important;
-    box-shadow: 0 0 35px var(--color-terciario), 0 0 15px rgba(255, 255, 255, 0.9) !important;
-    transform: scale(1.15) !important;
-}
-
-.floating-container .float-element:hover::before {
-    transform: rotate(90deg) scale(1.1);
-    opacity: 1;
-}
-
-.floating-container .float-element:hover::after {
-    transform: rotate(135deg) scale(1.1);
-    opacity: 1;
-}
-
-.floating-container .float-element:hover img {
     transform: scale(1.1);
 }
 
+.floating-button.active:hover {
+    transform: rotate(45deg) scale(1.1);
+}
+
+/* CONTENEDOR DE LAS TRES ESFERAS */
+.element-container {
+    position: absolute;
+    right: 0;
+    bottom: 72px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 17px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity .25s ease, visibility .25s ease;
+}
+
+.element-container.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+/* ESFERAS BASE */
+.floating-container .float-element {
+    position: relative;
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    border: 2px solid var(--bauble-border);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(18px) scale(.6);
+    background: radial-gradient(ellipse at 30% 20%, rgba(255,255,255,.8), transparent 28%),
+                radial-gradient(circle at 35% 30%, var(--bauble-light), var(--bauble-main) 48%, var(--bauble-dark) 100%);
+    box-shadow: 0 5px 12px rgba(0,0,0,.25), 0 0 12px var(--bauble-glow),
+                inset -5px -6px 10px rgba(0,0,0,.3), inset 3px 3px 8px rgba(255,255,255,.3);
+    transition: transform .35s cubic-bezier(.175,.885,.32,1.275), opacity .3s ease, box-shadow .3s ease;
+}
+
+.element-container.show .float-element {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0) scale(1);
+}
+
+.element-container.show .float-element:nth-child(1) { transition-delay: .05s; }
+.element-container.show .float-element:nth-child(2) { transition-delay: .13s; }
+.element-container.show .float-element:nth-child(3) { transition-delay: .21s; }
+
+/* MAPS - ROJO */
+.floating-container .float-element:nth-child(1) {
+    --bauble-light: #ff5555;
+    --bauble-main: #e51b24;
+    --bauble-dark: #72000c;
+    --bauble-border: #b51c20;
+    --bauble-glow: rgba(220,25,35,.5);
+}
+
+/* WHATSAPP - VERDE */
+.floating-container .float-element:nth-child(2) {
+    --bauble-light: #54d68a;
+    --bauble-main: #159447;
+    --bauble-dark: #064b26;
+    --bauble-border: #087b3b;
+    --bauble-glow: rgba(20,180,80,.5);
+}
+
+/* INSTAGRAM - DORADO */
+.floating-container .float-element:nth-child(3) {
+    --bauble-light: #fff0a5;
+    --bauble-main: #dba52d;
+    --bauble-dark: #80500b;
+    --bauble-border: #b88727;
+    --bauble-glow: rgba(255,190,40,.5);
+}
+
+/* TAPITAS Y AROS */
+.bauble-cap {
+    position: absolute;
+    width: 15px;
+    height: 7px;
+    top: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(90deg, #a66b13, #ffe28a, #c18a25);
+    border: 1px solid #a87925;
+    border-radius: 4px 4px 2px 2px;
+    z-index: 4;
+}
+
+.bauble-cap::before {
+    content: '';
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    top: -9px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 2px solid #d8ae50;
+    border-radius: 50%;
+}
+
+/* REFLEJO */
+.floating-container .float-element::before {
+    content: '';
+    position: absolute;
+    inset: 3px;
+    border-radius: 50%;
+    pointer-events: none;
+    background: linear-gradient(135deg, rgba(255,255,255,.25), transparent 40%, transparent 75%, rgba(0,0,0,.12));
+}
+
+/* ICONOS */
+.floating-container .float-element img {
+    position: relative;
+    z-index: 3;
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    filter: drop-shadow(0 1px 2px rgba(0,0,0,.3));
+    transition: transform .3s ease;
+}
+
+/* HOVER */
+.floating-container .float-element:hover {
+    transform: scale(1.13) !important;
+    box-shadow: 0 7px 16px rgba(0,0,0,.3), 0 0 22px var(--bauble-glow),
+                inset 0 0 10px rgba(255,255,255,.3);
+}
+
+.floating-container .float-element:hover img {
+    transform: scale(1.12);
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+    .floating-container {
+        right: 18px;
+        bottom: 18px;
+    }
+}
 
 
 /* Estilos generales para el footer */
