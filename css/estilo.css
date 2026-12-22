@@ -1,4 +1,6 @@
-/* Importacion de estilos al CSS principal */
+/* ==========================================================================
+   IMPORTACIONES Y RESET
+   ========================================================================== */
 @import url("fuentes.css");
 @import url("temporada.css");
 @import url("productos.css");
@@ -10,21 +12,20 @@
     color: var(--color-principal);
 }
 
-/* BODY */
+/* ==========================================================================
+   BODY Y TIPOGRAFÍA GENERAL
+   ========================================================================== */
 body {
     font-family: var(--fuente-principal);
     margin: 0;
-
     background-color: #F8F8F5;
     background-image:
         var(--fondo-navidad),
         linear-gradient(to bottom, #FAF0E6 0%, #b4b3b3 100%);
     background-repeat: repeat;
-
     color: var(--color-principal);
 }
 
-/* Brillo solar inferior cálido sutil */
 body::after {
     content: '';
     position: fixed;
@@ -37,7 +38,6 @@ body::after {
     z-index: 999;
 }
 
-/* TÍTULOS GENERALES */
 h1,
 h2,
 h3,
@@ -47,19 +47,16 @@ h3,
     text-shadow: 0 0 0 rgba(0, 0, 0, 0.425);
 }
 
-/* TÍTULOS H2 */
 h2 {
     font-family: var(--fuente-titulo);
     font-size: 42px;
     text-transform: uppercase;
-
     user-select: none;
     -webkit-user-select: none;
     -moz-user-select: none;
     -ms-user-select: none;
 }
 
-/* TÍTULOS H3 */
 h3 {
     font-size: 20px;
     font-weight: 700;
@@ -89,9 +86,8 @@ li {
 }
 
 /* ==========================================================================
-   HEADER 
+   HEADER Y NAVBAR (BASE)
    ========================================================================== */
-
 header {
     background-color: var(--color-cuaternario) !important;
     background-image:
@@ -103,9 +99,7 @@ header {
             rgba(20, 69, 47, 0.15) 0%,
             transparent 60%,
             rgba(29, 94, 64, 0.35) 100%) !important;
-    /* Línea inferior */
     box-shadow: 0 4px 20px rgba(255, 142, 0, 0.25);
-    /* Sombra cálida suave */
     position: fixed !important;
     top: 0;
     left: 0;
@@ -116,10 +110,8 @@ header {
 
 .logo_img img {
     max-width: 400px !important;
-    /* Ajuste de tamaño equilibrado */
     height: auto;
     filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.35));
-    /* Brillo solar sutil */
     transition: transform 0.3s ease;
 }
 
@@ -133,10 +125,6 @@ header {
 .logo_img img:hover {
     transform: scale(1.05) rotate(-1deg);
 }
-
-/* ==========================================================================
-   NAVBAR 
-   ========================================================================== */
 
 .navbar-nav {
     width: 100%;
@@ -164,13 +152,11 @@ nav ul li a {
 
 nav ul li a:hover {
     color: var(--color-septimo);
-    /* Acento amarillo al pasar el mouse por los links */
 }
 
 /* ==========================================================================
-   🎄 MODALES NAVIDEÑOS UNIFICADOS (FUERA DE SERVICIO + POP-UP PRINCIPAL)
+   MODALES NAVIDEÑOS UNIFICADOS (FUERA DE SERVICIO + POP-UP PRINCIPAL)
    ========================================================================== */
-
 .fs-overlay,
 .pop_up_overlay {
     display: none;
@@ -205,15 +191,12 @@ body.modal-open {
     border-radius: 22px;
     text-align: center;
     overflow: hidden;
-
     background: linear-gradient(160deg, #1D5E40 0%, #14452F 55%, #0F3524 100%);
     color: #FDF8EC;
-
     box-shadow:
         0 25px 60px rgba(0, 0, 0, 0.65),
         0 0 28px rgba(229, 185, 76, 0.18),
         inset 0 1px 0 rgba(255, 255, 255, 0.12);
-
     animation: modalFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -231,7 +214,6 @@ body.modal-open {
     z-index: 2;
 }
 
-/* BORDE BASTÓN DE CARAMELO */
 .fs-box::before,
 .pop_up_box::before {
     content: "";
@@ -258,7 +240,6 @@ body.modal-open {
     z-index: 10;
 }
 
-/* NIEVE SUTIL (3 PUNTITOS CAYENDO EN CSS PURO) */
 .fs-box::after,
 .pop_up_box::after {
     content: "";
@@ -269,14 +250,12 @@ body.modal-open {
     height: 150%;
     pointer-events: none;
     z-index: 1;
-
     background-image:
         radial-gradient(circle 3.5px at 18% 20%, rgba(255, 255, 255, 0.85) 50%, transparent 100%),
         radial-gradient(circle 2.5px at 52% 8%, rgba(255, 255, 255, 0.65) 50%, transparent 100%),
         radial-gradient(circle 4px at 84% 28%, rgba(255, 255, 255, 0.75) 50%, transparent 100%);
     background-repeat: repeat-y;
     background-size: 100% 240px;
-
     animation: modalCaerNieve 9s linear infinite;
 }
 
@@ -291,7 +270,6 @@ body.modal-open {
     to { opacity: 1; transform: scale(1); }
 }
 
-/* BOTONES CERRAR (X) */
 .fs-close,
 .fs-close2 {
     position: absolute;
@@ -330,7 +308,6 @@ body.modal-open {
     transform: rotate(90deg);
 }
 
-/* MODAL FUERA DE SERVICIO */
 .fs-title {
     margin: 4px 28px 8px;
     font-size: 1.25rem;
@@ -363,7 +340,6 @@ body.modal-open {
     margin-bottom: 8px;
 }
 
-/* POP-UP PRINCIPAL */
 .logo_pop_up img {
     display: block;
     margin: 12px auto 18px;
@@ -386,7 +362,6 @@ body.modal-open {
     color: #FDF8EC;
 }
 
-/* BOTONES */
 .fs-buttons {
     display: flex;
     flex-direction: column;
@@ -438,36 +413,27 @@ body.modal-open {
     box-shadow: 0 6px 18px rgba(229, 185, 76, 0.32);
 }
 
-/* Galeria flecha */
-
+/* ==========================================================================
+   GALERÍA FLECHA Y GALERÍA DE PRODUCTOS
+   ========================================================================== */
 .arrow {
     position: absolute;
     top: 90%;
-    /* Ajusta este valor para mover la flecha más abajo sobre el video */
     left: 50%;
     transform: translate(-50%, -50%);
-    /* Sin rotación inicial */
     cursor: pointer;
     display: none;
-    /* Oculta por defecto */
     z-index: 10;
-    /* Asegúrate de que esté por encima del video */
 }
 
 .arrow span {
     display: block;
     width: 0;
-    /* Cambiado para que no tengan ancho */
     height: 0;
-    /* Cambiado para que no tengan altura */
     border-left: 12px solid transparent;
-    /* Cambio para bordes transparentes */
     border-right: 12px solid transparent;
-    /* Cambio para bordes transparentes */
     border-top: 15px solid white;
-    /* Este es el borde que crea la flecha hacia abajo */
     margin: -10px 0;
-    /* Ajuste de margen */
     animation: animate 2s infinite;
 }
 
@@ -480,36 +446,17 @@ body.modal-open {
 }
 
 @keyframes animate {
-    0% {
-        opacity: 0;
-        transform: translateY(-10px);
-        /* Movimiento hacia arriba */
-    }
-
-    50% {
-        opacity: 1;
-    }
-
-    100% {
-        opacity: 0;
-        transform: translateY(10px);
-        /* Movimiento hacia abajo */
-    }
+    0% { opacity: 0; transform: translateY(-10px); }
+    50% { opacity: 1; }
+    100% { opacity: 0; transform: translateY(10px); }
 }
 
-/* Media Query para pantallas de 550px o menos */
 @media (max-width: 550px) {
     .arrow {
         display: block;
-        /* Muestra la flecha en pantallas pequeñas */
     }
 }
 
-
-
-
-
-/* Galeria de productos */
 .maingallery {
     position: relative;
     width: 90%;
@@ -584,7 +531,7 @@ body.modal-open {
 .separator {
     font-size: 50px;
     font-weight: bold;
-    color: var(--color-cuaternario);
+    color: #fff;
 }
 
 .galeria-name:hover {
@@ -593,28 +540,21 @@ body.modal-open {
     transform: scale(1.05);
 }
 
-/* Media query para ocultar la galería a partir de 992px */
 @media (max-width: 992px) {
     .maingallery {
         display: none;
     }
 }
 
-
-
-
-
-/* SECCIÓN PRODUCTOS POPULARES */
+/* ==========================================================================
+   PRODUCTOS POPULARES
+   ========================================================================== */
 .contenedor-productos {
     width: 100%;
     max-width: 1300px;
-    margin-top: 0;
-    margin-bottom: 100px;
-    margin-left: auto;
-    margin-right: auto;
+    margin: 0 auto 100px;
 }
 
-/* TÍTULO */
 .titulo-productos {
     text-align: center;
     margin-bottom: 35px;
@@ -633,7 +573,6 @@ body.modal-open {
     font-size: 1rem;
 }
 
-/* SUBTÍTULO */
 .subtitulo-productos {
     display: flex;
     align-items: center;
@@ -654,10 +593,8 @@ body.modal-open {
     font-size: 0.85rem;
     font-weight: 800;
     letter-spacing: 2px;
-    
 }
 
-/* CONTENEDOR DE TARJETAS */
 .productos-populares {
     display: flex;
     justify-content: center;
@@ -668,27 +605,21 @@ body.modal-open {
     margin-bottom: 100px;
 }
 
-/* TARJETAS */
 .producto-popular {
     position: relative;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
-
     width: 260px;
     min-height: 420px;
     flex: 0 1 260px;
-
     overflow: hidden;
     border-radius: 22px;
     border: 2px solid #B91C1C;
-
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
-
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Borde interior dorado */
 .producto-popular::after {
     content: "";
     position: absolute;
@@ -699,7 +630,11 @@ body.modal-open {
     z-index: 10;
 }
 
-/* CONTENEDOR DE IMAGEN */
+.producto-popular:hover::after {
+    border-color: #FDF8EC;
+    box-shadow: inset 0 0 14px rgba(229, 185, 76, 0.55);
+}
+
 .producto-imagen {
     position: absolute;
     inset: 0;
@@ -708,30 +643,25 @@ body.modal-open {
     overflow: hidden;
 }
 
-/* IMAGEN */
 .producto-imagen img {
     display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
-
     transition: transform 0.4s ease;
 }
 
-/* DEGRADADO SOBRE LA IMAGEN */
 .producto-imagen::after {
     content: "";
     position: absolute;
     inset: 0;
-
     background: linear-gradient(to top,
             rgba(58, 20, 33, 0.95) 0%,
             rgba(58, 20, 36, 0.45) 40%,
             transparent 80%);
 }
 
-/* INFORMACIÓN */
 .producto-info {
     position: relative;
     text-transform: uppercase;
@@ -750,23 +680,18 @@ body.modal-open {
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
 }
 
-/* ENLACE */
 .producto-link {
     display: inline-block;
     margin: 0 auto;
     padding: 10px 14px;
     border-radius: 10px;
-
     background: var(--color-terciario);
     color: var(--color-quinto);
-
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.5px;
     text-decoration: none;
-
     box-shadow: 0 0 15px rgba(255, 183, 3, 0.3);
-
     transition: all 0.3s ease;
 }
 
@@ -776,45 +701,35 @@ body.modal-open {
     box-shadow: 0 0 20px rgba(255, 183, 3, 0.5);
 }
 
-/* HOVER DE TARJETA */
 .producto-popular:hover {
     transform: translateY(-6px);
-
     box-shadow:
         0 20px 40px rgba(0, 0, 0, 0.35),
         0 0 25px rgba(255, 193, 7, 0.25);
 }
 
-/* ZOOM DE IMAGEN */
 .producto-popular:hover .producto-imagen img {
     transform: scale(1.05);
 }
 
-/* TABLETS */
 @media (max-width: 992px) {
     .productos-populares {
         gap: 18px;
     }
 }
 
-/* CELULARES */
 @media (max-width: 580px) {
-
     .productos-populares {
         display: flex;
         flex-wrap: nowrap;
         justify-content: flex-start;
-
         overflow-x: auto;
         overflow-y: hidden;
-
         gap: 15px;
         padding: 10px 5px 25px;
-
         scroll-snap-type: x mandatory;
         scroll-behavior: smooth;
         -webkit-overflow-scrolling: touch;
-
         scrollbar-width: none;
     }
 
@@ -826,185 +741,13 @@ body.modal-open {
         flex: 0 0 85%;
         width: 85%;
         max-width: 300px;
-
         scroll-snap-align: center;
     }
 }
 
-/* =====================================================
-   DROPDOWN PRODUCTOS: APERTURA SÓLO POR CLIC + ESTILO VERANO ☀️
-   ===================================================== */
-
-.dropdown.nav-item {
-    position: relative;
-}
-
-/* Menú desplegable flotante centrado */
-.dropdown-menu {
-    /* Fondo con el azul nocturno veraniego #304876 y degradado suave */
-    background: radial-gradient(circle at 50% 0%, #14452F 0%, #0d3d27 80%) !important;
-    border: 2px solid var(--color-cuaternario) !important;
-    border-radius: 18px !important;
-    /* Sombra elegante en tonos azules y destellos dorados */
-    box-shadow: 0 15px 40px rgba(26, 63, 9, 0.7),
-        0 0 25px #1a5e3f,
-        inset 0 0 15px rgba(255, 234, 0, 0.15) !important;
-    backdrop-filter: blur(12px) !important;
-
-    position: fixed !important;
-    top: 85px !important;
-    left: 50% !important;
-    transform: translateX(-50%) translateY(-10px) !important;
-
-    width: 90vw !important;
-    max-width: 1050px !important;
-    height: auto !important;
-    max-height: 85vh !important;
-    overflow-y: auto !important;
-
-    padding: 25px 15px !important;
-    margin: 0 !important;
-
-    display: flex !important;
-    flex-direction: row !important;
-    justify-content: center !important;
-    align-items: stretch !important;
-    /* Clave para que todas las tarjetas tengan la misma altura */
-    gap: 15px !important;
-
-    /* Oculto por defecto */
-    opacity: 0 !important;
-    visibility: hidden !important;
-    pointer-events: none !important;
-    transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease !important;
-    z-index: 999999 !important;
-}
-
-/* Se muestra cuando Bootstrap le agrega la clase .show por clic */
-#producto-menu.show {
-    opacity: 1 !important;
-    visibility: visible !important;
-    pointer-events: auto !important;
-    transform: translateX(-50%) translateY(5px) !important;
-}
-
-.dropdown-menu li {
-    flex: 1 1 0px !important;
-    min-width: 200px !important;
-    list-style: none !important;
-}
-
-.dropdown-menu a {
-    text-decoration: none !important;
-    display: block !important;
-}
-
-/* Títulos de las categorías */
-.li_productos {
-    opacity: 1 !important;
-    color: #fff !important;
-    /* Tipografía en tono crema acordada */
-    font-family: var(--fuente-titulo) !important;
-    font-size: 1.1rem !important;
-    text-align: center !important;
-    text-transform: uppercase !important;
-    letter-spacing: 1px !important;
-    margin-bottom: 8px !important;
-    min-height: 2.4rem !important;
-    /* Reserva espacio fijo de 2 líneas */
-    align-items: center !important;
-    justify-content: center !important;
-    text-shadow: 0 0 8px rgba(255, 234, 0, 0.4) !important;
-}
-
-/* Tarjeta individual de producto */
-.dropdown-item {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    justify-content: center !important;
-    width: 100% !important;
-    height: 190px !important;
-    background-color: rgba(48, 72, 118, 0.5) !important;
-    /* Base azulada translúcida */
-    border: 1px solid rgba(255, 234, 0, 0.3) !important;
-    border-radius: 14px !important;
-    position: relative !important;
-    padding: 12px !important;
-    overflow: hidden !important;
-    text-align: center !important;
-    transition: all 0.3s ease !important;
-}
-
-.dropdown-item img:first-child {
-    max-height: 70px !important;
-    width: auto !important;
-    object-fit: contain !important;
-    z-index: 3 !important;
-    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.6)) !important;
-    transition: transform 0.3s ease !important;
-}
-
-.producto-img {
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover !important;
-    position: absolute !important;
-    top: 0 !important;
-    left: 0 !important;
-    transform: scale(1) !important;
-    clip-path: none !important;
-    z-index: 1 !important;
-    opacity: 0.25 !important;
-    transition: all 0.4s ease !important;
-}
-
-/* Hover individual en las tarjetas con tono dorado/solar */
-.dropdown-item:hover {
-    background-color: rgba(255, 158, 0, 0.25) !important;
-    border-color: var(--color-terciario) !important;
-    box-shadow: 0 0 20px rgba(255, 234, 0, 0.6) !important;
-    transform: translateY(-4px) !important;
-}
-
-.dropdown-item:hover .producto-img {
-    opacity: 0.85 !important;
-    transform: scale(1.08) !important;
-}
-
-.dropdown-item:hover img:first-child {
-    transform: scale(1.1) !important;
-}
-
-.dropdown-item::after {
-    display: none !important;
-}
-
-
-/* Animación de entrada desde el centro */
-@keyframes square-in-center {
-    from {
-        clip-path: inset(100% 100% 100% 100%);
-    }
-
-    to {
-        clip-path: inset(0 0 0 0);
-    }
-}
-
-/* Animación de salida hacia el centro */
-@keyframes square-out-center {
-    from {
-        clip-path: inset(0 0 0 0);
-    }
-
-    to {
-        clip-path: inset(100% 100% 100% 100%);
-    }
-}
-
-/* Video TODO PARRILLA */
-
+/* ==========================================================================
+   VIDEO, PORTADA Y BOTÓN VERANO
+   ========================================================================== */
 .videos_carru {
     position: relative;
     width: 100%;
@@ -1042,23 +785,15 @@ body.modal-open {
     width: 100%;
     height: 100%;
     background-color: rgba(0, 0, 0, 0.3);
-    /* Negro con 80% de opacidad */
     z-index: 1;
-    /* Asegúrate de que esté por encima del video */
 }
-
-
 
 @media (max-width: 768px) {
     .carousel-item2 {
         background: url('../img/t4.jfif') no-repeat center center;
         background-size: cover;
     }
-
 }
-
-
-
 
 .descripcion {
     display: flex;
@@ -1070,9 +805,6 @@ body.modal-open {
     font-size: 24px;
     color: white;
 }
-
-
-
 
 .content1 {
     position: absolute;
@@ -1088,19 +820,12 @@ body.modal-open {
     z-index: 1;
 }
 
-/* Subtítulo "Edición verano" bajo la imagen del inicio */
 .logo-parrilla-container {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-
-
-
-
-
-/* Botón Modo Verano Flotante */
 a.btn-verano-flotante,
 #toggleveranoBtn {
     position: fixed !important;
@@ -1108,9 +833,7 @@ a.btn-verano-flotante,
     right: 30px !important;
     z-index: 999999 !important;
     color: var(--color-secundario);
-    /* Texto oscuro para legibilidad sobre el amarillo */
     background-color: var(--color-principal);
-    /* Amarillo sol cálido */
     font-family: var(--fuente-titulo) !important;
     font-size: 0.95rem !important;
     font-weight: bold !important;
@@ -1124,29 +847,24 @@ a.btn-verano-flotante,
     transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
 }
 
-/* Hover deslumbrante */
 a.btn-verano-flotante:hover,
 #toggleveranoBtn:hover {
     background-color: var(--color-terciario);
-    /* Pasa a un naranja solar */
     color: #FFFFFF !important;
     border-color: var(--color-septimo);
     box-shadow: 0 0 22px rgba(255, 183, 3, 0.85) !important;
     transform: translateY(-2px) scale(1.05) !important;
 }
 
-/* Estado Inactivo (cuando se apaga el modo verano o se vuelve a modo clásico/invierno) */
 a.btn-verano-flotante.inactivo,
 #toggleveranoBtn.inactivo {
     background-color: #2B2B2B !important;
-    /* Carbón/Oscuro profesional */
     border: 2px solid #444444 !important;
     color: #E0E0E0 !important;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
     opacity: 0.85 !important;
 }
 
-/* Hover en estado inactivo */
 a.btn-verano-flotante.inactivo:hover,
 #toggleveranoBtn.inactivo:hover {
     background-color: #3A3A3A !important;
@@ -1155,24 +873,15 @@ a.btn-verano-flotante.inactivo:hover,
     opacity: 1 !important;
 }
 
-/* Asegurar que el texto interno respete el color del padre */
 #toggleveranoBtn #veranoText {
     color: inherit !important;
 }
 
-
-
-
-
 .logo-parrilla {
     width: 120%;
-    /* Ancho relativo al contenedor */
     max-width: 700px;
-    /* Ancho máximo para pantallas grandes */
     min-width: 200px;
-    /* Ancho mínimo para que no se haga muy pequeña */
     height: auto;
-    /* Mantiene la proporción */
     padding: 50px;
     filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.35));
 }
@@ -1184,9 +893,9 @@ a.btn-verano-flotante.inactivo:hover,
     height: auto;
 }
 
-
-/* CONTENEDORES */
-
+/* ==========================================================================
+   CONTENEDORES, TIENDA Y MAPA
+   ========================================================================== */
 .conteinerinfo {
     width: 1920px;
     height: auto;
@@ -1200,13 +909,9 @@ a.btn-verano-flotante.inactivo:hover,
     align-items: center;
     justify-content: center;
     user-select: none;
-    /* Para navegadores modernos */
     -webkit-user-select: none;
-    /* Para Safari */
     -moz-user-select: none;
-    /* Para Firefox */
     -ms-user-select: none;
-    /* Para Internet Explorer/Edge */
 }
 
 .conteinertienda {
@@ -1228,13 +933,9 @@ a.btn-verano-flotante.inactivo:hover,
 .conteinerinfo li,
 .conteinerinfo h3 {
     user-select: none;
-    /* Para evitar la selección de texto */
     -webkit-user-select: none;
-    /* Para Safari */
     -moz-user-select: none;
-    /* Para Firefox */
     -ms-user-select: none;
-    /* Para Internet Explorer */
 }
 
 .conteinerinfo h2 {
@@ -1253,9 +954,6 @@ a.btn-verano-flotante.inactivo:hover,
     justify-content: center;
 }
 
-
-
-
 .centralcontainer {
     height: auto;
     margin-bottom: 150px;
@@ -1264,13 +962,9 @@ a.btn-verano-flotante.inactivo:hover,
     justify-content: center;
     align-items: center;
     user-select: none;
-    /* Para navegadores modernos */
     -webkit-user-select: none;
-    /* Para Safari */
     -moz-user-select: none;
-    /* Para Firefox */
     -ms-user-select: none;
-    /* Para Internet Explorer/Edge */
 }
 
 .centralcontent {
@@ -1303,38 +997,10 @@ a.btn-verano-flotante.inactivo:hover,
     line-height: 1.5;
 }
 
-/* Media query para pantallas de hasta 990px */
-@media (max-width: 990px) {
-    .centralcontainer {
-        flex-direction: column;
-        width: 100%;
-        margin-top: 80px;
-        margin-bottom: 30px;
-    }
-
-    .centralcontent h2 {
-        font-size: 1.9rem;
-    }
-
-    .centralcontent p {
-        font-size: 1rem;
-        padding: 10px;
-    }
-
-    .centralcontent {
-        padding: 20px;
-    }
-}
-
-
-/* ===== TIENDA INFORMACIÓN - ESTILO VERANO NOCTURNO 🌙🌊 ===== */
-
 .tienda-informacion {
     max-width: 1500px;
-    /* Sincronizado con el ancho máximo de la galería */
     height: auto;
     margin: 120px auto;
-    /* Márgenes automáticos para centrarlo perfecto en cualquier pantalla */
     padding: 0 20px;
     opacity: 0;
     transform: translateY(20px);
@@ -1349,18 +1015,13 @@ a.btn-verano-flotante.inactivo:hover,
     display: flex;
     justify-content: space-between;
     align-items: stretch;
-    /* 🔥 Hace que las columnas tengan la misma altura si llevan fondo */
     gap: 30px;
-    /* Espaciado moderno entre columnas */
     width: 100%;
 }
 
 .columna-informacion {
     width: 50%;
-    background: rgba(48, 72, 118, 0.15);
-    /* 🔥 Sutil toque de tu azul nocturno translúcido */
     border: 2px solid var(--color-septimo);
-    /* Borde sutil con tu tono solar */
     border-radius: 20px;
     padding: 35px 25px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
@@ -1369,7 +1030,6 @@ a.btn-verano-flotante.inactivo:hover,
     background: radial-gradient(circle at 50% 0%, rgba(155, 2, 2, 0.98) 0%, rgba(80, 30, 30, 0.99) 85%) !important;
 }
 
-/* Efecto hover elegante al pasar por una columna informativa */
 .columna-informacion:hover {
     transform: translateY(-5px);
     border-color: var(--color-quinto);
@@ -1396,7 +1056,6 @@ a.btn-verano-flotante.inactivo:hover,
     font-size: 2.2rem;
     font-family: var(--fuente-titulo);
     color: var(--color-quinto) !important;
-    /* Tono crema oficial de la web */
     text-shadow: 0 0 12px rgba(255, 183, 3, 0.4);
     margin-bottom: 15px;
     display: inline-flex;
@@ -1426,45 +1085,6 @@ a.btn-verano-flotante.inactivo:hover,
     margin-bottom: 20px;
 }
 
-/* Media Queries para pantallas pequeñas */
-@media (max-width: 992px) {
-    .tienda-informacion {
-        margin: 80px auto;
-    }
-
-    .fila-informacion {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .columna-informacion {
-        width: 100%;
-        margin-bottom: 20px;
-    }
-
-    .margen-abajo {
-        margin-bottom: 20px;
-    }
-
-    .margen-arriba {
-        margin-top: 20px;
-    }
-}
-
-/* Galeria de productos */
-
-.separator {
-    font-size: 50px;
-    font-weight: bold;
-    color: #fff;
-}
-
-
-
-
-/* Contenedor Tienda */
-
-
 .tienda {
     display: flex;
     justify-content: center;
@@ -1476,13 +1096,9 @@ a.btn-verano-flotante.inactivo:hover,
     background-position: center;
     height: 400px;
     user-select: none;
-    /* Para navegadores modernos */
     -webkit-user-select: none;
-    /* Para Safari */
     -moz-user-select: none;
-    /* Para Firefox */
     -ms-user-select: none;
-    /* Para Internet Explorer/Edge */
 }
 
 .tienda h2 {
@@ -1497,22 +1113,14 @@ a.btn-verano-flotante.inactivo:hover,
     font-style: italic;
 }
 
-
-
-
-
-
-
-/* MAPA CON BORDE BASTÓN DE CARAMELO */
 .contenedor-mapa {
     position: relative;
     width: 90%;
     max-width: 1200px;
     margin: 50px auto;
-    padding: 6px; /* Grosor del bastón de caramelo */
+    padding: 6px;
     border-radius: 22px;
     overflow: hidden;
-
     background: repeating-linear-gradient(
         -45deg,
         #B91C1C 0px,
@@ -1520,7 +1128,6 @@ a.btn-verano-flotante.inactivo:hover,
         #FDF8EC 7px,
         #FDF8EC 14px
     );
-
     box-shadow:
         0 18px 40px rgba(0, 0, 0, 0.45),
         0 0 24px rgba(229, 185, 76, 0.25);
@@ -1545,7 +1152,6 @@ a.btn-verano-flotante.inactivo:hover,
     z-index: 1;
 }
 
-/* Filtro suave acorde a verde pino/dorado; vuelve normal al apoyar el mouse */
 .mapa iframe {
     width: 100% !important;
     height: 450px !important;
@@ -1560,15 +1166,9 @@ a.btn-verano-flotante.inactivo:hover,
     filter: none;
 }
 
-
-
-
-
-
-/* =====================================
-   BOTÓN FLOTANTE NAVIDEÑO - TODO PARRILLAS
-===================================== */
-
+/* ==========================================================================
+   BOTÓN SCROLL Y MENÚ FLOTANTE NAVIDEÑO
+   ========================================================================== */
 #scroll_btn {
     position: fixed;
     width: 56px;
@@ -1576,17 +1176,13 @@ a.btn-verano-flotante.inactivo:hover,
     bottom: 25px;
     left: 25px;
     z-index: 999;
-
     border: 2px solid #b51c20 !important;
     border-radius: 50% !important;
     padding: 0 !important;
-
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
-
-    /* Esfera roja 3D */
     background:
         radial-gradient(ellipse at 30% 20%,
             rgba(255, 255, 255, 0.85) 0%,
@@ -1597,54 +1193,38 @@ a.btn-verano-flotante.inactivo:hover,
             #e51b24 40%,
             #a50012 85%,
             #65000b 100%) !important;
-
     box-shadow:
         0 5px 12px rgba(0, 0, 0, 0.3),
         0 0 12px rgba(190, 20, 25, 0.4),
         inset -5px -6px 10px rgba(70, 0, 0, 0.45),
         inset 3px 3px 8px rgba(255, 255, 255, 0.3);
-
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     overflow: visible;
 }
 
-/* Flecha blanca */
 #scroll_btn::before {
     content: '';
     position: relative;
     z-index: 4;
-
     width: 12px;
     height: 12px;
-
     border-left: 3px solid white;
     border-top: 3px solid white;
-
     transform: rotate(45deg);
     margin-top: 7px;
-
     filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
 }
 
-/* Reflejo de la esfera */
 #scroll_btn::after {
     content: '';
     position: absolute;
     inset: 3px;
     border-radius: 50%;
     pointer-events: none;
-
-    background:
-        linear-gradient(135deg,
-            rgba(255, 255, 255, 0.28),
-            transparent 35%,
-            transparent 75%,
-            rgba(0, 0, 0, 0.12));
-
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.28), transparent 35%, transparent 75%, rgba(0, 0, 0, 0.12));
     z-index: 1;
 }
 
-/* Tapa dorada */
 #scroll_btn .navidad-tapa {
     position: absolute;
     width: 17px;
@@ -1652,15 +1232,12 @@ a.btn-verano-flotante.inactivo:hover,
     top: -7px;
     left: 50%;
     transform: translateX(-50%);
-
     background: linear-gradient(90deg, #a66b13, #ffe28a, #c18a25);
-
     border: 1px solid #a87925;
     border-radius: 4px 4px 2px 2px;
     z-index: 5;
 }
 
-/* Aro para colgar */
 #scroll_btn .navidad-tapa::before {
     content: '';
     position: absolute;
@@ -1673,7 +1250,6 @@ a.btn-verano-flotante.inactivo:hover,
     transform: translateX(-50%);
 }
 
-/* Decoraciones doradas */
 #scroll_btn .navidad-copo {
     position: absolute;
     color: #ffda78;
@@ -1682,34 +1258,13 @@ a.btn-verano-flotante.inactivo:hover,
     text-shadow: 0 1px 2px rgba(90, 30, 0, 0.5);
 }
 
-#scroll_btn .copo-1 {
-    top: 8px;
-    left: 7px;
-    font-size: 12px;
-}
+#scroll_btn .copo-1 { top: 8px; left: 7px; font-size: 12px; }
+#scroll_btn .copo-2 { top: 9px; right: 7px; font-size: 9px; }
+#scroll_btn .copo-3 { bottom: 5px; right: 7px; font-size: 12px; }
+#scroll_btn .copo-4 { bottom: 7px; left: 9px; font-size: 9px; }
 
-#scroll_btn .copo-2 {
-    top: 9px;
-    right: 7px;
-    font-size: 9px;
-}
-
-#scroll_btn .copo-3 {
-    bottom: 5px;
-    right: 7px;
-    font-size: 12px;
-}
-
-#scroll_btn .copo-4 {
-    bottom: 7px;
-    left: 9px;
-    font-size: 9px;
-}
-
-/* Hover */
 #scroll_btn:hover {
     transform: scale(1.15) translateY(-4px) !important;
-
     box-shadow:
         0 8px 18px rgba(0, 0, 0, 0.3),
         0 0 20px rgba(255, 50, 50, 0.65),
@@ -1720,334 +1275,11 @@ a.btn-verano-flotante.inactivo:hover,
     color: #fff0b5;
 }
 
-/* Ocultar elementos anteriores */
 #scroll_btn p,
 #scroll_btn img {
     display: none !important;
 }
 
-@media (max-width: 576px) {
-    #scroll_btn {
-        width: 50px;
-        height: 50px;
-        bottom: 18px;
-        left: 18px;
-    }
-}
-
-
-
-
-
-@-webkit-keyframes come-in {
-    0% {
-        -webkit-transform: translatey(100px);
-        transform: translatey(100px);
-        opacity: 0;
-    }
-
-    30% {
-        -webkit-transform: translateX(-50px) scale(0.4);
-        transform: translateX(-50px) scale(0.4);
-    }
-
-    70% {
-        -webkit-transform: translateX(0px) scale(1.2);
-        transform: translateX(0px) scale(1.2);
-    }
-
-    100% {
-        -webkit-transform: translatey(0px) scale(1);
-        transform: translatey(0px) scale(1);
-        opacity: 1;
-    }
-}
-
-@keyframes come-in {
-    0% {
-        -webkit-transform: translatey(100px);
-        transform: translatey(100px);
-        opacity: 0;
-    }
-
-    30% {
-        -webkit-transform: translateX(-50px) scale(0.4);
-        transform: translateX(-50px) scale(0.4);
-    }
-
-    70% {
-        -webkit-transform: translateX(0px) scale(1.2);
-        transform: translateX(0px) scale(1.2);
-    }
-
-    100% {
-        -webkit-transform: translatey(0px) scale(1);
-        transform: translatey(0px) scale(1);
-        opacity: 1;
-    }
-}
-
-
-
-
-
-
-
-
-
-
-
-/* =======================
-   MEDIAS – FIX MOBILE NAV
-======================= */
-
-
-@media screen and (max-width: 990px) {
-
-    #producto-menu {
-        display: none !important;
-        height: 0 !important;
-        margin: 0 !important;
-        padding: 0 !important;
-    }
-
-    #producto-menu.show {
-        display: flex !important;
-        flex-direction: column;
-        height: auto !important;
-        margin-left: 20px;
-        padding: 0;
-    }
-
-
-}
-
-@media screen and (max-width: 990px) {
-
-    /* ---------- NAVBAR ---------- */
-
-
-    .navbar-toggler {
-        margin-left: auto;
-    }
-
-    .logo_img {
-        display: none;
-    }
-
-    .logo_res {
-        display: inline-block;
-        margin: 0;
-        padding: 0;
-    }
-
-    .logo_res img {
-        max-width: 70%;
-        padding: 10px;
-    }
-
-    .cont_desplegable {
-        width: 100%;
-    }
-
-    /* 🔥 FIX DEFINITIVO DEL ESPACIO VACÍO */
-    .navbar-collapse {
-        max-height: none !important;
-        height: auto !important;
-        overflow: hidden !important;
-        font-size: 18px;
-        margin-bottom: 0 !important;
-    }
-
-    .navbar-collapse:not(.show) {
-        display: none !important;
-    }
-
-    .navbar-collapse.show {
-        display: block !important;
-    }
-
-    .navbar-collapse li {
-        margin-top: 1px;
-    }
-
-    /* Ocultar scrollbars mobile */
-    .navbar-collapse::-webkit-scrollbar {
-        width: 0;
-    }
-
-    .navbar-collapse {
-        scrollbar-width: none;
-    }
-
-    /* ---------- DROPDOWN PRODUCTOS ---------- */
-
-    .dropdown.nav-item {
-        display: block;
-    }
-
-    #producto-menu.show {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        margin-left: 20px;
-        opacity: 1;
-        width: auto;
-    }
-
-    .dropdown-item {
-        display: none;
-    }
-
-    .li_productos {
-        opacity: 1;
-    }
-
-    .navbar-nav li,
-    .li_productos {
-        text-align: left;
-        font-family: var(--fuente-titulo);
-        text-transform: uppercase;
-        color: white;
-        margin-bottom: 1px;
-    }
-
-    .dropdown-menu {
-        box-shadow: none;
-        border: none;
-    }
-
-    .dropdown-menu p,
-    .dropdown-menu li {
-        margin: 0;
-    }
-
-    /* ---------- CONTENIDO ---------- */
-
-
-    .content1 h2 {
-        font-size: 1.5rem;
-    }
-
-    .conteinerinfo {
-        display: flex;
-        flex-direction: column;
-        width: 100%;
-        margin-top: 80px;
-        margin-bottom: 30px;
-    }
-
-    .conteinerinfo h2 {
-        font-size: 1.9rem;
-    }
-
-    .conteinerinfo p {
-        font-size: 1rem;
-        padding: 10px;
-    }
-
-    .conteinerinfo .col-lg-5 {
-        padding: 20px;
-    }
-
-    .separator {
-        display: none;
-    }
-
-    .barba_galeria,
-    .qbo_galeria,
-    .gas_galeria,
-    .herrajes_galeria {
-        width: 100%;
-        margin: 0;
-        background-repeat: no-repeat;
-        background-attachment: fixed;
-    }
-
-    .barba_galeria {
-        background-image: url('/img/galeria1.jpg');
-        height: 200px;
-        background-position: 45% 40%;
-    }
-
-    .qbo_galeria {
-        background-image: url('/img/galeria2.jpg');
-        height: 200px;
-        background-position: center center;
-    }
-
-    .gas_galeria {
-        background-image: url('/img/galeria3.jpg');
-        height: 200px;
-        background-position: 65% 25%;
-    }
-
-    .herrajes_galeria {
-        background-image: url('/img/galeria4.jpg');
-        height: 220px;
-        background-position: center center;
-    }
-
-    .col-12 {
-        width: 50%;
-    }
-}
-
-/* ---------- MOBILE CHICO ---------- */
-@media screen and (max-width: 550px) {
-
-    .col-12 {
-        width: 100%;
-    }
-
-    .tienda-informacion,
-    .contenedor-mapa {
-        margin-bottom: 30px;
-        margin-top: 30px;
-    }
-
-    .videos_carru {
-        height: 100vh;
-    }
-
-    .centralcontainer {
-        flex-direction: column;
-        width: 100%;
-        margin-top: 5px;
-        margin-bottom: 50px;
-    }
-}
-
-/* ---------- DESKTOP ------PROBLEMA---- */
-@media screen and (min-width: 990px) {
-
-    .cont_res .logo_res {
-        display: none;
-    }
-
-    .cont_res div ul {
-        list-style-type: none;
-        display: flex;
-        justify-content: space-around;
-        align-items: center;
-        margin: 0;
-        padding: 0;
-        width: 100%;
-    }
-
-    .dropdown-menu {
-        height: 250px;
-    }
-}
-
-
-
-
-/* ==========================================
-   TODO PARRILLAS - MENÚ FLOTANTE NAVIDEÑO
-========================================== */
-
-/* CONTENEDOR */
 .floating-container {
     position: fixed;
     z-index: 999;
@@ -2057,7 +1289,6 @@ a.btn-verano-flotante.inactivo:hover,
     bottom: 25px;
 }
 
-/* BOTÓN PRINCIPAL ROJO */
 .floating-button {
     position: absolute;
     width: 56px;
@@ -2088,7 +1319,6 @@ a.btn-verano-flotante.inactivo:hover,
     transition: transform .3s ease;
 }
 
-/* TAPA Y ARO DEL BOTÓN PRINCIPAL */
 .floating-button::before {
     content: '';
     position: absolute;
@@ -2126,7 +1356,6 @@ a.btn-verano-flotante.inactivo:hover,
     transform: rotate(45deg) scale(1.1);
 }
 
-/* CONTENEDOR DE LAS TRES ESFERAS */
 .element-container {
     position: absolute;
     right: 0;
@@ -2147,7 +1376,6 @@ a.btn-verano-flotante.inactivo:hover,
     pointer-events: auto;
 }
 
-/* ESFERAS BASE */
 .floating-container .float-element {
     position: relative;
     width: 54px;
@@ -2180,7 +1408,6 @@ a.btn-verano-flotante.inactivo:hover,
 .element-container.show .float-element:nth-child(2) { transition-delay: .13s; }
 .element-container.show .float-element:nth-child(3) { transition-delay: .21s; }
 
-/* MAPS - ROJO */
 .floating-container .float-element:nth-child(1) {
     --bauble-light: #ff5555;
     --bauble-main: #e51b24;
@@ -2189,7 +1416,6 @@ a.btn-verano-flotante.inactivo:hover,
     --bauble-glow: rgba(220,25,35,.5);
 }
 
-/* WHATSAPP - VERDE */
 .floating-container .float-element:nth-child(2) {
     --bauble-light: #54d68a;
     --bauble-main: #159447;
@@ -2198,7 +1424,6 @@ a.btn-verano-flotante.inactivo:hover,
     --bauble-glow: rgba(20,180,80,.5);
 }
 
-/* INSTAGRAM - DORADO */
 .floating-container .float-element:nth-child(3) {
     --bauble-light: #fff0a5;
     --bauble-main: #dba52d;
@@ -2207,7 +1432,6 @@ a.btn-verano-flotante.inactivo:hover,
     --bauble-glow: rgba(255,190,40,.5);
 }
 
-/* TAPITAS Y AROS */
 .bauble-cap {
     position: absolute;
     width: 15px;
@@ -2233,7 +1457,6 @@ a.btn-verano-flotante.inactivo:hover,
     border-radius: 50%;
 }
 
-/* REFLEJO */
 .floating-container .float-element::before {
     content: '';
     position: absolute;
@@ -2243,7 +1466,6 @@ a.btn-verano-flotante.inactivo:hover,
     background: linear-gradient(135deg, rgba(255,255,255,.25), transparent 40%, transparent 75%, rgba(0,0,0,.12));
 }
 
-/* ICONOS */
 .floating-container .float-element img {
     position: relative;
     z-index: 3;
@@ -2254,7 +1476,6 @@ a.btn-verano-flotante.inactivo:hover,
     transition: transform .3s ease;
 }
 
-/* HOVER */
 .floating-container .float-element:hover {
     transform: scale(1.13) !important;
     box-shadow: 0 7px 16px rgba(0,0,0,.3), 0 0 22px var(--bauble-glow),
@@ -2265,44 +1486,543 @@ a.btn-verano-flotante.inactivo:hover,
     transform: scale(1.12);
 }
 
-/* RESPONSIVE */
 @media (max-width: 576px) {
+    #scroll_btn {
+        width: 50px;
+        height: 50px;
+        bottom: 18px;
+        left: 18px;
+    }
     .floating-container {
         right: 18px;
         bottom: 18px;
     }
 }
 
+/* ==========================================================================
+   NAVBAR Y DROPDOWN – DESKTOP (min-width: 995px)
+   ========================================================================== */
+.dropdown.nav-item {
+    position: relative;
+}
 
-/* Estilos generales para el footer */
+@media screen and (min-width: 995px) {
+    .cont_res .logo_res {
+        display: none !important;
+    }
+
+    .cont_res div ul {
+        list-style-type: none;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+        width: 100%;
+    }
+
+    .dropdown-menu {
+        background: radial-gradient(circle at 50% 0%, #14452F 0%, #0d3d27 80%) !important;
+        border: 2px solid var(--color-cuaternario) !important;
+        border-radius: 18px !important;
+        box-shadow: 0 15px 40px rgba(26, 63, 9, 0.7),
+            0 0 25px #1a5e3f,
+            inset 0 0 15px rgba(255, 234, 0, 0.15) !important;
+        backdrop-filter: blur(12px) !important;
+        position: fixed !important;
+        top: 85px !important;
+        left: 50% !important;
+        transform: translateX(-50%) translateY(-10px) !important;
+        width: 90vw !important;
+        max-width: 1050px !important;
+        height: auto !important;
+        max-height: 85vh !important;
+        overflow-y: auto !important;
+        padding: 25px 15px !important;
+        margin: 0 !important;
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: center !important;
+        align-items: stretch !important;
+        gap: 15px !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+        transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease !important;
+        z-index: 999999 !important;
+    }
+
+    #producto-menu.show {
+        opacity: 1 !important;
+        visibility: visible !important;
+        pointer-events: auto !important;
+        transform: translateX(-50%) translateY(5px) !important;
+    }
+
+    .dropdown-menu li {
+        flex: 1 1 0px !important;
+        min-width: 200px !important;
+        list-style: none !important;
+    }
+
+    .dropdown-menu a {
+        text-decoration: none !important;
+        display: block !important;
+    }
+
+    .li_productos {
+        opacity: 1 !important;
+        color: #fff !important;
+        font-family: var(--fuente-titulo) !important;
+        font-size: 1.1rem !important;
+        text-align: center !important;
+        text-transform: uppercase !important;
+        letter-spacing: 1px !important;
+        margin-bottom: 8px !important;
+        min-height: 2.4rem !important;
+        text-shadow: 0 0 8px rgba(255, 234, 0, 0.4) !important;
+    }
+
+    .dropdown-item {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 100% !important;
+        height: 190px !important;
+        background-color: rgba(48, 72, 118, 0.5) !important;
+        border: 1px solid rgba(255, 234, 0, 0.3) !important;
+        border-radius: 14px !important;
+        position: relative !important;
+        padding: 12px !important;
+        overflow: hidden !important;
+        text-align: center !important;
+        transition: all 0.3s ease !important;
+    }
+
+    .dropdown-item img:first-child {
+        max-height: 70px !important;
+        width: auto !important;
+        object-fit: contain !important;
+        z-index: 3 !important;
+        filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.6)) !important;
+        transition: transform 0.3s ease !important;
+    }
+
+    .producto-img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        transform: scale(1) !important;
+        clip-path: none !important;
+        z-index: 1 !important;
+        opacity: 0.25 !important;
+        transition: all 0.4s ease !important;
+    }
+
+    .dropdown-item:hover {
+        background-color: rgba(255, 158, 0, 0.25) !important;
+        border-color: var(--color-terciario) !important;
+        box-shadow: 0 0 20px rgba(255, 234, 0, 0.6) !important;
+        transform: translateY(-4px) !important;
+    }
+
+    .dropdown-item:hover .producto-img {
+        opacity: 0.85 !important;
+        transform: scale(1.08) !important;
+    }
+
+    .dropdown-item:hover img:first-child {
+        transform: scale(1.1) !important;
+    }
+
+    .dropdown-item::after {
+        display: none !important;
+    }
+}
+
+/* ==========================================================================
+   NAVBAR Y RESPONSIVE – UNIFICADO (max-width: 994px)
+   ========================================================================== */
+@media screen and (max-width: 994px) {
+    header {
+        min-height: 86px;
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+    }
+
+    .navbar-toggler {
+        margin-left: auto !important;
+        margin-top: 12px !important;
+        flex-shrink: 0;
+    }
+
+    .logo_img {
+        display: none !important;
+    }
+
+    .logo_res {
+        display: inline-block !important;
+        margin: 0;
+        padding: 0;
+        max-width: calc(100% - 76px);
+        min-width: 0;
+    }
+
+    .logo_res img {
+        display: block;
+        width: auto;
+        max-width: 310px !important;
+        max-height: 68px;
+        padding: 4px 0;
+        object-fit: contain;
+    }
+
+    .cont_desplegable {
+        width: 100%;
+    }
+
+    .navbar-collapse:not(.show) {
+        display: none !important;
+    }
+
+    .navbar-collapse.show {
+        display: block !important;
+        position: relative;
+        background: radial-gradient(circle at 50% 0%, #1D5E40 0%, #14452F 60%, #0F3524 100%) !important;
+        border: 2px solid #E5B94C !important;
+        border-radius: 16px !important;
+        padding: 18px 15px !important;
+        margin: 12px auto 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        max-height: calc(100vh - 96px);
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+        font-size: 18px;
+        text-align: center !important;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), 0 0 16px rgba(229, 185, 76, 0.25) !important;
+        box-sizing: border-box !important;
+        scrollbar-width: none;
+    }
+
+    .navbar-collapse.show::-webkit-scrollbar {
+        width: 0;
+    }
+
+    .navbar-collapse.show .navbar-nav {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .navbar-collapse li {
+        width: 100% !important;
+        text-align: center !important;
+        list-style: none !important;
+        margin: 1px 0;
+    }
+
+    .navbar-collapse .navbar-nav a {
+        position: relative;
+        color: #FDF8EC !important;
+        font-family: var(--fuente-titulo);
+        font-weight: bold;
+        font-size: 15px;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        padding: 10px 16px;
+        display: block !important;
+        text-decoration: none !important;
+        transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    .navbar-collapse .navbar-nav a:hover {
+        color: #E5B94C !important;
+        transform: scale(1.03);
+    }
+
+    .navbar-collapse .navbar-nav a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 4px;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #E5B94C, transparent);
+    transform: translateX(-50%);
+    transition: width 0.25s ease;
+}
+
+.navbar-collapse .navbar-nav a:hover::after {
+    width: 65%;
+}
+
+    /* Dropdown productos en mobile */
+    .dropdown.nav-item {
+        display: block;
+    }
+
+    .dropdown-menu#producto-menu {
+        position: static !important;
+        float: none !important;
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        display: none !important;
+        width: 100% !important;
+        max-width: none !important;
+        height: auto !important;
+        max-height: none !important;
+        padding: 0 !important;
+        margin: 14px 0 6px 0 !important;
+        transform: none !important;
+        left: auto !important;
+        top: auto !important;
+        backdrop-filter: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        pointer-events: auto !important;
+    }
+
+    .dropdown.show .dropdown-menu#producto-menu,
+    .dropdown-menu#producto-menu.show {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 10px !important;
+        width: 100% !important;
+    }
+
+    .dropdown-menu#producto-menu li {
+        width: auto !important;
+        flex: 0 1 auto !important;
+    }
+
+    .dropdown-menu#producto-menu img,
+    .dropdown-menu#producto-menu .dropdown-item {
+        display: none !important;
+    }
+
+    .dropdown-menu#producto-menu .li_productos {
+        display: inline-block !important;
+        background: linear-gradient(145deg, #B91C1C 0%, #7F1D1D 100%) !important;
+        border: 1.5px solid #E5B94C !important;
+        border-radius: 8px !important;
+        padding: 8px 14px !important;
+        margin: 0 !important;
+        font-family: var(--fuente-titulo);
+        font-size: 13px !important;
+        font-weight: 700 !important;
+        letter-spacing: 0.03em !important;
+        text-transform: uppercase;
+        color: #FDF8EC !important;
+        text-align: center !important;
+        width: auto !important;
+        height: auto !important;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35), 0 0 8px rgba(229, 185, 76, 0.25) !important;
+        text-decoration: none !important;
+        transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease !important;
+    }
+
+    .dropdown-menu#producto-menu li a:hover .li_productos,
+    .dropdown-menu#producto-menu .li_productos:hover,
+    .dropdown-menu#producto-menu .li_productos:active {
+        transform: translateY(-1px) scale(1.03) !important;
+        background: linear-gradient(145deg, #E5B94C 0%, #B8862D 100%) !important;
+        border-color: #FDF8EC !important;
+        color: #0F3524 !important;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45), 0 0 14px rgba(229, 185, 76, 0.65) !important;
+    }
+
+    /* Contenido responsive */
+    .centralcontainer {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 80px;
+        margin-bottom: 30px;
+    }
+
+    .centralcontent h2 {
+        font-size: 1.9rem;
+    }
+
+    .centralcontent p {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    .centralcontent {
+        padding: 20px;
+    }
+
+    .tienda-informacion {
+        margin: 80px auto;
+    }
+
+    .fila-informacion {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .columna-informacion {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .content1 h2 {
+        font-size: 1.5rem;
+    }
+
+    .conteinerinfo {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 80px;
+        margin-bottom: 30px;
+    }
+
+    .conteinerinfo h2 {
+        font-size: 1.9rem;
+    }
+
+    .conteinerinfo p {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    .conteinerinfo .col-lg-5 {
+        padding: 20px;
+    }
+
+    .separator {
+        display: none;
+    }
+
+    .col-12 {
+        width: 50%;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    header {
+        min-height: 82px;
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+    }
+
+    .navbar-toggler {
+        margin-top: 10px !important;
+    }
+
+    .logo_res {
+        max-width: calc(100% - 72px);
+    }
+
+    .logo_res img {
+        max-width: 265px !important;
+        max-height: 58px;
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .col-12 {
+        width: 100%;
+    }
+
+    .tienda-informacion,
+    .contenedor-mapa {
+        margin-bottom: 30px;
+        margin-top: 30px;
+    }
+
+    .videos_carru {
+        height: 100vh;
+    }
+
+    .centralcontainer {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 5px;
+        margin-bottom: 50px;
+    }
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
 footer {
     background-color: var(--color-cuaternario) !important;
-    /* Efecto satinado: degradados cruzados sutiles que imitan el brillo de la tela al reflejar la luz */
     background-image:
-        linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, transparent 50%, rgba(48, 72, 118, 0.08) 100%),
-        linear-gradient(45deg, rgba(48, 72, 118, 0.05) 0%, transparent 60%, rgba(255, 255, 255, 0.3) 100%) !important;
-        
-    box-shadow: 0 0 25px rgba(60, 118, 48, 0.25), inset 0 0 30px rgba(48, 118, 52, 0.05) !important;
-    color: var(--color-quinto) !important;
-    padding: 30px 0 !important;
+        linear-gradient(135deg, rgba(255, 255, 255, 0.22) 0%, transparent 50%, rgba(20, 69, 47, 0.22) 100%),
+        linear-gradient(45deg, rgba(20, 69, 47, 0.14) 0%, transparent 60%, rgba(255, 255, 255, 0.15) 100%) !important;
+    box-shadow: 0 -8px 25px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(229, 185, 76, 0.25) !important;
+    color: #FFFFFF !important;
+    padding: 0 0 30px 0 !important;
     position: relative;
     z-index: 10;
 }
 
-/* Footer arriba */
+footer::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 10px;
+    background: repeating-linear-gradient(
+        -45deg,
+        #B91C1C 0px,
+        #B91C1C 8px,
+        #FDF8EC 8px,
+        #FDF8EC 16px,
+        #E5B94C 16px,
+        #E5B94C 22px
+    );
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+section#contacto.footer-arriba,
 .footer-arriba {
-    color: var(--color-quinto) !important;
-    padding: 60px;
+    max-width: 1360px;
+    margin: 0 auto;
+    color: #FFFFFF !important;
+    padding: 52px 44px 40px !important;
+    border-bottom: 1px solid rgba(229, 185, 76, 0.28);
+}
+
+.row.cont_footer {
+    display: flex !important;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px 28px;
+}
+
+.row.cont_footer > [class*="col-"] {
+    margin-bottom: 0;
 }
 
 .footer-section {
-    margin-bottom: 20px;
+    margin-bottom: 0;
 }
 
-.footer-section h2 {
-    font-size: 20px;
-    margin-bottom: 20px;
-    color: var(--color-quinto) !important;
+.footer-section h2,
+.row.cont_footer .footer-section h2 {
+    font-size: clamp(16px, 1.35vw, 20px) !important;
+    line-height: 1.25;
+    margin-bottom: 16px;
+    color: #E5B94C !important;
+    letter-spacing: 0.04em;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    white-space: nowrap;
 }
 
 .footer-section ul {
@@ -2313,30 +2033,35 @@ footer {
     -ms-user-select: none;
 }
 
-.footer-section li {
-    color: var(--color-quinto) !important;
+.footer-section li,
+.row.cont_footer .footer-section li,
+.row.cont_footer .footer-section p {
+    color: #FFFFFF !important;
     list-style: none;
+    font-size: 15px !important;
+    line-height: 1.55 !important;
 }
 
-.footer-section a {
-    transition: color 0.3s ease, opacity 0.3s ease;
+.footer-section a,
+.row.cont_footer .footer-section a {
+    transition: color 0.25s ease, transform 0.25s ease, opacity 0.25s ease;
     text-decoration: none;
-    color: var(--color-quinto) !important;
+    color: #FFFFFF !important;
     display: block;
+    font-size: 15px !important;
+    line-height: 1.55 !important;
 }
 
 .footer-section a:hover {
-    color: var(--color-terciario) !important;
-    /* Un toque cálido de luz solar al pasar el mouse */
-    opacity: 0.9;
+    color: #E5B94C !important;
+    transform: translateX(3px);
+    opacity: 1;
 }
 
-/* Footer abajo */
 .footer-abajo {
     background-color: transparent !important;
-    /* Hereda el satinado del footer principal */
-    color: var(--color-septimo) !important;
-    padding: 30px 20px;
+    color: #FFFFFF !important;
+    padding: 28px 20px 10px;
 }
 
 .footer-logo {
@@ -2344,13 +2069,14 @@ footer {
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
+    gap: 20px;
     padding: 0 90px;
 }
 
 .footer-logo strong {
     margin: 0;
     font-size: 14px;
-    color: var(--color-septimo) !important;
+    color: #FFFFFF !important;
     user-select: none;
     -webkit-user-select: none;
     -moz-user-select: none;
@@ -2367,291 +2093,128 @@ footer {
     max-width: 150px;
 }
 
-
-
-/** ========================================
-/**             MEDIA QUERIES
-/**   ========================================== */
-/*TODO DESKTOP */
+/* MEDIA QUERIES FOOTER */
 @media (max-width: 1200px) {
+    section#contacto.footer-arriba,
     .footer-arriba {
-        padding: 60px;
-        /* Mantén un buen padding en pantallas más grandes */
+        padding: 44px 32px 36px !important;
     }
-
     .footer-section {
         text-align: left;
-        /* Mantén el texto alineado a la izquierda */
     }
-
-    .footer-section h2 {
-        font-size: 22px;
-        /* Aumenta el tamaño de los títulos */
-    }
-
-    .footer-section a {
-        font-size: 18px;
-        /* Aumenta el tamaño de los enlaces */
+    .row.cont_footer .footer-section a {
+        font-size: 15px !important;
     }
 }
 
-/* Pantallas medianas (1024px o menos) */
-@media (max-width: 1024px) {
+@media (max-width: 994px) {
+    section#contacto.footer-arriba,
     .footer-arriba {
-        padding: 50px;
-        /* Ajusta el padding para pantallas más grandes */
+        padding: 36px 24px 30px !important;
     }
 
-    .footer-section {
-        text-align: center;
-        padding: 10px;
+    .row.cont_footer {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 24px 28px !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        width: 100% !important;
     }
 
-    .footer-section h2 {
-        font-size: 24px;
-        /* Tamaño ligeramente más grande */
+    .row.cont_footer > [class*="col-"] {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
     }
 
-    .footer-section a {
-        font-size: 16px;
-        /* Texto un poco más grande */
-    }
-}
-
-/*TODO TABLETS GRANDES */
-
-/* Menú Desplegable Principal - Navidad */
-@media screen and (max-width: 994px) { 
-    .navbar-collapse {
-    position: relative;
-    background: radial-gradient(circle at 50% 0%, #1D5E40 0%, #14452F 60%, #0F3524 100%) !important;
-    border: 2px solid #E5B94C !important;
-    border-radius: 16px !important;
-    padding: 28px 15px 20px !important;
-    margin-top: 12px !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
-    text-align: center !important;
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), 0 0 16px rgba(229, 185, 76, 0.25) !important;
-    box-sizing: border-box !important;
-    overflow: hidden;
-}
-
-/* Detalle vectorial */
-.navbar-collapse::before {
-    content: "";
-    position: absolute;
-    top: 8px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 96px;
-    height: 16px;
-    pointer-events: none;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: contain;
-}
-
-.navbar-collapse .navbar-nav {
-    width: 100% !important;
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    justify-content: center !important;
-    margin: 0 !important;
-    padding: 0 !important;
-}
-
-.navbar-nav li {
-    width: 100% !important;
-    text-align: center !important;
-    list-style: none !important;
-}
-
-.navbar-nav a {
-    color: #FDF8EC !important;
-    font-weight: bold;
-    font-size: 15px;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    padding: 10px 16px;
-    display: block !important;
-    text-decoration: none !important;
-    transition: color 0.25s ease, transform 0.25s ease;
-}
-
-.navbar-nav a:hover {
-    color: #E5B94C !important;
-    transform: scale(1.03);
-}
-
-
-/* Menú de Productos - Centrado y simétrico */
-.dropdown-menu#producto-menu {
-    position: static !important;
-    float: none !important;
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-    display: none !important;
-    width: 100% !important;
-    max-width: none !important;
-    height: auto !important;
-    max-height: none !important;
-    padding: 0 !important;
-    margin: 20px 0 10px 0 !important;
-    transform: none !important;
-    left: auto !important;
-    top: auto !important;
-    backdrop-filter: none !important;
-    z-index: 9999 !important;
-}
-
-.dropdown.show .dropdown-menu#producto-menu,
-.dropdown-menu#producto-menu.show {
-    display: flex !important;
-    flex-direction: row !important;
-    flex-wrap: wrap !important;
-    justify-content: center !important;
-    align-items: center !important;
-    gap: 10px !important;
-    width: 100% !important;
-}
-
-.dropdown-menu#producto-menu li {
-    width: auto !important;
-    flex: 0 1 auto !important;
-}
-
-/* Ocultamos las fotos/imágenes en este breakpoint */
-.dropdown-menu#producto-menu img,
-.dropdown-menu#producto-menu .dropdown-item {
-    display: none !important;
-}
-
-/* Estilizado de las categorías internas */
-.dropdown-menu#producto-menu .li_productos {
-    display: inline-block !important;
-    background: linear-gradient(145deg, #B91C1C 0%, #7F1D1D 100%) !important;
-    border: 1.5px solid #E5B94C !important;
-    border-radius: 8px !important;
-    padding: 8px 14px !important;
-    margin: 0 !important;
-    font-size: 13px !important;
-    font-weight: 700 !important;
-    letter-spacing: 0.03em !important;
-    color: #FDF8EC !important;
-    text-align: center !important;
-    width: auto !important;
-    height: auto !important;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35), 0 0 8px rgba(229, 185, 76, 0.25) !important;
-    text-decoration: none !important;
-    transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease !important;
-}
-
-/* Hover / active en dorado cálido */
-.dropdown-menu#producto-menu li a:hover .li_productos,
-.dropdown-menu#producto-menu .li_productos:hover,
-.dropdown-menu#producto-menu .li_productos:active {
-    transform: translateY(-1px) scale(1.03) !important;
-    background: linear-gradient(145deg, #E5B94C 0%, #B8862D 100%) !important;
-    border-color: #FDF8EC !important;
-    color: #0F3524 !important;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45), 0 0 14px rgba(229, 185, 76, 0.65) !important;
-}
-
-
-}
-
-
-
-
-@media (max-width: 992px) {
-    .footer-arriba {
-        padding: 30px;
-        /* Reduce padding para móviles */
+    .row.cont_footer .footer-section {
+        text-align: center !important;
     }
 
-    .footer-section {
-        text-align: center;
-        /* Centra el texto en dispositivos pequeños */
+    .footer-section h2,
+    .row.cont_footer .footer-section h2 {
+        white-space: normal;
+        font-size: 18px !important;
+    }
+
+    .footer-section a:hover {
+        transform: none;
     }
 
     .footer-logo {
         flex-direction: column;
-        /* Alinea verticalmente los elementos */
-    }
-
-    .footer-logo {
-        flex-direction: column;
-        /* Cambia a columna en pantallas pequeñas */
         text-align: center;
-        /* Centra el texto */
+        padding: 0 20px;
     }
 
     .footer-logo img {
-        margin-top: 25px;
-        margin-bottom: 15px;
+        margin-top: 18px;
+        margin-bottom: 12px;
     }
 
     .footer-logo a.ma img {
         height: 25px;
-        /* Ajusta el tamaño de esta imagen como prefieras */
         margin: 0;
     }
 
     .footer-logo strong {
         margin: 0;
         font-size: 12px;
-        /* Ajusta el tamaño del texto si es necesario */
     }
 }
 
-/*TODO CELULARES */
 @media (max-width: 580px) {
+    section#contacto.footer-arriba,
     .footer-arriba {
-        padding: 20px;
-        /* Aún menos padding para móviles más pequeños */
+        padding: 24px 20px 18px !important;
     }
 
-    .footer-section h2 {
-        font-size: 14px;
+    .row.cont_footer {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+
+    .row.cont_footer .footer-section + .footer-section {
+        padding-top: 16px;
+        border-top: 1px solid rgba(253, 248, 236, 0.14);
+    }
+
+    .footer-section h2,
+    .row.cont_footer .footer-section h2 {
+        font-size: 15px !important;
         font-weight: 700;
         line-height: 1.5;
-        padding-bottom: 12px;
+        padding-bottom: 10px;
         text-transform: uppercase;
+        color: #E5B94C !important;
     }
 
-    .footer-section a {
-        font-size: 12px;
-        color: #304876;
-        line-height: 1.5;
-        padding: 5px 0px;
-    }
-
-    .footer-section li {
-        font-size: 12px;
-        color: #304876;
-        line-height: 1.5;
-        padding: 5px 0px;
+    .footer-section a,
+    .footer-section li,
+    .row.cont_footer .footer-section a,
+    .row.cont_footer .footer-section li,
+    .row.cont_footer .footer-section p {
+        font-size: 13px !important;
+        color: #FFFFFF !important;
+        line-height: 1.55 !important;
+        padding: 4px 0;
     }
 }
 
 @media (max-width: 520px) {
     .footer-logo img {
-        max-width: 1200px;
-        /* Ajusta el tamaño del logo de "Todo Parrillas" a un tamaño más pequeño */
+        max-width: 260px;
         height: auto;
-        /* Mantiene la proporción original de la imagen */
     }
-
     .footer-logo strong {
-        font-size: 10px;
-        /* Ajusta el tamaño del texto si es necesario */
+        font-size: 11px;
     }
 }
 
-/*TODO CELULARES PEQUEÑOS */
-@media (max-width: 400px) {}
+
+
+
+
