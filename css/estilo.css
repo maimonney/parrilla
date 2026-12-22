@@ -150,14 +150,14 @@ header {
 }
 
 nav ul li a {
-    color: var(--color-principal);
+    color: #fff;
     text-decoration: none;
     padding: 14px 20px;
     transition: color 0.3s ease;
 }
 
 nav ul li a:hover {
-    color: var(--color-terciario);
+    color: var(--color-septimo);
     /* Acento amarillo al pasar el mouse por los links */
 }
 
@@ -168,7 +168,7 @@ nav ul li a:hover {
 .fs-overlay {
     position: fixed;
     inset: 0;
-    background: linear-gradient(color-mix(in srgb, var(--color-secundario) 75%, transparent));
+    background: linear-gradient(color-mix(in srgb, #120a1f 75%, transparent));
     display: none;
     /* flex para mostrarlo */
     align-items: center;
@@ -346,7 +346,7 @@ nav ul li a:hover {
 
 .fs-ml {
     background: var(--color-terciario);
-    color: var(--color-principal);
+    color: var(--color-quinto);
     box-shadow: 0 0 15px rgba(255, 183, 3, 0.4);
 }
 
@@ -845,12 +845,12 @@ nav ul li a:hover {
 /* Menú desplegable flotante centrado */
 .dropdown-menu {
     /* Fondo con el azul nocturno veraniego #304876 y degradado suave */
-    background: radial-gradient(circle at 50% 0%, rgba(48, 72, 118, 0.98) 0%, rgba(20, 35, 60, 0.99) 80%) !important;
+    background: radial-gradient(circle at 50% 0%, #14452F 0%, #0d3d27 80%) !important;
     border: 2px solid var(--color-cuaternario) !important;
     border-radius: 18px !important;
     /* Sombra elegante en tonos azules y destellos dorados */
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7),
-        0 0 25px rgba(48, 72, 118, 0.6),
+    box-shadow: 0 15px 40px rgba(26, 63, 9, 0.7),
+        0 0 25px #1a5e3f,
         inset 0 0 15px rgba(255, 234, 0, 0.15) !important;
     backdrop-filter: blur(12px) !important;
 
@@ -905,7 +905,7 @@ nav ul li a:hover {
 /* Títulos de las categorías */
 .li_productos {
     opacity: 1 !important;
-    color: var(--color-quinto) !important;
+    color: #fff !important;
     /* Tipografía en tono crema acordada */
     font-family: var(--fuente-titulo) !important;
     font-size: 1.1rem !important;
@@ -1110,14 +1110,14 @@ a.btn-verano-flotante,
     top: 20px !important;
     right: 30px !important;
     z-index: 999999 !important;
-    color: #1A1A1A !important;
+    color: var(--color-secundario);
     /* Texto oscuro para legibilidad sobre el amarillo */
-    background-color: #FFB703 !important;
+    background-color: var(--color-principal);
     /* Amarillo sol cálido */
     font-family: var(--fuente-titulo) !important;
     font-size: 0.95rem !important;
     font-weight: bold !important;
-    border: 2px solid #FF8E00 !important;
+    border: 2px solid var(--color-quinto);
     border-radius: 25px !important;
     padding: 10px 20px !important;
     text-decoration: none !important;
@@ -1130,10 +1130,10 @@ a.btn-verano-flotante,
 /* Hover deslumbrante */
 a.btn-verano-flotante:hover,
 #toggleveranoBtn:hover {
-    background-color: #FF8E00 !important;
+    background-color: var(--color-terciario);
     /* Pasa a un naranja solar */
     color: #FFFFFF !important;
-    border-color: #FFD000 !important;
+    border-color: var(--color-septimo);
     box-shadow: 0 0 22px rgba(255, 183, 3, 0.85) !important;
     transform: translateY(-2px) scale(1.05) !important;
 }
