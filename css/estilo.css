@@ -1522,82 +1522,177 @@ a.btn-verano-flotante.inactivo:hover,
 
 
 
-/* El botón de scroll de sol radiante */
+
+/* =====================================
+   BOTÓN FLOTANTE NAVIDEÑO - TODO PARRILLAS
+===================================== */
+
 #scroll_btn {
     position: fixed;
     width: 56px;
     height: 56px;
     bottom: 25px;
     left: 25px;
-    background-color: var(--color-septimo) !important;
-    /* Color base solar */
-    border: 3px solid var(--color-terciario) !important;
-    /* Borde brillante */
+    z-index: 999;
+
+    border: 2px solid #b51c20 !important;
     border-radius: 50% !important;
-    /* Forma perfectamente circular */
+    padding: 0 !important;
+
     cursor: pointer;
     display: flex;
-    justify-content: center;
     align-items: center;
-    padding: 0;
-    z-index: 999;
-    box-shadow: 0 0 20px rgba(255, 158, 0, 0.8), inset 0 0 10px rgba(255, 234, 0, 0.6);
-    backdrop-filter: blur(4px);
-    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    outline: none !important;
+    justify-content: center;
+
+    /* Esfera roja 3D */
+    background:
+        radial-gradient(ellipse at 30% 20%,
+            rgba(255,255,255,0.85) 0%,
+            rgba(255,255,255,0.35) 9%,
+            transparent 28%),
+        radial-gradient(circle at 35% 30%,
+            #ff5555 0%,
+            #e51b24 40%,
+            #a50012 85%,
+            #65000b 100%) !important;
+
+    box-shadow:
+        0 5px 12px rgba(0,0,0,0.3),
+        0 0 12px rgba(190,20,25,0.4),
+        inset -5px -6px 10px rgba(70,0,0,0.45),
+        inset 3px 3px 8px rgba(255,255,255,0.3);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: visible;
 }
 
-/* Anillo de rayos solares */
-#scroll_btn::after {
-    content: '' !important;
-    position: absolute;
-    inset: -6px;
-    /* Hace que los rayos sobresalgan del círculo */
-    border-radius: 50%;
-    border: 3px dashed var(--color-terciario);
-    /* Simula los rayos del sol */
-    z-index: -1;
-    opacity: 0.7;
-    transition: transform 0.4s ease, opacity 0.4s ease;
-}
-
-/* Dibujo vectorial de la flechita apuntando hacia arriba */
+/* Flecha blanca */
 #scroll_btn::before {
-    content: '' !important;
-    display: block;
-    width: 9px;
-    height: 9px;
-    border-left: 3px solid #ffffff;
-    /* Flecha blanca para que contraste bien */
-    border-top: 3px solid #ffffff;
+    content: '';
+    position: relative;
+    z-index: 4;
+
+    width: 12px;
+    height: 12px;
+
+    border-left: 3px solid white;
+    border-top: 3px solid white;
+
     transform: rotate(45deg);
-    margin-top: 2px;
-    transition: all 0.3s ease;
-    z-index: 2;
+    margin-top: 7px;
+
+    filter: drop-shadow(0 1px 2px rgba(0,0,0,0.3));
 }
 
-/* Ocultar elementos viejos  */
+/* Reflejo de la esfera */
+#scroll_btn::after {
+    content: '';
+    position: absolute;
+    inset: 3px;
+    border-radius: 50%;
+    pointer-events: none;
+
+    background:
+        linear-gradient(135deg,
+            rgba(255,255,255,0.28),
+            transparent 35%,
+            transparent 75%,
+            rgba(0,0,0,0.12));
+
+    z-index: 1;
+}
+
+/* Tapa dorada */
+#scroll_btn .navidad-tapa {
+    position: absolute;
+    width: 17px;
+    height: 8px;
+    top: -7px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: linear-gradient(
+        90deg, #a66b13, #ffe28a, #c18a25
+    );
+
+    border: 1px solid #a87925;
+    border-radius: 4px 4px 2px 2px;
+    z-index: 5;
+}
+
+/* Aro para colgar */
+#scroll_btn .navidad-tapa::before {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border: 2px solid #d8ae50;
+    border-radius: 50%;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Decoraciones doradas */
+#scroll_btn .navidad-copo {
+    position: absolute;
+    color: #ffda78;
+    z-index: 3;
+    pointer-events: none;
+    text-shadow: 0 1px 2px rgba(90,30,0,0.5);
+}
+
+#scroll_btn .copo-1 {
+    top: 8px;
+    left: 7px;
+    font-size: 12px;
+}
+
+#scroll_btn .copo-2 {
+    top: 9px;
+    right: 7px;
+    font-size: 9px;
+}
+
+#scroll_btn .copo-3 {
+    bottom: 5px;
+    right: 7px;
+    font-size: 12px;
+}
+
+#scroll_btn .copo-4 {
+    bottom: 7px;
+    left: 9px;
+    font-size: 9px;
+}
+
+/* Hover */
+#scroll_btn:hover {
+    transform: scale(1.15) translateY(-4px) !important;
+
+    box-shadow:
+        0 8px 18px rgba(0,0,0,0.3),
+        0 0 20px rgba(255,50,50,0.65),
+        inset -5px -6px 10px rgba(70,0,0,0.4);
+}
+
+#scroll_btn:hover .navidad-copo {
+    color: #fff0b5;
+}
+
+/* Ocultar elementos anteriores */
 #scroll_btn p,
 #scroll_btn img {
     display: none !important;
 }
 
-/* Efecto Hover: Supernova y rotación de rayos */
-#scroll_btn:hover {
-    background-color: var(--color-terciario) !important;
-    box-shadow: 0 0 30px var(--color-terciario), 0 0 15px rgba(255, 255, 255, 0.8) !important;
-    transform: scale(1.15) translateY(-5px) !important;
-    border-radius: 50% !important;
-}
-
-#scroll_btn:hover::after {
-    transform: rotate(90deg) scale(1.05);
-    opacity: 1;
-}
-
-#scroll_btn:hover::before {
-    border-color: #120a1f !important;
-    /* La flecha cambia de color al hacer hover para destacar */
+@media (max-width: 576px) {
+    #scroll_btn {
+        width: 50px;
+        height: 50px;
+        bottom: 18px;
+        left: 18px;
+    }
 }
 
 
