@@ -902,7 +902,7 @@ nav ul li a:hover {
 /* Títulos de las categorías */
 .li_productos {
     opacity: 1 !important;
-    color: var(--color-cuaternario) !important;
+    color: var(--color-quinto) !important;
     /* Tipografía en tono crema acordada */
     font-family: var(--fuente-titulo) !important;
     font-size: 1.1rem !important;
@@ -2268,10 +2268,9 @@ footer {
     background-image:
         linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, transparent 50%, rgba(48, 72, 118, 0.08) 100%),
         linear-gradient(45deg, rgba(48, 72, 118, 0.05) 0%, transparent 60%, rgba(255, 255, 255, 0.3) 100%) !important;
-
-    border-top: 3px solid #304876 !important;
-    box-shadow: 0 0 25px rgba(48, 72, 118, 0.25), inset 0 0 30px rgba(48, 72, 118, 0.05) !important;
-    color: #304876 !important;
+        
+    box-shadow: 0 0 25px rgba(60, 118, 48, 0.25), inset 0 0 30px rgba(48, 118, 52, 0.05) !important;
+    color: var(--color-quinto) !important;
     padding: 30px 0 !important;
     position: relative;
     z-index: 10;
@@ -2279,7 +2278,7 @@ footer {
 
 /* Footer arriba */
 .footer-arriba {
-    color: #304876 !important;
+    color: var(--color-quinto) !important;
     padding: 60px;
 }
 
@@ -2290,7 +2289,7 @@ footer {
 .footer-section h2 {
     font-size: 20px;
     margin-bottom: 20px;
-    color: #304876 !important;
+    color: var(--color-quinto) !important;
 }
 
 .footer-section ul {
@@ -2302,14 +2301,14 @@ footer {
 }
 
 .footer-section li {
-    color: #304876 !important;
+    color: var(--color-quinto) !important;
     list-style: none;
 }
 
 .footer-section a {
     transition: color 0.3s ease, opacity 0.3s ease;
     text-decoration: none;
-    color: #304876 !important;
+    color: var(--color-quinto) !important;
     display: block;
 }
 
@@ -2323,7 +2322,7 @@ footer {
 .footer-abajo {
     background-color: transparent !important;
     /* Hereda el satinado del footer principal */
-    color: #304876 !important;
+    color: var(--color-septimo) !important;
     padding: 30px 20px;
 }
 
@@ -2338,7 +2337,7 @@ footer {
 .footer-logo strong {
     margin: 0;
     font-size: 14px;
-    color: #304876 !important;
+    color: var(--color-septimo) !important;
     user-select: none;
     -webkit-user-select: none;
     -moz-user-select: none;
