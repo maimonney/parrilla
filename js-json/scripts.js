@@ -2,12 +2,30 @@ document.addEventListener("DOMContentLoaded", function () {
   // CÓDIGO PARA PRODUCTOS - MENÚ
   var productoLink = document.getElementById("producto-link");
   var productoMenu = document.getElementById("producto-menu");
+  var productoDropdown = productoLink ? productoLink.closest(".dropdown") : null;
+
+  function setProductoMenu(open) {
+    if (!productoMenu || !productoLink) return;
+    productoMenu.classList.toggle("show", open);
+    productoLink.classList.toggle("activo", open);
+    productoLink.setAttribute("aria-expanded", String(open));
+    if (productoDropdown) {
+      productoDropdown.classList.toggle("open", open);
+      productoDropdown.classList.toggle("show", open);
+    }
+  }
 
   if (productoLink && productoMenu) {
+    productoLink.setAttribute("aria-expanded", "false");
+
     productoLink.addEventListener("click", function (event) {
       event.preventDefault();
       event.stopPropagation();
-      productoMenu.classList.toggle("show");
+      const isOpen = !productoMenu.classList.contains("show");
+      setProductoMenu(isOpen);
+      if (!isOpen) {
+        productoLink.blur();
+      }
     });
 
     productoMenu.addEventListener("click", function (event) {
@@ -15,7 +33,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     document.addEventListener("click", function () {
-      productoMenu.classList.remove("show");
+      setProductoMenu(false);
     });
   }
 
