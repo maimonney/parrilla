@@ -1646,7 +1646,6 @@ a.btn-verano-flotante.inactivo:hover,
    NAVBAR Y RESPONSIVE – UNIFICADO (max-width: 994px)
    ========================================================================== */
 @media screen and (max-width: 994px) {
-    
     header {
         min-height: 86px;
         padding-top: 10px !important;
@@ -1744,8 +1743,6 @@ a.btn-verano-flotante.inactivo:hover,
     }
 
     .navbar-collapse .navbar-nav a:hover,
-    .navbar-collapse .navbar-nav .dropdown.show > a,
-    .navbar-collapse .navbar-nav .dropdown.open > a,
     .navbar-collapse .navbar-nav > li > a.activo {
         color: #E5B94C !important;
     }
@@ -1767,24 +1764,15 @@ a.btn-verano-flotante.inactivo:hover,
         pointer-events: none;
     }
 
-    /* Línea solo en links normales al hacer hover */
-    .navbar-collapse .navbar-nav > li:not(.dropdown) > a:hover::after {
-        width: 65%;
-    }
-
-    /* Línea solo cuando el menú está abierto */
-    .navbar-collapse .navbar-nav .dropdown.show > a::after,
-    .navbar-collapse .navbar-nav .dropdown.open > a::after,
+    /* Línea solo en links normales al hacer hover o cuando está activo */
+    .navbar-collapse .navbar-nav > li:not(.dropdown) > a:hover::after,
     .navbar-collapse .navbar-nav > li > a.activo::after {
         width: 65%;
     }
 
-    /* Evita que quede amarillo o subrayado por foco tras cerrar */
-    .navbar-collapse .navbar-nav a:not(:hover):not(:focus-visible):not(.activo) {
-        color: var(--color-secundario) !important;
-    }
-
-    #producto-link:not(.activo):not(:hover):not(:focus-visible) {
+    /* Evita que quede amarillo/naranja al cerrar el menú */
+    .navbar-collapse .navbar-nav > li > a:not(:hover):not(.activo),
+    #producto-link:not(:hover):not(.activo) {
         color: var(--color-secundario) !important;
     }
 
