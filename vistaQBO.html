@@ -90,7 +90,17 @@
 
         <!-- BOTÓN modo verano FLOTANTE ARRIBA A LA DERECHA -->
         <a href="#" id="toggleveranoBtn" class="btn-verano-flotante">
-            ☀️ <span id="veranoText">modo verano</span>
+            <!-- Copo de nieve -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="-32 -36 64 72">
+                <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+                    <path d="M0-32V32M-27.7-16L27.7 16M-27.7 16L27.7-16" />
+                    <path
+                        d="M0-22l-6-6M0-22l6-6M0 22l-6 6M0 22l6 6M-19-11l-8 1M-19-11l-3-7M19 11l8-1M19 11l3 7M-19 11l-8-1M-19 11l-3 7M19-11l8 1M19-11l3-7" />
+                    <path
+                        d="M0-10l-4-4M0-10l4-4M0 10l-4 4M0 10l4 4M-8.6-5l-5.5.5M-8.6-5l-2-5M8.6 5l5.5-.5M8.6 5l2 5M-8.6 5l-5.5-.5M-8.6 5l-2 5M8.6-5l5.5.5M8.6-5l2-5" />
+                </g>
+            </svg>
+            <span id="veranoText">Modo navidad</span>
         </a>
     </header>
 
@@ -811,32 +821,54 @@
         </section>
 
         <div class="floating-container">
-            <div class="floating-button" aria-label="Menú flotante">
-                <!-- Botón principal (la calabaza con los tres puntos vectoriales) -->
-            </div>
+
+            <button class="floating-button" aria-label="Abrir menú" aria-expanded="false" type="button">
+
+                <span class="menu-dot"></span>
+                <span class="menu-dot"></span>
+                <span class="menu-dot"></span>
+
+            </button>
+
             <div class="element-container">
-                <!-- 1. Contacto / Maps -->
-                <a href="https://maps.app.goo.gl/fYWkV2iST6nD9RFA8" class="float-element tooltip-left"
-                    aria-label="Contacto" target="_blank">
-                    <img src="img/icono3.png" alt="Contacto" />
+
+                <!-- MAPS: ROJO -->
+                <a href="https://www.google.com/maps/place/Todo+Parrillas/@-34.5785353,-58.4584447,21z/data=!4m6!3m5!1s0x95bcb5de149a373f:0xc02be6cfc55527aa!8m2!3d-34.5785379!4d-58.4584623!16s%2Fg%2F11b6dkj31z?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+                    class="float-element" aria-label="Contacto" target="_blank" rel="noopener noreferrer">
+
+                    <span class="bauble-cap"></span>
+                    <img src="img/icono3.png" alt="Contacto">
+
                 </a>
 
-                <!-- 2. WhatsApp -->
+                <!-- WHATSAPP: VERDE -->
                 <a href="https://wa.me/5491160249087?text=Hola!%20%0ATe%20escribo%20desde%20la%20web.%0AQuería%20hacer%20una%20consulta%20"
-                    class="float-element tooltip-left" aria-label="WhatsApp" target="_blank">
-                    <img src="img/icono1.png" alt="WhatsApp" />
+                    class="float-element" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+
+                    <span class="bauble-cap"></span>
+                    <img src="img/icono1.png" alt="WhatsApp">
+
                 </a>
 
-                <!-- 3. Instagram -->
-                <a href="https://www.instagram.com/todo_parrillas/?hl=es" class="float-element tooltip-left"
-                    aria-label="Instagram" target="_blank">
-                    <img src="img/icono4.png" alt="Instagram" />
+                <!-- INSTAGRAM: DORADO -->
+                <a href="https://www.instagram.com/todo_parrillas/?hl=es" class="float-element" aria-label="Instagram"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <span class="bauble-cap"></span>
+                    <img src="img/icono4.png" alt="Instagram">
+
                 </a>
+
             </div>
         </div>
 
-        <button id="scroll_btn">
-            <img src="img/arrow.png" alt="Menú flotante" class="icono-menu2" />
+
+        <button id="scroll_btn" title="Volver arriba">
+            <span class="navidad-tapa"></span>
+            <span class="navidad-copo copo-1">❄</span>
+            <span class="navidad-copo copo-2">✦</span>
+            <span class="navidad-copo copo-3">❄</span>
+            <span class="navidad-copo copo-4">✦</span>
         </button>
 
 
@@ -891,7 +923,7 @@
 
         <section class="footer-abajo">
             <div class="footer-logo">
-                <strong>&copy; 2024 Todo Parrillas</strong>
+                <strong>&copy; 2027 Todo Parrillas</strong>
                 <img src="img/Logo2.png" alt="LOGO">
                 <a class="ma"><img src="img/MA.png" alt="MA"></a>
             </div>

@@ -44,7 +44,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
-  
+
   // MODAL DE TIENDA
   const openFsModal = document.getElementById("openFsModal");
   const fsOverlay = document.getElementById("fsOverlay");
@@ -63,7 +63,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
- // POP-UP
+  // POP-UP
   const popup = document.getElementById("popup");
   const closePopup = document.getElementById("closePopup");
 
@@ -112,97 +112,97 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
- 
-/* ==========================================
-   MENÚ FLOTANTE NAVIDEÑO
-========================================== */
 
-const button = document.querySelector(".floating-button");
-const content = document.querySelector(".element-container");
-const floatingContainer = document.querySelector(".floating-container");
+  /* ==========================================
+     MENÚ FLOTANTE NAVIDEÑO
+  ========================================== */
 
-let closeTimer;
+  const button = document.querySelector(".floating-button");
+  const content = document.querySelector(".element-container");
+  const floatingContainer = document.querySelector(".floating-container");
 
-if (button && content && floatingContainer) {
+  let closeTimer;
+
+  if (button && content && floatingContainer) {
 
     function closeFloatingMenu() {
-        button.classList.remove("active");
-        content.classList.remove("show");
-        button.setAttribute("aria-expanded", "false");
-        button.setAttribute("aria-label", "Abrir menú");
-        clearTimeout(closeTimer);
+      button.classList.remove("active");
+      content.classList.remove("show");
+      button.setAttribute("aria-expanded", "false");
+      button.setAttribute("aria-label", "Abrir menú");
+      clearTimeout(closeTimer);
     }
 
     function openFloatingMenu() {
-        button.classList.add("active");
-        content.classList.add("show");
-        button.setAttribute("aria-expanded", "true");
-        button.setAttribute("aria-label", "Cerrar menú");
+      button.classList.add("active");
+      content.classList.add("show");
+      button.setAttribute("aria-expanded", "true");
+      button.setAttribute("aria-label", "Cerrar menú");
 
-        clearTimeout(closeTimer);
+      clearTimeout(closeTimer);
 
-        // Cierre automático después de 5 segundos
-        closeTimer = setTimeout(() => {
-            closeFloatingMenu();
-        }, 5000);
+      // Cierre automático después de 5 segundos
+      closeTimer = setTimeout(() => {
+        closeFloatingMenu();
+      }, 5000);
     }
 
     // Abrir y cerrar con el botón
     button.addEventListener("click", () => {
 
-        const isOpen = content.classList.contains("show");
+      const isOpen = content.classList.contains("show");
 
-        if (isOpen) {
-            closeFloatingMenu();
-        } else {
-            openFloatingMenu();
-        }
+      if (isOpen) {
+        closeFloatingMenu();
+      } else {
+        openFloatingMenu();
+      }
 
     });
 
     // Cerrar al hacer clic fuera
     document.addEventListener("click", (event) => {
 
-        if (!floatingContainer.contains(event.target)) {
-            closeFloatingMenu();
-        }
+      if (!floatingContainer.contains(event.target)) {
+        closeFloatingMenu();
+      }
 
     });
 
     // Cerrar con Escape
     document.addEventListener("keydown", (event) => {
 
-        if (event.key === "Escape") {
-            closeFloatingMenu();
-        }
+      if (event.key === "Escape") {
+        closeFloatingMenu();
+      }
 
     });
 
-}
+  }
 
 
-/* ==========================================
-   NAV: OVERLAY DEL UL
-========================================== */
+  /* ==========================================
+     NAV: OVERLAY DEL UL
+  ========================================== */
 
-const overlay = document.getElementById("overlay");
+  const overlay = document.getElementById("overlay");
 
-if (overlay) {
+  if (overlay) {
 
     overlay.addEventListener("click", function () {
 
-        const menuwrap = document.querySelector(".menuwrap");
-        const menu = document.getElementById("menu");
+      const menuwrap = document.querySelector(".menuwrap");
+      const menu = document.getElementById("menu");
 
-        if (menu) menu.classList.add("hidden");
+      if (menu) menu.classList.add("hidden");
 
-        overlay.classList.add("hidden");
+      overlay.classList.add("hidden");
 
-        if (menuwrap) menuwrap.classList.remove("no-scroll");
+      if (menuwrap) menuwrap.classList.remove("no-scroll");
 
     });
 
-}
+  }
 
 
   // BOTÓN SCROLL
@@ -348,7 +348,7 @@ if (overlay) {
       img.classList.add("hover-out");
     });
   });
-  
+
 
 
 

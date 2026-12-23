@@ -272,15 +272,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 
-    
 
-// Hace que el botón de scroll pierda el foco automáticamente al hacerle clic
-const scrollBtn = document.getElementById('scroll_btn');
-if (scrollBtn) {
-    scrollBtn.addEventListener('click', () => {
-        scrollBtn.blur(); // Saca el foco del botón al instante
-    });
-}
+
+    // Hace que el botón de scroll pierda el foco automáticamente al hacerle clic
+    const scrollBtn = document.getElementById('scroll_btn');
+    if (scrollBtn) {
+        scrollBtn.addEventListener('click', () => {
+            scrollBtn.blur(); // Saca el foco del botón al instante
+        });
+    }
 
 
 
